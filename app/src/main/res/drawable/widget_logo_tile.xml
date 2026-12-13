@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Pastille du logo du widget : rectangle arrondi rouge DOUX (@color/widget_red).
+    Sert de fond au logo Fostiva complet (blanc) dans le grand widget et dans son aperçu.
+    Les coins arrondis sont portés par le drawable lui-même (et non par Glance cornerRadius,
+    ignoré avant Android 12) : rendu identique sur toutes les versions.
+    Sans attribut de thème (inflable par le launcher via RemoteViews).
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="10dp" />
+    <solid android:color="@color/widget_red" />
+</shape>

@@ -1,0 +1,413 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Textes complémentaires (grec) : clés ajoutées pendant la migration du code.
+    À traduire comme les autres fichiers (voir les règles en tête de strings_common.xml). Ce fichier grossit
+    au fil des lots ; toute nouvelle clé y est ajoutée, jamais dans les 9 fichiers déjà envoyés en traduction.
+-->
+<resources>
+
+    <string name="sleep_timer_wheel_songs_label">κομμάτια ακόμη</string>
+    <plurals name="sleep_timer_running_songs_label">
+        <item quantity="one">κομμάτι ακόμη</item>
+        <item quantity="other">κομμάτια ακόμη</item>
+    </plurals>
+    <string name="sort_tab_playlist">Λίστα</string>
+    <string name="sort_order_descending">φθίνουσα</string>
+    <string name="sort_order_ascending">αύξουσα</string>
+    <string name="time_yesterday">χθες</string>
+    <string name="cast_volume_cd">Ένταση</string>
+    <string name="cast_editor_speakers">Ηχεία</string>
+    <string name="share_error_invalid_connection">Μη έγκυρη σύνδεση.</string>
+    <string name="share_error_connection_refused">Η σύνδεση απορρίφθηκε.</string>
+    <string name="share_error_token_invalid">Μη έγκυρος κωδικός κοινής χρήσης.</string>
+    <string name="share_error_peer_cancelled">Το άλλο κινητό ακύρωσε την κοινή χρήση.</string>
+    <string name="share_error_secure_exchange_invalid">Μη έγκυρη ασφαλής ανταλλαγή (λάθος κωδικός ή παραποιημένη σύνδεση).</string>
+    <string name="share_error_not_a_token">Αυτός ο σύνδεσμος δεν είναι κωδικός κοινής χρήσης Fostiva.</string>
+    <string name="share_error_token_incomplete">Ελλιπής κωδικός κοινής χρήσης.</string>
+    <string name="share_error_token_other_version">Αυτός ο κωδικός προέρχεται από άλλη έκδοση του Fostiva. Ενημέρωσε την εφαρμογή.</string>
+    <string name="share_error_wifi_direct_unavailable">Το Wi-Fi Direct δεν είναι διαθέσιμο.</string>
+    <string name="share_error_wifi_direct_connect_failed">Δεν ήταν δυνατή η σύνδεση με Wi-Fi Direct.</string>
+    <string name="share_error_wifi_direct_connect_refused">Η σύνδεση Wi-Fi Direct απορρίφθηκε.</string>
+    <string name="share_error_wifi_direct_not_on_phone">Το Wi-Fi Direct δεν είναι διαθέσιμο σε αυτό το κινητό.</string>
+    <string name="share_error_wifi_direct_cannot_start">Το Wi-Fi Direct δεν μπόρεσε να ξεκινήσει.</string>
+    <string name="share_error_wifi_direct_group_failed">Δεν ήταν δυνατή η δημιουργία της ομάδας Wi-Fi Direct.</string>
+    <string name="share_error_wifi_direct_group_named">Αυτό το κινητό δεν μπόρεσε να δημιουργήσει την ομάδα Wi-Fi Direct (%1$s).</string>
+    <string name="share_error_hotspot_named">Αυτό το κινητό δεν μπόρεσε να δημιουργήσει το hotspot Wi-Fi (%1$s).</string>
+    <string name="share_error_hotspot_failed">Δεν ήταν δυνατή η δημιουργία του hotspot Wi-Fi.</string>
+    <string name="share_error_hotspot_no_credentials">Το hotspot Wi-Fi δεν παρείχε τα διαπιστευτήριά του.</string>
+    <string name="share_error_wifi_connect_failed">Δεν ήταν δυνατή η έναρξη της σύνδεσης Wi-Fi.</string>
+    <string name="share_error_link_timeout">Η σύνδεση %1$s αργεί πολύ να ξεκινήσει.</string>
+    <string name="share_error_no_link">Δεν ήταν δυνατή η δημιουργία καμίας σύνδεσης Wi-Fi.</string>
+    <string name="share_error_cannot_create_file">Δεν ήταν δυνατή η δημιουργία του ληφθέντος αρχείου.</string>
+    <string name="share_error_cannot_write_file">Δεν ήταν δυνατή η εγγραφή του ληφθέντος αρχείου.</string>
+    <string name="share_error_no_track_to_share">Κανένα κομμάτι για κοινή χρήση (τα αρχεία δεν βρέθηκαν).</string>
+    <string name="share_error_code_expired">Ο κωδικός έχει λήξει. Ξεκίνα ξανά την κοινή χρήση για να δημιουργηθεί νέος.</string>
+    <string name="share_error_peer_declined">Ο/Η %1$s απέρριψε την κοινή χρήση.</string>
+    <string name="share_error_you_declined">Απέρριψες την κοινή χρήση.</string>
+    <string name="share_error_connection_impossible">Η σύνδεση είναι αδύνατη.</string>
+    <string name="share_error_unreachable">Δεν ήταν δυνατή η επικοινωνία με το άλλο κινητό.</string>
+    <string name="share_error_not_enough_space">Ανεπαρκής αποθηκευτικός χώρος για τη λήψη αυτών των κομματιών.</string>
+    <string name="share_error_exchange_interrupted">Η ανταλλαγή διακόπηκε.</string>
+    <string name="share_cancelled_default">Η κοινή χρήση ακυρώθηκε.</string>
+    <string name="share_cancelled_declined">Η κοινή χρήση απορρίφθηκε.</string>
+    <string name="share_step_transfer">Μεταφορά</string>
+    <string name="share_step_acceptance">Αποδοχή</string>
+    <string name="share_summary_verb_sent">στάλθηκαν</string>
+    <string name="share_summary_verb_received">ελήφθησαν</string>
+    <string name="share_summary_main">%1$d κομμάτι(α) %2$s — %3$s MB σε %4$d δ</string>
+    <string name="share_summary_skipped">%1$d ήδη υπάρχοντα</string>
+    <string name="share_summary_failed">%1$d απέτυχαν</string>
+    <string name="share_summary_features">%1$d αναλύσεις εισήχθησαν</string>
+    <string name="share_summary_playlist">δημιουργήθηκε η λίστα αναπαραγωγής «%1$s»</string>
+    <string name="share_offer_added_to_library_dir">Τα κομμάτια θα προστεθούν στη βιβλιοθήκη σου (φάκελος %1$s). Τα αγαπημένα και οι λίστες αναπαραγωγής σου δεν αλλάζουν.</string>
+    <string name="share_offer_decline">Απόρριψη</string>
+    <string name="share_transport_auto">Αυτόματα</string>
+    <string name="share_prereq_allow">Να επιτραπεί</string>
+    <string name="share_prereq_turn_on">Ενεργοποίηση</string>
+    <string name="share_manual_sender_steps">Στο άλλο κινητό: ρυθμίσεις Wi-Fi → αυτό το δίκτυο και μετά άνοιξε το Fostiva σαρώνοντας τον κωδικό.</string>
+    <string name="share_emitter_pair_title_done">Κοινή χρήση</string>
+    <string name="share_emitter_scan_subtitle">με την κάμερα του άλλου κινητού</string>
+    <string name="share_picker_search">Αναζήτηση</string>
+    <string name="share_picker_letter_symbols"># (ψηφία και σύμβολα)</string>
+    <string name="share_hub_notice_empty">Κανένα κομμάτι σε αυτήν την επιλογή.</string>
+    <string name="playlist_import_text_dir">Το Fostiva πρόκειται να διαβάσει το «%1$s». Αν είναι πακέτο, τα κομμάτια του θα αντιγραφούν στο %2$s.</string>
+    <string name="playlist_import_confirm">Εισαγωγή</string>
+    <string name="share_chooser_tracks">Κοινή χρήση %1$d κομματιών</string>
+    <string name="stat_period_today">σήμερα</string>
+    <string name="stat_period_week">τις τελευταίες 7 ημέρες</string>
+    <string name="stat_period_month">τις τελευταίες 30 ημέρες</string>
+    <string name="stat_period_year">τους τελευταίους 12 μήνες</string>
+    <string name="stat_period_lifetime">από τότε που χρησιμοποιείς το Fostiva</string>
+    <string name="stat_coverage_title_since">Από τότε που χρησιμοποιείς το Fostiva</string>
+    <string name="stat_coverage_title_year">Η μουσική σου χρονιά</string>
+    <string name="stat_coverage_first_day">Η πρώτη σου μέρα με μουσική</string>
+    <string name="stat_coverage_body">%1$s. Αξιοπιστία: %2$s.</string>
+    <string name="stat_confidence_emerging">Αναδυόμενη</string>
+    <string name="stat_confidence_preliminary">Προκαταρκτική</string>
+    <string name="stat_confidence_reliable">Αξιόπιστη</string>
+    <string name="stat_confidence_solid">Σταθερή</string>
+    <string name="stat_confidence_annual">Ετήσια</string>
+    <string name="stat_top_artist_first">Ο καλλιτέχνης που άκουσες περισσότερο</string>
+    <string name="stat_top_artist_ranked">Ο καλλιτέχνης σου #%1$d</string>
+    <string name="stat_top_artist_share">Καλλιτέχνης #%1$d %2$s: %3$s</string>
+    <string name="stat_top_song_first">Το κομμάτι που επανέλαβες περισσότερο</string>
+    <string name="stat_top_song_ranked">Το κομμάτι σου #%1$d</string>
+    <string name="stat_top_song_share">Κομμάτι #%1$d %2$s: %3$s</string>
+    <string name="stat_top_song_minutes_body">Το κομμάτι στο οποίο αφιέρωσες τον περισσότερο χρόνο %1$s — %2$s.</string>
+    <string name="stat_title_dash_value">%1$s — %2$s</string>
+    <string name="stat_top_genre_first">Το είδος που άκουσες περισσότερο</string>
+    <string name="stat_top_genre_ranked">Το είδος σου #%1$d</string>
+    <string name="stat_top_genre_share">Είδος #%1$d %2$s: %3$s</string>
+    <string name="stat_habits_title">%1$d%% των κομματιών ολοκληρώθηκαν</string>
+    <string name="stat_habits_body_completer">Τείνεις να φτάνεις μέχρι το τέλος.</string>
+    <string name="stat_habits_body_explorer">Εξερευνείς πολύ: το %1$d%% των κομματιών σου προσπερνιέται.</string>
+    <string name="stat_habits_share">%1$d%% των κομματιών παίχτηκαν ως το τέλος %2$s</string>
+    <string name="stat_hour_title">Η αγαπημένη σου ώρα: %1$s</string>
+    <string name="stat_hour_label">%1$d:00</string>
+    <string name="stat_hour_body">Αυτή είναι η ώρα της ημέρας που ακούς την περισσότερη μουσική %1$s.</string>
+    <string name="stat_hour_share">Πάντα στη μουσική γύρω στις %1$s</string>
+    <string name="stat_most_replayed_share">Το κομμάτι-εμμονή σου: %1$s</string>
+    <string name="stat_longest_session_body">Καμία διακοπή μεγαλύτερη από 20 λεπτά — όχι απαραίτητα το 100%% της μουσικής που ακούστηκε συνεχόμενα.</string>
+    <string name="stat_longest_session_share">Η μεγαλύτερη συνεδρία μου: %1$s</string>
+    <string name="stat_discovery_share">Η ανακάλυψη της στιγμής: %1$s</string>
+    <string name="stat_comeback_share">Επιστροφή στο %1$s</string>
+    <string name="stat_dormant_title">%1$d%% της βιβλιοθήκης σου</string>
+    <string name="stat_dormant_share">Το %1$d%% της βιβλιοθήκης μου δεν έχει παιχτεί ποτέ</string>
+    <string name="stat_contrast_body">Στη βιβλιοθήκη σου: %1$s (%2$d%%). Στις ακροάσεις σου: %3$s (%4$d%%).</string>
+    <string name="stat_contrast_artist_label">Πιο παρών καλλιτέχνης έναντι του πιο ακουσμένου</string>
+    <string name="stat_contrast_genre_label">Κυρίαρχο είδος έναντι του πιο ακουσμένου είδους</string>
+    <string name="stat_favorites_title">%1$d/%2$d αγαπημένα</string>
+    <string name="stat_favorites_body">παίχτηκαν %1$s.</string>
+    <string name="stat_favorites_share">%1$d από τα αγαπημένα μου παίχτηκαν %2$s</string>
+    <string name="stat_chart_ring_completed">ολοκληρώθηκαν ως το τέλος</string>
+    <string name="stat_chart_ring_favorites">αγαπημένα που παίχτηκαν</string>
+    <string name="stat_chart_ring_never">δεν παίχτηκαν ποτέ</string>
+    <string name="stat_chart_dual_library">Στη βιβλιοθήκη σου</string>
+    <string name="stat_chart_dual_listened">Στις ακροάσεις σου</string>
+    <string name="stats_tab_story">Ιστορία</string>
+    <string name="stats_tab_dashboard">Πίνακας ελέγχου</string>
+    <string name="stats_share_chooser">Κοινή χρήση του στατιστικού σου</string>
+    <plurals name="stat_coverage_active_days">
+        <item quantity="one">%1$d ενεργή ημέρα ακρόασης</item>
+        <item quantity="other">%1$d ενεργές ημέρες ακρόασης</item>
+    </plurals>
+    <plurals name="stat_total_body">
+        <item quantity="one">μουσικής %2$s, σε %1$d αναπαραγωγή.</item>
+        <item quantity="other">μουσικής %2$s, σε %1$d αναπαραγωγές.</item>
+    </plurals>
+    <plurals name="stat_top_artist_body">
+        <item quantity="one">%2$s %3$s — %1$d αναπαραγωγή.</item>
+        <item quantity="other">%2$s %3$s — %1$d αναπαραγωγές.</item>
+    </plurals>
+    <plurals name="stat_top_song_body">
+        <item quantity="one">%2$s %3$s — %1$d αναπαραγωγή.</item>
+        <item quantity="other">%2$s %3$s — %1$d αναπαραγωγές.</item>
+    </plurals>
+    <plurals name="stat_top_genre_body">
+        <item quantity="one">%2$s %3$s — %1$d αναπαραγωγή.</item>
+        <item quantity="other">%2$s %3$s — %1$d αναπαραγωγές.</item>
+    </plurals>
+    <plurals name="stat_diversity_title">
+        <item quantity="one">%1$d διαφορετικός καλλιτέχνης</item>
+        <item quantity="other">%1$d διαφορετικοί καλλιτέχνες</item>
+    </plurals>
+    <plurals name="stat_diversity_body">
+        <item quantity="one">%1$d διαφορετικό κομμάτι άκουσες %2$s.</item>
+        <item quantity="other">%1$d διαφορετικά κομμάτια άκουσες %2$s.</item>
+    </plurals>
+    <plurals name="stat_diversity_share">
+        <item quantity="one">%1$d καλλιτέχνης εξερευνήθηκε %2$s</item>
+        <item quantity="other">%1$d καλλιτέχνες εξερευνήθηκαν %2$s</item>
+    </plurals>
+    <plurals name="stat_most_replayed_body">
+        <item quantity="one">Το κομμάτι που επανέλαβες περισσότερο από την αρχή — %1$d άμεση επανάληψη.</item>
+        <item quantity="other">Το κομμάτι που επανέλαβες περισσότερο από την αρχή — %1$d άμεσες επαναλήψεις.</item>
+    </plurals>
+    <plurals name="stat_discovery_body">
+        <item quantity="one">Είχες αυτό το κομμάτι εδώ και %1$d ημέρα… και μόλις άρχισες να το ακούς.</item>
+        <item quantity="other">Είχες αυτό το κομμάτι εδώ και %1$d ημέρες… και μόλις άρχισες να το ακούς.</item>
+    </plurals>
+    <plurals name="stat_comeback_body">
+        <item quantity="one">Είχες να το ακούσεις %1$d ημέρα… και επέστρεψες.</item>
+        <item quantity="other">Είχες να το ακούσεις %1$d ημέρες… και επέστρεψες.</item>
+    </plurals>
+    <plurals name="stat_dormant_body">
+        <item quantity="one">%1$d κομμάτι δεν έχει παιχτεί ποτέ από τότε που χρησιμοποιείς το Fostiva.</item>
+        <item quantity="other">%1$d κομμάτια δεν έχουν παιχτεί ποτέ από τότε που χρησιμοποιείς το Fostiva.</item>
+    </plurals>
+    <string name="widget_no_playback">Δεν παίζει τίποτα</string>
+    <string name="auto_root_recent_subtitle">Τα τελευταία 30 κομμάτια που παίχτηκαν</string>
+    <string name="auto_root_playlists_subtitle">Οι λίστες αναπαραγωγής σου</string>
+    <string name="auto_root_artists_subtitle">Περιήγηση ανά καλλιτέχνη</string>
+    <string name="auto_root_albums_subtitle">Περιήγηση ανά άλμπουμ</string>
+    <string name="dj_progress_preparing">Προετοιμασία του DJ</string>
+    <string name="dj_progress_finalizing">Η ανάλυση ολοκληρώθηκε, οριστικοποίηση</string>
+    <string name="dj_progress_running">DJ: ανάλυση σε εξέλιξη (%1$d/%2$d κομμάτια)</string>
+    <string name="notification_channel_playback_name">Αναπαραγωγή Fostiva</string>
+    <string name="notification_channel_playback_desc">Χειριστήρια αναπαραγωγής ήχου του Fostiva</string>
+    <string name="notification_channel_shuffle_name">Έξυπνη τυχαία αναπαραγωγή</string>
+    <string name="notification_channel_shuffle_desc">Ειδοποιήσεις της Έξυπνης τυχαίας αναπαραγωγής του Fostiva</string>
+    <string name="eq_preset_flat">Επίπεδο</string>
+    <string name="eq_preset_bass_boost">Ενίσχυση μπάσων</string>
+    <string name="eq_preset_treble">Πρίμα</string>
+    <string name="eq_preset_vocal">Φωνή</string>
+    <string name="eq_preset_classical">Κλασική</string>
+    <string name="eq_preset_custom">Προσαρμοσμένο</string>
+    <string name="cast_err_no_ip">Το «%1$s» δεν έχει διεύθυνση IP.
+Ανανέωσε τη λίστα.</string>
+    <string name="cast_err_coordinator_no_ip">Ο συντονιστής «%1$s» δεν έχει διεύθυνση IP.</string>
+    <string name="cast_err_no_target">Κανένας έγκυρος προορισμός</string>
+    <string name="cast_err_no_phone_ip">Δεν βρέθηκε η διεύθυνση IP Wi-Fi του κινητού</string>
+    <string name="cast_err_speaker_failed">«%1$s»: %2$s</string>
+    <string name="cast_err_speaker_unreachable">Το «%1$s» δεν ανταποκρίνεται πια.
+Η αναπαραγωγή συνεχίζεται στο κινητό.</string>
+    <string name="cast_err_speaker_taken">Το «%1$s» χρησιμοποιείται από κάποιον άλλον (%2$s).
+Η αναπαραγωγή συνεχίζεται στο κινητό.</string>
+    <string name="cast_err_speaker_stopped">Το «%1$s» σταμάτησε από κάποιον άλλον.
+Η αναπαραγωγή συνεχίζεται στο κινητό.</string>
+    <string name="cast_err_not_started">Το «%1$s» δεν ξεκίνησε την αναπαραγωγή.
+Έλεγξε ότι το ηχείο δεν είναι σε λειτουργία TV/εισόδου γραμμής.</string>
+    <string name="cast_err_not_playing">Το «%1$s» δεν παίζει τη ροή (κατάσταση %2$s).
+%3$s</string>
+    <string name="cast_err_never_contacted">Το ηχείο ΔΕΝ επικοινώνησε ΠΟΤΕ με το κινητό (δεν ελήφθη κανένα αίτημα): τείχος προστασίας, απομόνωση Wi-Fi ή δίκτυο επισκεπτών, ή λάθος ανακοινωμένη IP (%1$s).</string>
+    <string name="cast_err_contacted_not_playing">Το ηχείο επικοινώνησε με το κινητό (%1$d αίτημα/αιτήματα) αλλά δεν παίζει τη ροή (κατάσταση %2$s): απορρίφθηκε η μορφή ή οι κεφαλίδες;</string>
+    <string name="cast_err_linein_switch">Το «%1$s» δεν μπόρεσε να μεταβεί στην είσοδο γραμμής του «%2$s».
+Έλεγξε ότι το Port είναι συνδεδεμένο και ότι η είσοδος γραμμής του είναι διαθέσιμη στην εφαρμογή Sonos.</string>
+    <string name="cast_err_linein_not_started">Το «%1$s» δεν ξεκίνησε την είσοδο γραμμής.</string>
+    <string name="cast_err_linein_silent">Η είσοδος γραμμής του «%1$s» δεν παίζει (κατάσταση %2$s).
+Έλεγξε το καλώδιο και την πηγή που είναι συνδεδεμένη στο Port.</string>
+    <string name="cast_err_linein_failed">Είσοδος γραμμής: %1$s</string>
+    <string name="cast_err_linein_no_reply">Το «%1$s» δεν ανταποκρίνεται πια.</string>
+    <string name="cast_err_linein_taken">Το «%1$s» χρησιμοποιείται από κάποιον άλλον (%2$s).
+Η είσοδος γραμμής δεν παίζει πια.</string>
+    <string name="cast_foreign_none">καμία πηγή πια</string>
+    <string name="cast_foreign_other_group">συνδεδεμένο σε άλλη ομάδα</string>
+    <string name="cast_foreign_queue">ουρά Sonos</string>
+    <string name="cast_foreign_line_in">είσοδος γραμμής</string>
+    <string name="cast_foreign_tv">TV</string>
+    <string name="cast_foreign_spotify">Spotify</string>
+    <string name="cast_foreign_streaming">υπηρεσία streaming / ραδιόφωνο</string>
+    <string name="cast_foreign_other">άλλη πηγή</string>
+    <string name="cast_upnp_error">Σφάλμα UPnP %1$d (HTTP %2$d): %3$s</string>
+    <string name="cast_upnp_401">άγνωστη ενέργεια</string>
+    <string name="cast_upnp_402">μη έγκυρα ορίσματα</string>
+    <string name="cast_upnp_501">η ενέργεια απέτυχε στο ηχείο</string>
+    <string name="cast_upnp_701">αδύνατη μετάβαση στην τρέχουσα κατάσταση (π.χ. το ηχείο είναι μέλος ομάδας ή η πηγή είναι κλειδωμένη)</string>
+    <string name="cast_upnp_702">κανένα περιεχόμενο</string>
+    <string name="cast_upnp_703">σφάλμα αναπαραγωγής</string>
+    <string name="cast_upnp_704">μη υποστηριζόμενη μορφή</string>
+    <string name="cast_upnp_705">κλειδωμένη μεταφορά</string>
+    <string name="cast_upnp_710">μη υποστηριζόμενη λειτουργία αναζήτησης</string>
+    <string name="cast_upnp_711">μη επιτρεπτός στόχος αναζήτησης</string>
+    <string name="cast_upnp_712">μη υποστηριζόμενη λειτουργία αναπαραγωγής</string>
+    <string name="cast_upnp_714">τύπος MIME που απορρίφθηκε από το ηχείο</string>
+    <string name="cast_upnp_715">περιεχόμενο απασχολημένο</string>
+    <string name="cast_upnp_716">ο πόρος δεν βρέθηκε (το ηχείο δεν μπόρεσε να φέρει το URL)</string>
+    <string name="cast_upnp_718">μη έγκυρο InstanceID</string>
+    <string name="cast_upnp_0">ο κωδικός UPnP λείπει από την απάντηση</string>
+    <string name="cast_upnp_other">κωδικός UPnP που δεν αναφέρεται εδώ</string>
+    <string name="cast_net_timeout">λήξη χρόνου (το ηχείο δεν ανταποκρίνεται)</string>
+    <string name="cast_net_refused">η σύνδεση απορρίφθηκε (ηχείο απενεργοποιημένο, άλλαξε η IP ή διαφορετικό δίκτυο)</string>
+    <string name="cast_net_unknown_host">η διεύθυνση του ηχείου δεν βρέθηκε</string>
+    <string name="cast_vm_volume_error">Ένταση: %1$s</string>
+    <string name="cast_vm_group_volume_error">Ένταση ομάδας: το «%1$s» δεν ανταποκρίνεται.</string>
+    <string name="cast_vm_unknown_error">Άγνωστο σφάλμα</string>
+    <string name="cast_vm_failure">%1$s: αποτυχία για %2$s. Έλεγξε ότι είναι ενεργοποιημένο.</string>
+    <string name="cast_vm_one_speaker">ένα ηχείο</string>
+    <string name="cast_vm_group_pending">Ζητήθηκε η ομάδα αλλά δεν εμφανίζεται ακόμη: πάτησε Ανανέωση.</string>
+    <string name="cast_vm_not_a_port">Το «%1$s» δεν είναι Port.</string>
+    <string name="cast_vm_busy_creating">Δημιουργία της ομάδας…</string>
+    <string name="cast_vm_busy_updating">Ενημέρωση της ομάδας…</string>
+    <string name="cast_vm_busy_dissolving">Διάλυση της ομάδας…</string>
+    <string name="cast_vm_busy_line_in">Προετοιμασία της εισόδου γραμμής…</string>
+    <string name="cast_vm_what_create">Δημιουργία ομάδας</string>
+    <string name="cast_vm_what_update">Ενημέρωση ομάδας</string>
+    <string name="cast_vm_what_dissolve">Διάλυση ομάδας</string>
+    <string name="cast_vm_what_line_in">Είσοδος γραμμής</string>
+    <string name="cast_group_select_two">Επίλεξε τουλάχιστον 2 ηχεία.</string>
+    <string name="cast_group_port_no_reply">Το Port «%1$s» δεν ανταποκρίνεται: δεν είναι δυνατή η προετοιμασία της εισόδου γραμμής.</string>
+    <string name="cast_wifi_connect_hint">Συνδέσου στο δίκτυο Wi-Fi των ηχείων Sonos σου</string>
+    <string name="delete_blocker_android11">Η διαγραφή αρχείων ήχου απαιτεί Android 11 ή νεότερο. Μπορείς να διαγράψεις αυτά τα αρχεία από τη διαχείριση αρχείων του κινητού σου.</string>
+    <string name="delete_event_cancelled">Η διαγραφή ακυρώθηκε</string>
+    <string name="delete_event_one">Το κομμάτι διαγράφηκε</string>
+    <string name="delete_failure_still_exists">«%1$s»: το αρχείο υπάρχει ακόμη</string>
+    <string name="delete_failure_refused">«%1$s»: η διαγραφή απορρίφθηκε από το σύστημα</string>
+    <string name="delete_failure_unexpected">Μη αναμενόμενο σφάλμα: %1$s</string>
+    <string name="meta_fail_no_valid_track">Κανένα έγκυρο κομμάτι.</string>
+    <string name="meta_fail_permission_denied">Η άδεια απορρίφθηκε: δεν τροποποιήθηκε κανένα αρχείο.</string>
+    <string name="meta_fail_format">η μορφή «%1$s» δεν μπορεί να επεξεργαστεί</string>
+    <string name="meta_fail_artwork_missing">η εικόνα εξωφύλλου δεν βρέθηκε</string>
+    <string name="meta_fail_space">δεν υπάρχει αρκετός ελεύθερος χώρος για το αντίγραφο εργασίας</string>
+    <string name="meta_fail_verify">η επαλήθευση μετά την εγγραφή απέτυχε: ορισμένα πεδία δεν αποθηκεύτηκαν</string>
+    <string name="meta_fail_interrupted_restored">η εγγραφή διακόπηκε — το αρχικό αρχείο επαναφέρθηκε</string>
+    <string name="meta_fail_interrupted_not_restored">η εγγραφή διακόπηκε ΚΑΙ η επαναφορά είναι αδύνατη</string>
+    <string name="meta_fail_tags_but">οι ετικέτες αποθηκεύτηκαν, αλλά %1$s</string>
+    <string name="meta_fail_move_refused">Το Android απέρριψε την αλλαγή</string>
+    <string name="meta_fail_path_unreadable">η νέα διαδρομή δεν είναι αναγνώσιμη μετά την αλλαγή</string>
+    <string name="meta_fail_folder_refused">ο φάκελος απορρίφθηκε από το Android — επιτρεπόμενοι φάκελοι: %1$s</string>
+    <string name="meta_fail_access_denied">η πρόσβαση απορρίφθηκε</string>
+    <string name="meta_fail_moved_db">το αρχείο μετακινήθηκε αλλά η βιβλιοθήκη δεν ενημερώθηκε</string>
+    <string name="meta_fail_not_in_library">δεν βρέθηκε στη βιβλιοθήκη</string>
+    <string name="meta_failure_item">«%1$s»: %2$s</string>
+    <string name="meta_event_saved">Τα μεταδεδομένα αποθηκεύτηκαν</string>
+    <string name="meta_event_applied">Η επεξεργασία εφαρμόστηκε: «%1$s»</string>
+    <string name="meta_event_deferred_failed">Η αναβαλλόμενη επεξεργασία απέτυχε για το «%1$s»: %2$s</string>
+    <string name="meta_blocker_android11">Το κινητό σου δεν υποστηρίζει αυτήν τη λειτουργία: η επεξεργασία μεταδεδομένων απαιτεί Android 11 ή νεότερο (τρέχουσα έκδοση: Android %1$s).</string>
+    <string name="meta_blocker_missing">Αυτό το αρχείο δεν βρίσκεται στο κινητό.</string>
+    <string name="meta_blocker_formats">Τα μεταδεδομένα των αρχείων %1$s δεν μπορούν να επεξεργαστούν. Μορφές που επεξεργάζονται: %2$s.</string>
+    <string name="meta_note_format_ignored">%1$d αρχείο(α) αγνοήθηκαν — η μορφή δεν επεξεργάζεται (%2$s)</string>
+    <string name="meta_note_missing_ignored">%1$d αρχείο(α) δεν βρέθηκαν, αγνοήθηκαν</string>
+    <plurals name="delete_event_many">
+        <item quantity="one">%1$d κομμάτι διαγράφηκε</item>
+        <item quantity="other">%1$d κομμάτια διαγράφηκαν</item>
+    </plurals>
+    <plurals name="meta_event_many">
+        <item quantity="one">%1$d κομμάτι επεξεργάστηκε</item>
+        <item quantity="other">%1$d κομμάτια επεξεργάστηκαν</item>
+    </plurals>
+    <string name="port_err_not_a_pack">Αυτό το αρχείο δεν είναι πακέτο λίστας αναπαραγωγής Fostiva.</string>
+    <string name="port_err_pack_newer">Αυτό το πακέτο δημιουργήθηκε από πιο πρόσφατη έκδοση του Fostiva. Ενημέρωσε την εφαρμογή.</string>
+    <string name="port_err_no_space">Ανεπαρκής χώρος: χρειάζονται περίπου %1$s MB, απομένουν %2$s MB.</string>
+    <string name="port_err_nothing_readable">Κανένα κομμάτι αυτής της λίστας αναπαραγωγής δεν μπόρεσε να διαβαστεί.</string>
+    <string name="port_err_nothing_exportable">Αυτή η λίστα αναπαραγωγής δεν περιέχει κανένα κομμάτι που να εξάγεται.</string>
+    <string name="port_err_no_recognized">Αυτό το αρχείο δεν περιέχει κανένα αναγνωρισμένο κομμάτι.</string>
+    <string name="port_err_no_audio_in_folder">Κανένα αρχείο ήχου σε αυτόν τον φάκελο.</string>
+    <string name="port_err_cannot_open">Δεν ήταν δυνατό το άνοιγμα του επιλεγμένου αρχείου.</string>
+    <string name="port_err_too_big">Αυτό το αρχείο είναι πολύ μεγάλο για να είναι λίστα αναπαραγωγής.</string>
+    <string name="port_err_manifest_unreadable">Το μανιφέστο αυτού του πακέτου δεν είναι αναγνώσιμο.</string>
+    <string name="port_err_manifest_empty">Το μανιφέστο αυτού του πακέτου δεν περιέχει κανένα κομμάτι.</string>
+    <string name="port_err_too_many">Αυτό το πακέτο περιέχει πάρα πολλά κομμάτια.</string>
+    <string name="port_err_cannot_write_target">Δεν ήταν δυνατή η εγγραφή στην επιλεγμένη θέση.</string>
+    <string name="port_err_cache_space">Δεν υπάρχει αρκετός χώρος για την προετοιμασία του πακέτου (%1$s MB). Χρησιμοποίησε αντί γι’ αυτό το «Αποθήκευση».</string>
+    <string name="port_progress_reading_playlist">Ανάγνωση της λίστας αναπαραγωγής</string>
+    <string name="port_progress_searching_device">Αναζήτηση των κομματιών σε αυτήν τη συσκευή</string>
+    <string name="port_progress_reading_pack">Ανάγνωση του πακέτου</string>
+    <string name="port_progress_checking_present">Αναζήτηση κομματιών που υπάρχουν ήδη</string>
+    <string name="port_progress_copying">Αντιγραφή των κομματιών</string>
+    <string name="port_progress_exploring">Εξερεύνηση του φακέλου</string>
+    <string name="port_progress_recognizing">Αναγνώριση των αρχείων</string>
+    <string name="port_progress_exploring_count">Εξερεύνηση του φακέλου (%1$d αρχείο(α) ήχου)</string>
+    <string name="port_progress_hashing">Υπολογισμός αθροισμάτων ελέγχου</string>
+    <string name="port_progress_adding">Προσθήκη των κομματιών</string>
+    <string name="port_progress_finalizing">Οριστικοποίηση</string>
+    <string name="port_progress_preparing">Προετοιμασία…</string>
+    <string name="port_existing_ask_title">Αυτή η λίστα υπάρχει ήδη</string>
+    <string name="port_existing_ask_message">Έχεις ήδη μια λίστα με όνομα «%1$s». Τραγούδια — δική σου: %2$d · εισαγόμενη: %3$d · νέα: %4$d. Τι θέλεις να κάνεις;</string>
+    <string name="port_existing_ask_add">Προσθήκη των νέων τραγουδιών</string>
+    <string name="port_existing_ask_replace">Αντικατάσταση του περιεχομένου</string>
+    <string name="port_import_update_add_done">Η «%1$s» ενημερώθηκε — προστέθηκαν: %2$d · υπήρχαν ήδη: %3$d · στο αρχείο: %4$d.</string>
+    <string name="port_import_update_replace_done">Η «%1$s» αντικαταστάθηκε — τώρα: %2$d · προστέθηκαν: %3$d · αφαιρέθηκαν: %4$d.</string>
+    <string name="port_favorites_ask_title">Προσθήκη στα αγαπημένα;</string>
+    <string name="port_favorites_ask_message">Η λίστα «%1$s» μοιάζει με τα Αγαπημένα σου. Να προστεθούν τα τραγούδια της στα Αγαπημένα αντί να δημιουργηθεί νέα λίστα;</string>
+    <string name="port_favorites_ask_add">Προσθήκη στα αγαπημένα</string>
+    <string name="port_favorites_ask_create">Δημιουργία νέας λίστας</string>
+    <string name="port_import_favorites_done">Τα Αγαπημένα ενημερώθηκαν — νέα: %1$d · ήδη υπήρχαν: %2$d · στο αρχείο: %3$d.</string>
+    <string name="port_fail_item">%1$s — %2$s</string>
+    <string name="port_fail_copy_android10">η αντιγραφή είναι αδύνατη πριν από το Android 10</string>
+    <string name="port_fail_not_in_library">αντιγράφηκε αλλά δεν βρέθηκε στη βιβλιοθήκη (εκτέλεσε σάρωση)</string>
+    <string name="port_fail_not_in_archive">λείπει από το αρχείο</string>
+    <string name="port_fail_cannot_create">δεν είναι δυνατή η δημιουργία του αρχείου</string>
+    <string name="port_fail_corrupt">κατεστραμμένο αρχείο (διαφορετικό άθροισμα ελέγχου)</string>
+    <string name="port_missing_not_in_library">%1$s — δεν υπάρχει στη βιβλιοθήκη Fostiva</string>
+    <string name="port_title_export">Εξαγωγή της «%1$s»</string>
+    <string name="port_title_preparing">Προετοιμασία της «%1$s»</string>
+    <string name="port_title_import">Εισαγωγή λίστας αναπαραγωγής</string>
+    <string name="port_title_folder">Λίστα αναπαραγωγής από φάκελο</string>
+    <string name="port_export_done_title">Η εξαγωγή ολοκληρώθηκε</string>
+    <string name="port_what_pack">Πακέτο</string>
+    <string name="port_what_list">Λίστα %1$s</string>
+    <string name="port_verb_saved">αποθηκεύτηκε</string>
+    <string name="port_verb_ready">έτοιμο</string>
+    <string name="port_share_impossible_title">Η κοινή χρήση είναι αδύνατη</string>
+    <string name="port_share_impossible">Καμία εφαρμογή δεν μπορεί να λάβει αυτό το αρχείο: %1$s</string>
+    <string name="port_failed_generic">Απέτυχε: %1$s</string>
+    <string name="port_hint_list">Κανένα από αυτά τα κομμάτια δεν βρίσκεται σε αυτήν τη συσκευή. Ζήτα ένα πλήρες πακέτο (.zip) από το άτομο που σου έστειλε τη λίστα αναπαραγωγής.</string>
+    <string name="port_hint_folder">Κανένα αρχείο αυτού του φακέλου δεν υπάρχει στη βιβλιοθήκη Fostiva. Έλεγξε ότι ο φάκελος δεν έχει εξαιρεθεί στις ρυθμίσεις και εκτέλεσε ξανά σάρωση.</string>
+    <string name="port_hint_pack">Κανένα κομμάτι αυτού του πακέτου δεν μπόρεσε να προστεθεί.</string>
+    <string name="port_import_none">Δεν δημιουργήθηκε λίστα αναπαραγωγής. %1$s</string>
+    <string name="port_import_main_pack">«%1$s»: %2$d από %3$d κομμάτι(α) στη λίστα αναπαραγωγής (%4$d αντιγράφηκαν, %5$d ήδη στη συσκευή).</string>
+    <string name="port_import_main_other">«%1$s»: %2$d από %3$d κομμάτι(α) στη λίστα αναπαραγωγής.</string>
+    <string name="port_import_missing_list">
+
+%1$d κομμάτι(α) δεν βρίσκονται σε αυτήν τη συσκευή και δεν μπόρεσαν να προστεθούν. Για να τα λάβεις, ζήτα ένα πλήρες πακέτο (.zip) από το άτομο που σου έστειλε τη λίστα αναπαραγωγής.</string>
+    <string name="port_import_missing_other">
+
+%1$d αρχείο(α) δεν υπάρχουν στη βιβλιοθήκη Fostiva και δεν προστέθηκαν.</string>
+    <string name="dj_ready_almost">Το DJ είναι σχεδόν έτοιμο: αναλύθηκαν αρκετά κομμάτια, οριστικοποίηση του ευρετηρίου (%1$d/%2$d) — στο μεταξύ τυχαία αναπαραγωγή</string>
+    <string name="dj_unavailable">Το DJ δεν είναι διαθέσιμο προς το παρόν: αναλύθηκαν %1$d/%2$d κομμάτια (%3$d%%). Ενεργοποιείται μόλις αναλυθούν %4$d κομμάτια (70%% της βιβλιοθήκης ή 4.000 κομμάτια) — στο μεταξύ τυχαία αναπαραγωγή</string>
+    <plurals name="port_export_message_pack">
+        <item quantity="one">%2$s %3$s: %1$d κομμάτι — %4$s MB.</item>
+        <item quantity="other">%2$s %3$s: %1$d κομμάτια — %4$s MB.</item>
+    </plurals>
+    <plurals name="port_export_message_list">
+        <item quantity="one">%2$s %3$s: %1$d κομμάτι.</item>
+        <item quantity="other">%2$s %3$s: %1$d κομμάτια.</item>
+    </plurals>
+    <plurals name="port_export_unreadable">
+        <item quantity="one">%1$d μη αναγνώσιμο κομμάτι δεν συμπεριλήφθηκε.</item>
+        <item quantity="other">%1$d μη αναγνώσιμα κομμάτια δεν συμπεριλήφθηκαν.</item>
+    </plurals>
+    <plurals name="port_more_lines">
+        <item quantity="one">… και %1$d ακόμη</item>
+        <item quantity="other">… και %1$d ακόμη</item>
+    </plurals>
+    <string name="stat_total_share">%1$s μουσικής %2$s</string>
+    <string name="cast_volume_group_label">Ομάδα</string>
+
+    <string name="auto_root_library">Βιβλιοθήκη</string>
+    <string name="auto_root_library_subtitle">Είδη, πρόσφατα και όλα τα κομμάτια</string>
+    <string name="auto_library_genres">Είδη</string>
+    <string name="auto_library_genres_subtitle">Περιήγηση ανά είδος</string>
+    <string name="auto_library_tracks">Όλα τα κομμάτια</string>
+    <string name="auto_library_tracks_subtitle">Ό,τι υπάρχει στο τηλέφωνό σας</string>
+    <string name="auto_play_all">Αναπαραγωγή όλων</string>
+    <string name="auto_unknown_album">Άγνωστο άλμπουμ</string>
+    <string name="auto_action_mode_linear">Λειτουργία: με τη σειρά</string>
+    <string name="auto_action_mode_dj">Λειτουργία: AI DJ</string>
+    <string name="auto_action_mode_shuffle">Λειτουργία: τυχαία</string>
+    <string name="auto_action_repeat_off">Επανάληψη: ανενεργή</string>
+    <string name="auto_action_repeat_all">Επανάληψη: όλα</string>
+    <string name="auto_action_repeat_one">Επανάληψη: μία φορά</string>
+    <string name="auto_action_favorite_add">Προσθήκη στα αγαπημένα</string>
+    <string name="auto_action_favorite_remove">Αφαίρεση από τα αγαπημένα</string>
+</resources>

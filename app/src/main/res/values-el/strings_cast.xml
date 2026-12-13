@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Diffusion vers les enceintes (grec) : panneau Cast, groupes Sonos, entrée Aux. Règles : voir strings_common.xml. -->
+<resources>
+
+    <string name="cast_section_network_outputs">Έξοδοι δικτύου</string>
+    <string name="cast_audio_output">Έξοδος ήχου</string>
+    <string name="cast_refresh">Ανανέωση</string>
+    <string name="cast_wifi_speakers">Ηχεία Wi-Fi</string>
+    <string name="cast_searching">Αναζήτηση…</string>
+    <string name="cast_no_speaker_found">Δεν βρέθηκε κανένα ηχείο.\nΈλεγξε ότι είσαι στο ίδιο δίκτυο Wi-Fi\nκαι μετά πάτησε Ανανέωση.</string>
+    <string name="cast_sonos_groups">Ομάδες Sonos</string>
+    <string name="cast_sonos_ports_line_in">Sonos Ports · Είσοδος γραμμής</string>
+    <string name="cast_create_group">Δημιουργία ομάδας</string>
+    <string name="cast_line_in_title">Είσοδος γραμμής · %1$s</string>
+    <string name="cast_line_in_explanation">Το Port «%1$s» γίνεται η πηγή της ομάδας: τα επιλεγμένα ηχεία συνδέονται σε αυτό. Κανένα επιλεγμένο ηχείο = το Port παίζει μόνο του.</string>
+    <string name="cast_line_in_play">Αναπαραγωγή της εισόδου γραμμής</string>
+    <string name="cast_line_in_playing">Η είσοδος γραμμής παίζει</string>
+    <string name="cast_line_in_source_tap">Port · Πηγή ήχου (είσοδος γραμμής) — πάτησε για να επιλέξεις τα ηχεία</string>
+    <string name="cast_line_in_source">Port · Πηγή ήχου (είσοδος γραμμής)</string>
+    <string name="cast_phone">Τηλέφωνο</string>
+    <string name="cast_active_output">Ενεργή έξοδος</string>
+    <string name="cast_local_playback">Τοπική αναπαραγωγή</string>
+    <string name="cast_in_group_hint">Sonos · Σε ομάδα (αν το επιλέξεις μόνο του, βγαίνει από την ομάδα)</string>
+    <string name="cast_port_line_output">Port · έξοδος γραμμής</string>
+    <string name="cast_group_title">Ομάδα Sonos · %1$d ηχεία</string>
+    <string name="cast_group_hide_speakers">Απόκρυψη των ηχείων</string>
+    <string name="cast_group_adjust_speakers">Ρύθμιση κάθε ηχείου</string>
+    <string name="cast_group_edit">Επεξεργασία της ομάδας</string>
+    <string name="cast_group_volume">Ένταση ομάδας</string>
+    <string name="cast_coordinator_suffix"> · συντονιστής</string>
+    <string name="cast_in_group_suffix"> · Σε ομάδα</string>
+    <string name="cast_volume_toast">%1$s · %2$d%%</string>
+
+    <!-- ── Éditeur de groupe ───────────────────────────────────────────── -->
+    <string name="cast_editor_cd">Επεξεργασία ομάδας</string>
+    <string name="cast_editor_title_create">Δημιουργία ομάδας</string>
+    <string name="cast_editor_title_edit">Επεξεργασία της ομάδας</string>
+    <string name="cast_editor_button_create">Δημιουργία της ομάδας</string>
+    <string name="cast_editor_button_update">Ενημέρωση</string>
+    <string name="cast_editor_volume">Ένταση ομάδας</string>
+    <string name="cast_editor_volume_will_apply">Αυτή η ένταση θα εφαρμοστεί στην ομάδα.</string>
+    <string name="cast_editor_volume_kept">Οι τρέχουσες εντάσεις διατηρούνται όσο δεν αγγίζεις το ρυθμιστικό.</string>
+    <string name="cast_editor_dissolve">Διάλυση της ομάδας</string>
+    <string name="cast_editor_coordinator">Συντονιστής ομάδας</string>
+    <string name="cast_editor_will_leave_group">Θα φύγει από την τρέχουσα ομάδα του</string>
+    <string name="cast_editor_selected_cd">Επιλεγμένο</string>
+
+</resources>

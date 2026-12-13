@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Partage hors ligne par navigateur « Sans Fostiva » (English) : choix du mode, QR codes des titres, page web servie au récepteur. Règles : voir strings_common.xml. -->
+<resources>
+
+    <string name="share_hub_receive_text_v2">The other person starts the sharing. If you both have Fostiva, scan their code with your phone’s camera or bring the two phones together (NFC): Fostiva opens by itself. If you do not have Fostiva, they can choose “Without Fostiva”: you just scan two codes and download in your browser.</string>
+    <string name="share_mode_title">How will the other person receive it?</string>
+    <string name="share_mode_fostiva_title">With Fostiva on both phones</string>
+    <string name="share_mode_fostiva_desc">The simplest and most complete way: files are checked and encrypted, and the analyses are sent too.</string>
+    <string name="share_mode_web_title">Without Fostiva / without Internet</string>
+    <string name="share_mode_web_desc">The other person only needs a camera and a web browser. No app and no Internet needed.</string>
+    <string name="share_mode_web_notice">In this mode, songs are sent as plain files: no encryption beyond the temporary Wi-Fi password, no analyses and no duplicate check. Only people who join the temporary Wi-Fi (shown by the codes) can download them.</string>
+    <string name="share_web_qr_title">Sharing songs</string>
+    <string name="share_web_qr_step2_title">2. Download the songs</string>
+    <string name="share_web_qr_step2_desc">Once connected to the Wi-Fi, your friend scans this second code: their browser opens the list of songs to download.</string>
+    <string name="share_web_qr_downloaded">%1$s received</string>
+    <string name="share_web_page_title">Songs shared with Fostiva</string>
+    <string name="share_web_page_intro">%1$s · %2$s, ready to download. Tap a song, or download everything at once.</string>
+    <string name="share_web_page_download">Download</string>
+    <string name="share_web_page_download_all">Download all (ZIP)</string>
+    <string name="share_web_page_zip_hint">The ZIP file shows no progress bar: keep this page open until the download ends.</string>
+    <string name="share_web_page_footer">Shared from a phone with Fostiva. This page works without Internet.</string>
+
+</resources>

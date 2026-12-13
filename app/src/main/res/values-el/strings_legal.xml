@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Préférences › Crédits et licences, écran de démarrage -->
+    <string name="settings_page_credits">Συντελεστές και άδειες</string>
+    <string name="settings_credits_summary">Ποιος έφτιαξε το Fostiva, μοντέλα ΤΝ, ελεύθερο λογισμικό</string>
+    <string name="settings_section_legal">Νομικές πληροφορίες</string>
+    <string name="splash_license_line">Πηγαίος κώδικας με άδεια %1$s</string>
+    <string name="splash_badge_description">Συντελεστές: %1$s</string>
+    <string name="splash_logo_description">Λογότυπο Fostiva</string>
+    <string name="credits_intro">Fostiva %1$s. Ευχαριστούμε όλους όσοι με τη δουλειά τους κάνουν αυτή την εφαρμογή εφικτή.</string>
+    <string name="credits_section_app">Η εφαρμογή</string>
+    <string name="credits_code_title">Πηγαίος κώδικας του Fostiva</string>
+    <string name="credits_code_body">Ο πηγαίος κώδικας του Fostiva δημοσιεύεται με άδεια %1$s: μπορείς να τον χρησιμοποιείς, να τον μελετάς, να τον μοιράζεσαι και να τον βελτιώνεις σύμφωνα με τους όρους της. Τα μοντέλα ΤΝ, το λογότυπο και το ελεύθερο λογισμικό παρακάτω έχουν δικές τους άδειες.</string>
+    <string name="credits_link_gpl">Διάβασε την άδεια</string>
+    <string name="credits_role_development">Ανάπτυξη</string>
+    <string name="credits_role_logo">Λογότυπο</string>
+    <string name="credits_section_ai">Τεχνητή νοημοσύνη</string>
+    <string name="credits_section_ai_intro">Ο DJ ΤΝ αναλύει τη μουσική σου στο τηλέφωνό σου με προεκπαιδευμένα μοντέλα.</string>
+    <string name="credits_mtg_title">Μοντέλα Essentia — MTG-UPF</string>
+    <string name="credits_mtg_body">Μοντέλα που χρησιμοποιούνται:</string>
+    <string name="credits_link_essentia">Σελίδα των μοντέλων Essentia</string>
+    <string name="credits_mtg_license_line">Άδεια: %1$s</string>
+    <string name="credits_mtg_modified">Τα μοντέλα μετατράπηκαν σε μορφή TFLite (το ONNX διατηρήθηκε όπως δημοσιεύτηκε)· καμία άλλη τροποποίηση.</string>
+    <string name="credits_mtg_not_gpl">Αυτά τα αρχεία δεν καλύπτονται από την άδεια GPL v3 του κώδικα.</string>
+    <string name="credits_mtg_noncommercial">Μόνο για μη εμπορική χρήση.</string>
+    <string name="credits_mtg_no_endorsement">Το Fostiva είναι ανεξάρτητο έργο: δεν υποστηρίζεται ούτε εγκρίνεται από το MTG ή το Universitat Pompeu Fabra.</string>
+    <string name="credits_refs_title">Επιστημονικές αναφορές</string>
+    <string name="credits_refs_body">Οι δημιουργοί του Essentia ζητούν να αναφέρονται αυτές οι εργασίες όταν χρησιμοποιούνται τα μοντέλα τους:</string>
+    <string name="credits_section_libs">Ελεύθερο λογισμικό</string>
+    <string name="credits_section_libs_intro">Το Fostiva χτίστηκε με αυτά τα ελεύθερα στοιχεία. Ευχαριστούμε τους δημιουργούς τους.</string>
+    <string name="credits_section_external">Εξωτερικός σύνδεσμος</string>
+    <string name="credits_external_title">Σύνδεσμος λήψης τραγουδιών (Notube)</string>
+    <string name="credits_external_body">Το κουμπί λήψης της σελίδας Αναπαραγωγής ανοίγει, στο πρόγραμμα περιήγησής σου, έναν ιστότοπο τρίτου για λήψη από το YouTube (Notube). Δεν αποτελεί μέρος του Fostiva και το Fostiva δεν τον ελέγχει. Οι όροι χρήσης του εμφανίζονται πριν από την πρώτη χρήση: δεσμεύεσαι να τον χρησιμοποιείς νόμιμα και μόνο για αρχεία που θα μπορούσες να είχες αποκτήσει νόμιμα με άλλον τρόπο.</string>
+    <string name="credits_footer">Για οποιαδήποτε πρόσθετη πληροφορία, γράψε στο %1$s.</string>
+    <string name="credits_browser_error">Δεν βρέθηκε πρόγραμμα περιήγησης σε αυτό το τηλέφωνο.</string>
+
+    <!-- Conditions d'utilisation du lien de téléchargement (Notube) -->
+    <string name="notube_terms_heading">Όροι χρήσης αυτού του συνδέσμου</string>
+    <string name="notube_terms_s1_t">1. Τι είναι αυτός ο σύνδεσμος</string>
+    <string name="notube_terms_s1_b">Αυτό το κουμπί ανοίγει, στο πρόγραμμα περιήγησής σου, έναν ιστότοπο τρίτου που ονομάζεται Notube. Είναι εργαλείο λήψης από το YouTube. Ο ιστότοπος αυτός δεν δημιουργείται, δεν λειτουργεί, δεν ελέγχεται και δεν εγκρίνεται από το Fostiva ή τους προγραμματιστές του. Το Fostiva δεν φιλοξενεί, δεν αντιγράφει, δεν κατεβάζει και δεν έχει πρόσβαση σε κανένα περιεχόμενο, και δεν ελέγχει τι κατεβάζεις.</string>
+    <string name="notube_terms_s2_t">2. Οι δεσμεύσεις σου</string>
+    <string name="notube_terms_s2_b">Χρησιμοποιώντας αυτόν τον σύνδεσμο μέσω του Fostiva, δεσμεύεσαι να τον χρησιμοποιείς με απολύτως νόμιμο τρόπο και μόνο για αρχεία που θα μπορούσες να είχες αποκτήσει με άλλον, απολύτως νόμιμο τρόπο: δικό σου περιεχόμενο, έργα δημόσιου τομέα, περιεχόμενο με ελεύθερη άδεια (όπως Creative Commons) που επιτρέπει την αντιγραφή, ή περιεχόμενο που ο δικαιούχος σου έχει επιτρέψει να κατεβάσεις. Δεσμεύεσαι επίσης να σέβεσαι τα πνευματικά δικαιώματα, τους όρους χρήσης των σχετικών ιστότοπων (συμπεριλαμβανομένου του YouTube) και τους νόμους που ισχύουν για σένα.</string>
+    <string name="notube_terms_s3_t">3. Καμία παρότρυνση</string>
+    <string name="notube_terms_s3_b">Το Fostiva δεν σε παροτρύνει να αντιγράφεις προστατευμένο περιεχόμενο. Η λήψη περιεχομένου χωρίς την άδεια των δικαιούχων μπορεί να είναι παράνομη στη χώρα σου και να σε εκθέσει σε αστικές ή ποινικές κυρώσεις.</string>
+    <string name="notube_terms_s4_t">4. Η ευθύνη σου</string>
+    <string name="notube_terms_s4_b">Μόνο εσύ ευθύνεσαι για τον τρόπο που χρησιμοποιείς αυτόν τον σύνδεσμο και για ό,τι κατεβάζεις. Στο μέγιστο βαθμό που επιτρέπει ο νόμος, το Fostiva και οι προγραμματιστές του δεν φέρουν ευθύνη για το περιεχόμενο που κατεβάζεις, για τη χρήση του ή για οποιαδήποτε ζημιά ή απώλεια σχετίζεται με τον ιστότοπο τρίτου (διαφημίσεις, κακόβουλες σελίδες, συλλογή δεδομένων, μη διαθεσιμότητα…). Τίποτα σε αυτή την ειδοποίηση δεν αφαιρεί τα δικαιώματα που σου παρέχει ο νόμος ως καταναλωτή.</string>
+    <string name="notube_terms_s5_t">5. Ιστότοπος τρίτου</string>
+    <string name="notube_terms_s5_b">Ο ιστότοπος αυτός έχει τους δικούς του όρους, τη δική του πολιτική απορρήτου, cookies και διαφημίσεις, που το Fostiva δεν ελέγχει. Μπορεί να αλλάξει ή να εξαφανιστεί ανά πάσα στιγμή. Πρόσεχε: μπορεί να ανοίξουν σελίδες με διαφημίσεις. Αγνόησέ τες, γύρισε πίσω και μην εγκαταστήσεις ποτέ οτιδήποτε σου ζητηθεί. Το Fostiva δεν λαμβάνει καμία πληροφορία από αυτόν.</string>
+    <string name="notube_terms_s6_t">6. Απόδειξη της συμφωνίας σου</string>
+    <string name="notube_terms_s6_b">Όταν τσεκάρεις το πλαίσιο, το Fostiva αποθηκεύει μόνο στο τηλέφωνό σου, και δεν στέλνει πουθενά, την ημερομηνία και ώρα της συμφωνίας σου, την έκδοση αυτού του κειμένου και την έκδοση της εφαρμογής. Μοναδικός σκοπός είναι να υπάρχει ίχνος ότι ενημερώθηκες και ότι ανέλαβες αυτές τις δεσμεύσεις.</string>
+    <string name="notube_terms_s7_t">7. Αν δεν συμφωνείς</string>
+    <string name="notube_terms_s7_b">Μην τσεκάρεις το πλαίσιο και μην συνεχίσεις. Το Fostiva λειτουργεί άψογα χωρίς αυτόν τον σύνδεσμο.</string>
+    <string name="notube_terms_checkbox">Διάβασα αυτούς τους όρους και τους αποδέχομαι. Δεσμεύομαι να χρησιμοποιώ αυτόν τον σύνδεσμο μόνο νόμιμα και μόνο για αρχεία που θα μπορούσα να είχα αποκτήσει νόμιμα με άλλον τρόπο.</string>
+    <string name="notube_terms_accepted_on">Αποδέχθηκες αυτούς τους όρους στις %1$s.</string>
+    <string name="notube_terms_reminder">Αποδέχθηκες τους όρους χρήσης αυτού του συνδέσμου στις %1$s: μόνο νόμιμη χρήση, για αρχεία που θα μπορούσες να είχες αποκτήσει νόμιμα με άλλον τρόπο.</string>
+    <string name="notube_terms_read">Διάβασε τους όρους</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Outils externes : lien facultatif vers un site tiers (fichier supprimable avec la fonction, voir ExternalTools.kt) (values-zh). Règles : voir strings_common.xml.
+-->
+<resources>
+    <string name="settings_page_external_tools">外部工具</string>
+    <string name="settings_section_external_tools">外部工具</string>
+    <string name="settings_external_tools_summary">指向第三方网站的可选链接</string>
+    <string name="settings_external_tools_intro">一个指向独立网站的可选快捷方式，默认关闭。</string>
+    <string name="settings_external_tools_toggle">显示链接</string>
+    <string name="settings_external_tools_toggle_desc">开启前会先请您确认。您可以随时关闭。</string>
+    <string name="settings_external_tools_open">打开网站</string>
+    <string name="settings_external_tools_open_desc">在您的浏览器中打开。Fostiva 不会向该网站发送任何内容。</string>
+    <string name="settings_external_tools_no_browser">没有可用的浏览器来打开此链接。</string>
+    <string name="settings_external_tools_notes_title">请阅读</string>
+    <string name="settings_external_tools_note_independent">Fostiva 不托管、提供、运营、推荐或认可这项第三方服务，也与它或任何平台没有关联。该按钮只会在您的浏览器中打开其网站。</string>
+    <string name="settings_external_tools_note_terms">该服务是独立的，有自己的使用条款和隐私政策，Fostiva 无法控制。</string>
+    <string name="settings_external_tools_note_responsibility">您有责任遵守版权法以及所用平台的条款。只复制您有权复制的内容：您自己的内容、公共领域内容、许可协议允许的内容，或已获权利人许可的内容。Fostiva 不鼓励复制受保护的内容。</string>
+    <string name="settings_external_tools_note_nodata">Fostiva 不会向该网站发送任何内容：没有地址、没有剪贴板内容、没有标识符。</string>
+    <string name="settings_external_tools_note_removal">此链接可能随时被移除，恕不另行通知。</string>
+    <string name="settings_external_tools_consent_title">继续之前</string>
+    <string name="settings_external_tools_consent_check">我已阅读以上说明，并理解我需对自己在该网站上的行为负责。</string>
+    <string name="settings_external_tools_consent_confirm">开启</string>
+</resources>

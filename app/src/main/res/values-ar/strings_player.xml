@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Lecteur (arabe) : page Lecture, mini-lecteur, file, minuteur d'arrêt, Notube. Règles : voir strings_common.xml. -->
+<resources>
+
+    <!-- ── Commandes de lecture ────────────────────────────────────────── -->
+    <string name="player_queue">قائمة الانتظار</string>
+    <string name="player_previous">السابق</string>
+    <string name="player_next">التالي</string>
+    <string name="player_play">تشغيل</string>
+    <string name="player_pause">إيقاف مؤقت</string>
+    <string name="player_rewind_10">رجوع 10 ثوانٍ</string>
+    <string name="player_forward_10">تقديم 10 ثوانٍ</string>
+    <string name="player_song_actions">إجراءات على الأغنية الحالية</string>
+    <string name="player_favorite_add">إضافة إلى المفضلة</string>
+    <string name="player_favorite_remove">إزالة من المفضلة</string>
+    <string name="player_shuffle_off">التشغيل العشوائي متوقف</string>
+    <string name="player_shuffle_on">التشغيل العشوائي قيد التشغيل</string>
+    <string name="player_ai_dj_on">الدي جي قيد التشغيل</string>
+    <string name="player_ai_dj_analyzing">الدي جي يحلل…</string>
+    <string name="player_repeat_off">التكرار متوقف</string>
+    <string name="player_repeat_all">تكرار الكل</string>
+    <string name="player_repeat_one">تكرار مرة واحدة</string>
+    <string name="player_live_badge">مباشر</string>
+    <string name="player_external_input">مدخل خارجي</string>
+
+    <!-- ── Barre du haut ───────────────────────────────────────────────── -->
+    <string name="player_topbar_download">تنزيل الأغاني (يفتح موقعًا خارجيًا)</string>
+    <string name="player_topbar_share">مشاركة الموسيقى مع هاتف آخر</string>
+    <string name="player_topbar_stats">الإحصاءات</string>
+    <string name="player_topbar_speakers">مكبرات الصوت</string>
+    <string name="player_topbar_browser_error">تعذّر فتح المتصفح.</string>
+
+    <!-- ── Avertissement avant le téléchargement (site tiers) ──────────── -->
+    <string name="notube_title">تنزيل الأغاني</string>
+    <string name="notube_text_leaving">أنت تغادر Fostiva: يتم التنزيل عبر موقع خارجي (Notube) مستقل عن التطبيق.</string>
+    <string name="notube_text_ads">يفتح هذا الموقع أحيانًا صفحات إعلانية. تجاهلها: فقط ارجع “للخلف”.</string>
+
+    <!-- ── File de lecture ─────────────────────────────────────────────── -->
+    <string name="queue_title">قائمة الانتظار</string>
+    <string name="queue_close_cd">إغلاق</string>
+    <string name="queue_suggested_by_ai_dj">اقتراح من الدي جي</string>
+    <string name="queue_dj_badge">الدي جي</string>
+    <string name="queue_remove_cd">إزالة من قائمة الانتظار</string>
+    <string name="queue_drag_cd">اضغط مطولًا للنقل</string>
+
+    <!-- ── Minuteur d'arrêt ────────────────────────────────────────────── -->
+    <string name="sleep_timer_title">مؤقّت النوم</string>
+    <string name="sleep_timer_close_cd">إغلاق</string>
+    <string name="sleep_timer_start">بدء المؤقّت</string>
+    <string name="sleep_timer_stop">إيقاف المؤقّت</string>
+    <string name="sleep_timer_chip_10_min">10 د</string>
+    <string name="sleep_timer_chip_30_min">30 د</string>
+    <string name="sleep_timer_chip_1_hour">ساعة واحدة</string>
+    <string name="sleep_timer_remaining_about">حوالي</string>
+    <string name="sleep_timer_remaining">المتبقي</string>
+    <string name="sleep_timer_or_songs">أو %1$s</string>
+    <plurals name="sleep_timer_songs_to_go">
+        <item quantity="zero">تبقّى %1$d أغنية</item>
+        <item quantity="one">تبقّت أغنية واحدة</item>
+        <item quantity="two">تبقّت أغنيتان</item>
+        <item quantity="few">تبقّت %1$d أغانٍ</item>
+        <item quantity="many">تبقّى %1$d أغنية</item>
+        <item quantity="other">تبقّى %1$d أغنية</item>
+    </plurals>
+    <string name="sleep_timer_end_current">عند نهاية الأغنية الحالية</string>
+    <string name="sleep_timer_end_next">عند نهاية الأغنية التالية</string>
+    <plurals name="sleep_timer_end_after">
+        <item quantity="zero">بعد %1$d أغنية</item>
+        <item quantity="one">بعد أغنية واحدة</item>
+        <item quantity="two">بعد أغنيتين</item>
+        <item quantity="few">بعد %1$d أغانٍ</item>
+        <item quantity="many">بعد %1$d أغنية</item>
+        <item quantity="other">بعد %1$d أغنية</item>
+    </plurals>
+    <string name="sleep_timer_summary_songs">ستتلاشى الموسيقى تدريجيًا %1$s.</string>
+    <string name="sleep_timer_summary_time">ستتلاشى الموسيقى تدريجيًا خلال %1$s.</string>
+    <string name="sleep_timer_summary_both">ستتلاشى الموسيقى تدريجيًا عند تحقق أيٍّ منهما أولًا: خلال %1$s أو %2$s.</string>
+    <string name="sleep_timer_summary_first_of_two">ستتلاشى الموسيقى تدريجيًا بمجرد بلوغ أول المعيارين.</string>
+    <string name="sleep_timer_summary_end">ستتلاشى الموسيقى تدريجيًا عند النهاية.</string>
+    <string name="sleep_timer_cd_both">المؤقّت قيد التشغيل، يتبقى حوالي %1$s أو %2$s، أيهما أقرب. افتح المؤقّت</string>
+    <string name="sleep_timer_cd_time">المؤقّت قيد التشغيل، يتبقى حوالي %1$s. افتح المؤقّت</string>
+    <string name="sleep_timer_cd_songs">المؤقّت قيد التشغيل، المتبقي %1$s. افتح المؤقّت</string>
+    <string name="sleep_timer_cd_idle">مؤقّت النوم</string>
+    <string name="sleep_timer_songs_short">%1$d ♪</string>
+
+    <!-- Bouton de téléchargement grisé (outils externes désactivés) et note qui explique comment les activer -->
+    <string name="player_topbar_download_disabled">تنزيل الأغاني (فعّل الأدوات الخارجية من الإعدادات أولًا)</string>
+    <string name="player_external_tools_required_title">الأدوات الخارجية متوقفة</string>
+    <string name="player_external_tools_required_message">يفتح هذا الزر موقعًا إلكترونيًا مستقلًا. لاستخدامه، فعّل الأدوات الخارجية من الإعدادات أولًا. وهي متوقفة افتراضيًا.</string>
+    <string name="player_external_tools_required_open">فتح الإعدادات</string>
+</resources>

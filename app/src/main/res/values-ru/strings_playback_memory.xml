@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Reprise de la lecture (Préférences) et réglages de la page Audio. Langue : values-ru.
+    Règles des traducteurs : voir strings_common.xml (marqueurs %1$s conservés, apostrophe = ’ ou \', « & » = &amp;).
+-->
+<resources>
+
+    <string name="settings_page_playback_memory">Возобновление воспроизведения</string>
+    <string name="settings_memory_summary">Режим: %1$s · Последний трек: %2$s</string>
+    <string name="settings_memory_on">Вкл.</string>
+    <string name="settings_memory_off">Выкл.</string>
+    <string name="settings_memory_section_mode">Режим прослушивания</string>
+    <string name="settings_memory_mode_title">Запоминать режим прослушивания</string>
+    <string name="settings_memory_mode_desc">Режим «Линейный», «Перемешивание» или диджей возвращается при новом запуске Fostiva. Повтор не запоминается никогда.</string>
+    <string name="settings_memory_section_song">Последний трек</string>
+    <string name="settings_memory_song_title">Запоминать последний трек</string>
+    <string name="settings_memory_song_desc">Нажми ▶ в виджете или на странице воспроизведения, чтобы продолжить последний трек ровно с того места, где ты остановился.</string>
+    <string name="settings_memory_play_rule">Если ничего не запомнено (или опция выключена), ▶ запускает случайный избранный трек, а если его нет — случайный трек из медиатеки. Запомненный трек влияет на диджея, только когда ты нажимаешь ▶, так что настроение всегда можно сменить.</string>
+    <string name="settings_appearance_audio_page">Страница «Аудио»</string>
+    <string name="settings_appearance_genres_collapse">Сворачивать жанры автоматически</string>
+    <string name="settings_appearance_genres_collapse_desc">Открытым остаётся только один жанр, а все жанры закрываются, когда ты покидаешь вкладку «Жанры».</string>
+    <string name="settings_appearance_remember_sorts">Запоминать сортировку</string>
+    <string name="settings_appearance_remember_sorts_desc">Сохраняет сортировку каждой вкладки «Аудио» до следующего запуска Fostiva. Если выключено, каждая вкладка начинается с А → Я.</string>
+    <string name="settings_transitions_fmix_fallback">Твой выбор F-Mix сохранён. Пока он недоступен, используется обычное плавное затухание.</string>
+
+</resources>

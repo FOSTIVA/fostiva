@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Préférences › Aide et diagnostic (e-mail au support avec les journaux des 3 derniers jours) -->
+    <string name="settings_page_diagnostic">Ayuda y diagnóstico</string>
+    <string name="settings_diagnostic_summary">Escribir al soporte con tus registros adjuntos</string>
+    <string name="diag_intro">¿Algo no funciona? Fostiva prepara un correo a %1$s con tus registros de los últimos 3 días adjuntos y un espacio para explicar el problema. No se envía nada automáticamente: lees el mensaje y lo envías tú mismo.</string>
+    <string name="diag_attach_title">Qué se adjuntará</string>
+    <string name="diag_attach_body">Los archivos de registro de los últimos 3 días (un diario de texto de lo que hizo la aplicación). Pueden mencionar títulos de canciones y nombres de archivos. El mensaje también incluye las versiones de Fostiva y Android, el modelo de tu teléfono y el idioma de la aplicación. Sin cuenta, sin contactos, sin archivos de música.</string>
+    <string name="diag_action_send">Escribir al soporte</string>
+    <string name="diag_preparing">Preparando…</string>
+    <string name="diag_logs_title">Tus registros</string>
+    <string name="diag_logs_row_label">Archivos de registro (últimos 3 días)</string>
+    <string name="diag_logs_row_value">%1$d · %2$s</string>
+    <string name="diag_clear_row">Borrar los registros guardados</string>
+    <string name="diag_clear_action">Borrar</string>
+    <string name="diag_clear_hint">Los registros de más de 7 días se borran automáticamente. Se conserva el registro de la sesión actual.</string>
+    <string name="diag_clear_confirm_title">¿Borrar los registros guardados?</string>
+    <string name="diag_clear_confirm_body">Se borrarán los registros de las sesiones anteriores. Ya no se podrán adjuntar a un mensaje al soporte.</string>
+    <string name="diag_clear_done">Registros borrados.</string>
+    <string name="diag_no_mail_app">No se encontró ninguna aplicación de correo. Puedes escribir a %1$s desde cualquier servicio de correo.</string>
+    <string name="diag_prepare_error">No se pudo preparar el informe. Aun así puedes escribir a %1$s.</string>
+    <string name="diag_mail_subject">Fostiva %1$s — solicitud de ayuda</string>
+    <string name="diag_mail_intro">Hola:\n\nNecesito ayuda con Fostiva.\n\n¿Qué ha pasado? (Escribe abajo: lo que hiciste, lo que esperabas, lo que viste.)\n\n</string>
+    <string name="diag_mail_tech">Información técnica (añadida automáticamente, por favor consérvala):\nFostiva %1$s · Android %2$s (API %3$d) · %4$s · idioma %5$s</string>
+    <string name="diag_mail_chooser">Enviar con…</string>
+</resources>

@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Partage de musique entre deux téléphones (allemand) : hub, émetteur, récepteur, étapes, erreurs. Règles : voir strings_common.xml. -->
+<resources>
+
+    <!-- Services NFC (déclarés dans les XML de services) -->
+    <string name="share_nfc_service_description">Fostiva-Musikfreigabe per NFC-Kontakt</string>
+    <string name="share_nfc_aid_description">Fostiva-Freigabe-Token (NDEF-Tag)</string>
+
+    <!-- ── Hub : que veux-tu partager ? ────────────────────────────────── -->
+    <string name="share_hub_title">Musik teilen</string>
+    <string name="share_hub_intro">Wähle aus, was du senden möchtest. Die andere Person muss nur einen Code scannen oder ihr Handy daranhalten.</string>
+    <string name="share_hub_selection">Auswahl</string>
+    <string name="share_hub_selection_summary">%1$s · %2$s</string>
+    <string name="share_hub_what_to_share">Was möchtest du teilen?</string>
+    <string name="share_hub_option_song">Der aktuelle Titel</string>
+    <string name="share_hub_option_app">Die Fostiva-App</string>
+    <string name="share_hub_option_app_desc">Schick das Installationsprogramm an einen Freund, auch ohne Internet</string>
+    <string name="share_hub_receive_title">Möchtest du Musik empfangen?</string>
+    <string name="share_hub_receive_text">Die andere Person startet das Teilen. Scanne ihren Code mit der Kamera deines Handys oder haltet die beiden Handys aneinander (NFC): Fostiva öffnet sich von selbst. Wenn du Fostiva noch nicht hast, wirst du zu fostiva.com geleitet (scanne den Code nach der Installation noch einmal).</string>
+    <plurals name="share_count_tracks">
+        <item quantity="one">%1$d Titel</item>
+        <item quantity="other">%1$d Titel</item>
+    </plurals>
+
+    <!-- ── Sélection multiple (onglet Titres) ──────────────────────────── -->
+    <string name="selection_select_all_cd">Alle auswählen</string>
+
+    <!-- ── Description de la sélection ─────────────────────────────────── -->
+    <string name="share_scope_title_playlist">Playlist „%1$s“</string>
+    <string name="share_scope_title_tracks">%1$d Titel</string>
+    <string name="share_scope_title_one_track">„%1$s“</string>
+    <string name="share_scope_title_songs">„%1$s“ teilen</string>
+    <string name="share_android_version_required">Das Teilen mit Fostiva erfordert Android 10 oder neuer.</string>
+
+    <!-- ── Partager l'application (hors ligne) ────────────────────────── -->
+    <string name="share_app_title">Fostiva teilen</string>
+    <string name="share_app_intro">Schick das Fostiva-Installationsprogramm an einen Freund. Es wird keine Internetverbindung benötigt.</string>
+    <string name="share_app_via_apps">Mit einer anderen App</string>
+    <string name="share_app_via_apps_desc">Quick Share, Bluetooth, Messenger…</string>
+    <string name="share_app_via_wifi">Ohne installierte App: WLAN + QR-Codes</string>
+    <string name="share_app_via_wifi_desc">Dein Freund braucht nur seine Kamera und einen Browser</string>
+    <string name="share_app_install_title">Installation auf dem anderen Handy</string>
+    <string name="share_app_install_text">Sobald die Datei angekommen ist (Ordner Downloads), öffnet dein Freund sie, um Fostiva zu installieren. Android fragt ihn, ob die App, mit der er sie öffnet (Dateien, Chrome…), „Unbekannte Apps installieren“ darf.</string>
+    <string name="share_app_chooser_title">Fostiva senden mit…</string>
+    <string name="share_app_unavailable">Diese Version von Fostiva kann nicht als Datei geteilt werden.</string>
+    <string name="share_app_error_no_ip">Die Adresse des WLAN-Hotspots wurde nicht gefunden. Versuche es erneut.</string>
+    <string name="share_app_expired">Die Freigabezeit ist abgelaufen. Starte neu, um neue Codes zu erhalten.</string>
+    <string name="share_app_qr_title">Fostiva teilen</string>
+    <string name="share_app_qr_preparing">WLAN-Verbindung wird vorbereitet…</string>
+    <string name="share_app_qr_step1_title">1. Dem WLAN beitreten</string>
+    <string name="share_app_qr_step1_desc">Dein Freund scannt diesen Code mit der Handykamera und stimmt zu, dem Netzwerk „%1$s“ beizutreten.</string>
+    <string name="share_app_qr_step2_title">2. Fostiva herunterladen</string>
+    <string name="share_app_qr_step2_desc">Sobald er mit dem WLAN verbunden ist, scannt dein Freund diesen zweiten Code: Sein Browser lädt das Fostiva-Installationsprogramm herunter.</string>
+    <string name="share_app_qr_next">Weiter: Download-Code</string>
+    <string name="share_app_qr_previous">Zurück zum WLAN-Code</string>
+    <string name="share_app_qr_downloading">Download läuft…</string>
+    <string name="share_app_qr_downloaded">Download abgeschlossen · %1$d Handy(s)</string>
+    <string name="share_app_qr_manual_address">Adresse: %1$s</string>
+    <string name="share_app_qr_keep_open">Lass Fostiva geöffnet und den Bildschirm an, während dein Freund herunterlädt. Der Android-Hinweis „Kein Internet“ ist normal.</string>
+    <string name="share_app_qr_retry">Erneut versuchen</string>
+    <string name="share_app_qr_stop">Teilen beenden</string>
+
+    <!-- ── Émetteur ────────────────────────────────────────────────────── -->
+    <string name="share_emitter_title">Teilen läuft</string>
+    <string name="share_emitter_keep_open">Lass Fostiva geöffnet und die beiden Handys nah beieinander, bis das Teilen abgeschlossen ist.</string>
+    <string name="share_emitter_cancel">Teilen abbrechen</string>
+    <string name="share_emitter_sending_to">Senden an %1$s</string>
+    <string name="share_emitter_scan_this_code">Lass diesen Code scannen</string>
+    <string name="share_emitter_or_nfc">Oder haltet die beiden Handys aneinander (NFC)</string>
+    <string name="share_emitter_nfc_unavailable">NFC nicht verfügbar</string>
+    <string name="share_emitter_nfc_how">Rücken an Rücken, mit eingeschaltetem und entsperrtem Display, 1 bis 2 Sekunden lang ruhig halten. Wenn nichts passiert, nutze den QR-Code.</string>
+    <string name="share_emitter_nfc_disabled">NFC ist auf diesem Handy ausgeschaltet.</string>
+    <string name="share_emitter_nfc_cannot_emit">Dieses Handy kann nicht per NFC senden: Nutze den QR-Code.</string>
+    <string name="share_emitter_nfc_missing">Dieses Handy hat kein NFC: Nutze den QR-Code.</string>
+    <string name="share_emitter_nfc_enable">NFC einschalten</string>
+    <string name="share_emitter_play_store_note">Wenn das andere Handy Fostiva noch nicht hat, wird es zu fostiva.com geleitet. Nach der Installation muss es den Code noch einmal scannen.</string>
+    <string name="share_emitter_wifi_link">WLAN-Verbindung: %1$s</string>
+    <string name="share_emitter_5ghz_tip">Tipp: Dieses Handy ist mit einem 5-GHz-WLAN verbunden (%1$d MHz). Manche Handys sehen den Hotspot nicht. Wenn sie ihn nicht finden: Schalte das WLAN dieses Handys aus (4G/5G bleibt an) und starte das Teilen neu, oder wähle „Wi-Fi Direct“.</string>
+    <string name="share_qr_cd">Fostiva-QR-Code zum Teilen</string>
+
+    <!-- ── Récepteur ───────────────────────────────────────────────────── -->
+    <string name="share_receiver_title">Empfang</string>
+    <string name="share_receiver_screen_title">Musik empfangen</string>
+    <string name="share_receiver_offer">Ein Handy bietet dir Musik an</string>
+    <string name="share_receiver_receiving_from">Empfang von %1$s</string>
+    <string name="share_receiver_wifi_prompt">Android fragt dich möglicherweise, ob du die Verbindung zum WLAN des anderen Handys erlauben willst: Akzeptiere. Das kann bis zu 30 Sekunden dauern.</string>
+    <string name="share_receiver_keep_open">Lass Fostiva geöffnet und die beiden Handys nah beieinander, bis das Teilen abgeschlossen ist.</string>
+
+    <!-- ── Hôte : confirmations ────────────────────────────────────────── -->
+    <string name="share_host_declined">Teilen abgelehnt.</string>
+    <string name="share_host_cancel_title">Teilen abbrechen?</string>
+    <string name="share_host_cancel_text">Die laufende Übertragung wird unterbrochen. Bereits empfangene Titel bleiben in der Mediathek.</string>
+    <string name="share_host_cancelled">Teilen abgebrochen.</string>
+
+    <!-- ── Carte d'acceptation ─────────────────────────────────────────── -->
+    <string name="share_offer_title">%1$s bietet dir Musik an</string>
+    <string name="share_offer_summary">%1$d Titel · %2$s</string>
+    <string name="share_offer_duplicates">%1$d bereits auf deinem Handy (identische Datei): übersprungen</string>
+    <string name="share_offer_similar">%1$d bereits in deiner Mediathek als andere Datei</string>
+    <string name="share_offer_similar_hint">Gleicher Titel, gleicher Interpret und gleiche Dauer. Angehakt: Sie werden übersprungen.</string>
+    <string name="share_offer_to_receive">Zu empfangen: %1$d Titel · %2$s</string>
+    <string name="share_offer_not_enough_space">Nicht genug Speicherplatz (%1$s verfügbar).</string>
+    <string name="share_offer_added_to_library">Die Titel werden zu deiner Mediathek hinzugefügt (Ordner Music/Fostiva/Received). Deine Favoriten und Playlists bleiben unverändert.</string>
+    <string name="share_offer_nothing_new">Nichts Neues: beenden</string>
+    <string name="share_offer_receive">Empfangen (%1$d)</string>
+
+    <!-- ── Connexion manuelle au Wi-Fi ─────────────────────────────────── -->
+    <string name="share_manual_join_mode_lan">Modus „Gleiches WLAN“</string>
+    <string name="share_manual_join_title">Keine Verbindung? Tritt dem WLAN von Hand bei</string>
+    <string name="share_manual_join_header">Manuelle Verbindung (wenn das Scannen nicht funktioniert)</string>
+    <string name="share_manual_join_explain">Beide Handys müssen mit demselben WLAN verbunden sein (oder eines mit dem Hotspot, der auf dem anderen eingeschaltet ist).</string>
+    <string name="share_manual_join_network">Netzwerk: %1$s</string>
+    <string name="share_manual_join_password">Passwort: %1$s</string>
+    <string name="share_manual_join_steps">Öffne die WLAN-Einstellungen, wähle dieses Netzwerk und kehre dann zu Fostiva zurück: Die Verbindung kommt von selbst zustande.</string>
+    <string name="share_manual_join_open_settings">WLAN-Einstellungen öffnen</string>
+
+    <!-- ── Prérequis ───────────────────────────────────────────────────── -->
+    <string name="share_prereq_title">Bevor du startest</string>
+    <string name="share_prereq_permissions">Erlaube Standort und Geräte in der Nähe: Android verlangt das, um das WLAN des anderen Handys zu finden und ihm beizutreten (Fostiva ortet dich nie).</string>
+    <string name="share_prereq_wifi_on">Schalte das WLAN dieses Handys ein.</string>
+    <string name="share_prereq_location_on">Schalte den Standort dieses Handys ein: Android nutzt ihn zum Suchen von WLANs, auch wenn Fostiva dich nicht ortet.</string>
+    <string name="share_prereq_open_app_settings">App-Einstellungen öffnen</string>
+
+    <!-- ── Progression et résultat ─────────────────────────────────────── -->
+    <string name="share_progress_title">Übertragung läuft…</string>
+    <string name="share_progress_tracks">%1$d / %2$d Titel</string>
+    <string name="share_progress_percent">%1$d %%</string>
+    <string name="share_progress_bytes">%1$s / %2$s  %3$s</string>
+    <string name="share_progress_failed">%1$d Titel fehlgeschlagen</string>
+    <string name="share_result_technical_detail">Technische Details (auch in der Protokolldatei):\n%1$s</string>
+    <string name="share_result_done">Fertig</string>
+    <string name="share_summary_line">%1$d Titel %2$s — %3$d MB in %4$d s</string>
+
+    <!-- ── Étapes ──────────────────────────────────────────────────────── -->
+    <string name="share_step_emitter_preparing">Dateien werden vorbereitet</string>
+    <string name="share_step_emitter_link_ready">WLAN-Verbindung bereit</string>
+    <string name="share_step_emitter_peer_connecting">Anderes Handy verbindet sich</string>
+    <string name="share_step_secure_exchange">Sicherer Austausch</string>
+    <string name="share_step_emitter_peer_reply">Antwort des anderen Handys</string>
+    <string name="share_step_receiver_wifi">WLAN-Verbindung</string>
+    <string name="share_step_receiver_connecting">Verbindung mit dem Handy</string>
+    <string name="share_step_receiver_adding">Wird zur Mediathek hinzugefügt</string>
+
+    <!-- ── États (écran + notification) ────────────────────────────────── -->
+    <string name="share_stage_preparing">Wird vorbereitet…</string>
+    <string name="share_stage_waiting_peer">Warten auf das andere Handy</string>
+    <string name="share_stage_token_received">Freigabecode empfangen</string>
+    <string name="share_stage_joining_link">Verbindung mit dem WLAN…</string>
+    <string name="share_stage_connecting">Verbindung mit dem anderen Handy…</string>
+    <string name="share_stage_handshake">Sicherer Austausch…</string>
+    <string name="share_stage_awaiting_accept_emitter">Warten auf die Antwort von %1$s</string>
+    <string name="share_stage_awaiting_accept_receiver">Empfang akzeptieren?</string>
+    <string name="share_peer_default_name">das andere Handy</string>
+    <string name="share_stage_transferring">Übertragung %1$d/%2$d</string>
+    <string name="share_stage_finalizing">Wird zur Mediathek hinzugefügt…</string>
+    <string name="share_stage_done">Teilen abgeschlossen</string>
+    <string name="share_stage_failed">Teilen fehlgeschlagen</string>
+    <string name="share_stage_cancelled">Teilen abgebrochen</string>
+    <string name="share_stage_preparing_files">Dateien werden vorbereitet (%1$d/%2$d)…</string>
+    <string name="share_stage_preparing_list">Liste wird vorbereitet…</string>
+    <string name="share_stage_waiting_reply">Warten auf die Antwort von %1$s…</string>
+    <string name="share_stage_receiver_wifi">Verbindung mit dem WLAN des anderen Handys…</string>
+    <string name="share_stage_same_network">Beide Handys sind im selben Netzwerk: direkte Verbindung…</string>
+    <string name="share_stage_receiving_list">Liste wird empfangen…</string>
+    <string name="share_stage_dedup">Suche nach Duplikaten (%1$d/%2$d)…</string>
+    <string name="share_stage_indexing">Empfangene Dateien werden indexiert…</string>
+    <string name="share_stage_updating_library">Mediathek wird aktualisiert…</string>
+    <string name="share_stage_adding_analyses">Analysen werden hinzugefügt (%1$d/%2$d)…</string>
+
+    <!-- ── Transports (type de lien) ───────────────────────────────────── -->
+    <string name="share_transport_hotspot">Lokaler Hotspot</string>
+    <string name="share_transport_wifi_direct" translatable="false">Wi-Fi Direct</string>
+    <string name="share_transport_lan">Gleiches WLAN</string>
+
+    <!-- ── Erreurs affichées à l'utilisateur ───────────────────────────── -->
+    <string name="share_error_peer_silent">Das andere Handy antwortet nicht mehr.</string>
+    <string name="share_error_connection_lost">Die Verbindung zum anderen Handy wurde unterbrochen.</string>
+    <string name="share_error_communication">Kommunikationsfehler mit dem anderen Handy.</string>
+    <string name="share_error_permission_missing">Fehlende Berechtigung (Geräte in der Nähe / Standort).</string>
+    <string name="share_error_unexpected">Unerwarteter Fehler beim Teilen.</string>
+    <string name="share_error_unexpected_exchange">Unerwarteter Austausch mit dem anderen Handy.</string>
+    <string name="share_error_incompatible_version">Das andere Handy verwendet eine inkompatible Version von Fostiva.</string>
+    <string name="share_error_token_expired">Dieser Freigabecode ist nicht mehr gültig. Bitte das andere Handy, einen neuen zu erzeugen.</string>
+    <string name="share_error_no_wifi">Dieses Handy ist mit keinem WLAN verbunden. Verbinde es mit demselben WLAN wie das andere Handy oder schalte deinen WLAN-Hotspot ein.</string>
+    <string name="share_error_same_wifi_required">Beide Handys müssen im selben WLAN sein.</string>
+    <string name="share_error_wifi_not_found">Das WLAN des anderen Handys wurde nicht gefunden oder die Verbindung wurde nicht akzeptiert. Halte die Handys näher zusammen und bestätige den Android-Dialog. Wenn es weiterhin fehlschlägt, bitte die andere Person, „Wi-Fi Direct“ zu wählen, und scanne ihren neuen Code.</string>
+    <string name="share_error_wifi_refused">Du hast die Verbindung zum WLAN des anderen Handys abgelehnt.</string>
+    <string name="share_error_auto_join_failed">Die automatische Verbindung ist fehlgeschlagen. Tritt dem unten angezeigten WLAN in den Einstellungen bei und kehre dann zu Fostiva zurück: Die Verbindung kommt von selbst zustande.</string>
+    <string name="share_error_join_same_wifi">Verbinde dieses Handy mit demselben WLAN wie das andere Handy und kehre dann zu Fostiva zurück.</string>
+    <string name="share_error_unreachable_same_wifi">Das andere Handy ist nicht erreichbar. Prüfe, ob es im selben WLAN ist (oder ob du dem angezeigten WLAN beigetreten bist), und versuche es dann erneut.</string>
+    <string name="share_error_unreachable_closer">Das andere Handy ist nicht erreichbar. Halte die Handys näher zusammen und versuche es erneut.</string>
+    <string name="share_error_max_service_time">Maximale Dienstzeit erreicht.</string>
+    <string name="share_error_cancelled_from_notification">Teilen über die Benachrichtigung abgebrochen.</string>
+
+    <!-- ── Notification de partage ─────────────────────────────────────── -->
+    <string name="share_notification_channel_name">Musik teilen</string>
+    <string name="share_notification_channel_desc">Fortschritt beim Teilen von Musik zwischen Handys</string>
+    <string name="share_notification_title_default">Fostiva-Freigabe</string>
+    <string name="share_notification_progress">%1$d %% · %2$s · Fostiva geöffnet lassen</string>
+    <string name="share_notification_keep_foreground">Lass Fostiva im Vordergrund</string>
+
+</resources>

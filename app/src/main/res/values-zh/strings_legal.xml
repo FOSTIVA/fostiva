@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Préférences › Crédits et licences, écran de démarrage -->
+    <string name="settings_page_credits">致谢与许可</string>
+    <string name="settings_credits_summary">Fostiva 的创作者、AI 模型、自由软件</string>
+    <string name="settings_section_legal">法律信息</string>
+    <string name="splash_license_line">源代码采用 %1$s 许可</string>
+    <string name="splash_badge_description">制作：%1$s</string>
+    <string name="splash_logo_description">Fostiva 标志</string>
+    <string name="credits_intro">Fostiva %1$s。感谢所有让这款应用成为可能的人。</string>
+    <string name="credits_section_app">应用</string>
+    <string name="credits_code_title">Fostiva 源代码</string>
+    <string name="credits_code_body">Fostiva 的源代码以 %1$s 许可发布：你可以按其条款使用、研究、分享和改进它。下方列出的 AI 模型、标志和自由软件各有自己的许可。</string>
+    <string name="credits_link_gpl">阅读许可</string>
+    <string name="credits_role_development">开发</string>
+    <string name="credits_role_logo">标志</string>
+    <string name="credits_section_ai">人工智能</string>
+    <string name="credits_section_ai_intro">AI DJ 使用预训练模型，在你的手机上分析你的音乐。</string>
+    <string name="credits_mtg_title">Essentia 模型 — MTG-UPF</string>
+    <string name="credits_mtg_body">所用模型：</string>
+    <string name="credits_link_essentia">Essentia 模型页面</string>
+    <string name="credits_mtg_license_line">许可证：%1$s</string>
+    <string name="credits_mtg_modified">这些模型已转换为 TFLite 格式（ONNX 保持原样发布）；除此之外未作任何修改。</string>
+    <string name="credits_mtg_not_gpl">这些文件不受代码所采用的 GPL v3 许可证覆盖。</string>
+    <string name="credits_mtg_noncommercial">仅限非商业用途。</string>
+    <string name="credits_mtg_no_endorsement">Fostiva 是一个独立项目：未获得 MTG 或 Universitat Pompeu Fabra 的认可或背书。</string>
+    <string name="credits_refs_title">科学参考文献</string>
+    <string name="credits_refs_body">Essentia 的作者希望在使用其模型时引用以下成果：</string>
+    <string name="credits_section_libs">自由软件</string>
+    <string name="credits_section_libs_intro">Fostiva 使用以下自由组件构建。感谢它们的作者。</string>
+    <string name="credits_section_external">外部链接</string>
+    <string name="credits_external_title">歌曲下载链接（Notube）</string>
+    <string name="credits_external_body">播放页面的下载按钮会在你的浏览器中打开一个第三方 YouTube 下载网站（Notube）。它不属于 Fostiva，Fostiva 也无法控制它。首次使用前会显示其使用条件：你承诺合法使用，且仅用于你本可通过其他合法方式获得的文件。</string>
+    <string name="credits_footer">如需更多信息，请写信至 %1$s。</string>
+    <string name="credits_browser_error">此手机上未找到网页浏览器。</string>
+
+    <!-- Conditions d'utilisation du lien de téléchargement (Notube) -->
+    <string name="notube_terms_heading">此链接的使用条件</string>
+    <string name="notube_terms_s1_t">1. 此链接是什么</string>
+    <string name="notube_terms_s1_b">此按钮会在你的网络浏览器中打开一个名为 Notube 的第三方网站，它是一个 YouTube 下载工具。该网站并非由 Fostiva 或其开发者创建、运营、控制或认可。Fostiva 不托管、复制、下载或访问任何内容，也不检查你下载了什么。</string>
+    <string name="notube_terms_s2_t">2. 你的承诺</string>
+    <string name="notube_terms_s2_b">通过 Fostiva 使用此链接，即表示你承诺完全依法使用，并且仅用于你本可通过其他完全合法方式获得的文件：你自己的内容、公有领域作品、采用允许复制的自由许可（如知识共享）的内容，或权利人已授权你下载的内容。你还承诺遵守著作权、相关网站（包括 YouTube）的使用条款以及适用于你的法律。</string>
+    <string name="notube_terms_s3_t">3. 不鼓励侵权</string>
+    <string name="notube_terms_s3_b">Fostiva 不鼓励你复制受保护的内容。未经权利人授权下载内容，在你所在的国家可能是违法的，并可能使你面临民事或刑事处罚。</string>
+    <string name="notube_terms_s4_t">4. 你的责任</string>
+    <string name="notube_terms_s4_b">你应自行对使用此链接的方式及所下载的内容负责。在法律允许的最大范围内，对于你下载的内容、你对其的使用，以及与该第三方网站相关的任何损害或损失（广告、恶意页面、数据收集、无法访问等），Fostiva 及其开发者概不负责。本声明不会剥夺法律赋予你作为消费者的权利。</string>
+    <string name="notube_terms_s5_t">5. 第三方网站</string>
+    <string name="notube_terms_s5_b">该网站有自己的条款、隐私政策、Cookie 和广告，Fostiva 无法控制。它可能随时变更或消失。请小心：可能会弹出广告页面。请忽略它们并返回，切勿安装任何要求你安装的东西。Fostiva 不会从该网站接收任何信息。</string>
+    <string name="notube_terms_s6_t">6. 你同意的记录</string>
+    <string name="notube_terms_s6_b">当你勾选复选框时，Fostiva 仅在你的手机上保存（不会发送到任何地方）你同意的日期和时间、本文本的版本以及应用版本。其唯一目的是留下记录，证明你已被告知并作出了这些承诺。</string>
+    <string name="notube_terms_s7_t">7. 如果你不同意</string>
+    <string name="notube_terms_s7_b">请不要勾选复选框，也不要继续。没有此链接，Fostiva 也能完美运行。</string>
+    <string name="notube_terms_checkbox">我已阅读并接受这些条件。我承诺仅以合法方式使用此链接，且仅用于我本可通过其他合法方式获得的文件。</string>
+    <string name="notube_terms_accepted_on">你已于 %1$s 接受这些条件。</string>
+    <string name="notube_terms_reminder">你已于 %1$s 接受此链接的使用条件：仅限合法使用，且仅用于你本可通过其他合法方式获得的文件。</string>
+    <string name="notube_terms_read">阅读条件</string>
+</resources>

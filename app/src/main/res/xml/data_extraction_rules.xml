@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Règles d'extraction de données (API 31+)
+    ─────────────────────────────────────────────────────────────────────
+    Remplace full-backup-content pour Android 12+.
+    Même logique : protéger les données sensibles, conserver les données
+    utilisateur (playlists, historique, préférences).
+    ─────────────────────────────────────────────────────────────────────
+-->
+<data-extraction-rules>
+
+    <cloud-backup>
+        <!-- Le cache n'est jamais sauvegardé (plus aucun jeton ni secret dans l'application) -->
+    </cloud-backup>
+
+    <device-transfer>
+        <!-- Autoriser le transfert appareil (ex: migration vers nouveau téléphone) -->
+        <!-- La DB contient les playlists et l'historique — données précieuses -->
+        <include domain="database" path="fostiva_database.db" />
+        <include domain="sharedpref" path="fostiva_user_prefs.xml" />
+    </device-transfer>
+
+</data-extraction-rules>

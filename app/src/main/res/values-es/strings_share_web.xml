@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Partage hors ligne par navigateur « Sans Fostiva » (español) : choix du mode, QR codes des titres, page web servie au récepteur. Règles : voir strings_common.xml. -->
+<resources>
+
+    <string name="share_hub_receive_text_v2">La otra persona inicia el uso compartido. Si ambos tenéis Fostiva, escanea su código con la cámara de tu teléfono o juntad los dos teléfonos (NFC): Fostiva se abre solo. Si no tienes Fostiva, puede elegir «Sin Fostiva»: solo escaneas dos códigos y descargas desde tu navegador.</string>
+    <string name="share_mode_title">¿Cómo lo recibirá la otra persona?</string>
+    <string name="share_mode_fostiva_title">Con Fostiva en los dos teléfonos</string>
+    <string name="share_mode_fostiva_desc">La forma más sencilla y completa: los archivos se verifican y se cifran, y también se envían los análisis.</string>
+    <string name="share_mode_web_title">Sin Fostiva / sin Internet</string>
+    <string name="share_mode_web_desc">La otra persona solo necesita una cámara y un navegador web. No hace falta ninguna aplicación ni Internet.</string>
+    <string name="share_mode_web_notice">En este modo, las canciones se envían como archivos simples: sin cifrado más allá de la contraseña del Wi-Fi temporal, sin análisis y sin comprobación de duplicados. Solo las personas que se unan a ese Wi-Fi temporal (indicado por los códigos) pueden descargarlas.</string>
+    <string name="share_web_qr_title">Compartir canciones</string>
+    <string name="share_web_qr_step2_title">2. Descargar las canciones</string>
+    <string name="share_web_qr_step2_desc">Una vez conectado al Wi-Fi, tu amigo escanea este segundo código: su navegador abre la lista de canciones para descargar.</string>
+    <string name="share_web_qr_downloaded">Recibido: %1$s</string>
+    <string name="share_web_page_title">Canciones compartidas con Fostiva</string>
+    <string name="share_web_page_intro">%1$s · %2$s, listas para descargar. Toca una canción o descárgalas todas de una vez.</string>
+    <string name="share_web_page_download">Descargar</string>
+    <string name="share_web_page_download_all">Descargar todo (ZIP)</string>
+    <string name="share_web_page_zip_hint">El archivo ZIP no muestra barra de progreso: mantén esta página abierta hasta que termine la descarga.</string>
+    <string name="share_web_page_footer">Compartido desde un teléfono con Fostiva. Esta página funciona sin Internet.</string>
+
+</resources>

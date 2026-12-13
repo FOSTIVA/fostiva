@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Statistiques d'écoute (russe) : cadre de la page (périodes, états vides, plein écran, partage).
+    Les textes des CARTES de statistiques (catalogue dj/stats/catalog) arriveront dans un lot suivant, dans ce même fichier.
+-->
+<resources>
+    <string name="stats_period_today">Сегодня</string>
+    <string name="stats_period_7_days">7 дней</string>
+    <string name="stats_period_30_days">30 дней</string>
+    <string name="stats_period_12_months">12 месяцев</string>
+    <string name="stats_period_all_time">Всё время</string>
+    <string name="stats_not_enough_data">За этот период ещё недостаточно прослушиваний, чтобы построить надёжную статистику.</string>
+    <string name="stats_empty_title">В твоей музыкальной библиотеке пока нет истории, которую можно рассказать.</string>
+    <string name="stats_empty_text">Возвращайся сюда после того, как послушаешь немного музыки в Fostiva.</string>
+    <string name="stats_exit_fullscreen">Выйти из полноэкранного режима</string>
+    <string name="stats_share_this">Поделиться этой статистикой</string>
+    <string name="stats_card_cover_summary">%1$s · %2$s</string>
+</resources>

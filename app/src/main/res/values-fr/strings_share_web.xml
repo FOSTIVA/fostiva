@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Partage hors ligne par navigateur « Sans Fostiva » (français) : choix du mode, QR codes des titres, page web servie au récepteur. Règles : voir strings_common.xml. -->
+<resources>
+
+    <string name="share_hub_receive_text_v2">L’autre personne lance le partage. Si vous avez tous les deux Fostiva, scanne son code avec l’appareil photo de ton téléphone ou rapprochez les deux téléphones (NFC) : Fostiva s’ouvre tout seul. Si tu n’as pas Fostiva, elle peut choisir « Sans Fostiva » : tu scannes simplement deux codes et tu télécharges depuis ton navigateur.</string>
+    <string name="share_mode_title">Comment l’autre personne va-t-elle recevoir ?</string>
+    <string name="share_mode_fostiva_title">Avec Fostiva sur les deux téléphones</string>
+    <string name="share_mode_fostiva_desc">Le plus simple et le plus complet : les fichiers sont vérifiés et chiffrés, et les analyses sont envoyées aussi.</string>
+    <string name="share_mode_web_title">Sans Fostiva / sans Internet</string>
+    <string name="share_mode_web_desc">L’autre personne a seulement besoin d’un appareil photo et d’un navigateur web. Aucune application ni Internet nécessaire.</string>
+    <string name="share_mode_web_notice">Dans ce mode, les titres sont envoyés comme de simples fichiers : pas de chiffrement en dehors du mot de passe du Wi-Fi temporaire, pas d’analyses, pas de vérification des doublons. Seules les personnes qui rejoignent ce Wi-Fi temporaire (affiché par les codes) peuvent les télécharger.</string>
+    <string name="share_web_qr_title">Partage de titres</string>
+    <string name="share_web_qr_step2_title">2. Télécharger les titres</string>
+    <string name="share_web_qr_step2_desc">Une fois connecté au Wi-Fi, ton ami scanne ce second code : son navigateur ouvre la liste des titres à télécharger.</string>
+    <string name="share_web_qr_downloaded">Reçu : %1$s</string>
+    <string name="share_web_page_title">Titres partagés avec Fostiva</string>
+    <string name="share_web_page_intro">%1$s · %2$s, prêts à être téléchargés. Touche un titre, ou télécharge tout d’un coup.</string>
+    <string name="share_web_page_download">Télécharger</string>
+    <string name="share_web_page_download_all">Tout télécharger (ZIP)</string>
+    <string name="share_web_page_zip_hint">Le fichier ZIP n’affiche pas de barre de progression : garde cette page ouverte jusqu’à la fin du téléchargement.</string>
+    <string name="share_web_page_footer">Partagé depuis un téléphone avec Fostiva. Cette page fonctionne sans Internet.</string>
+
+</resources>

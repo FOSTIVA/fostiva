@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Partage hors ligne par navigateur « Sans Fostiva » (русский) : choix du mode, QR codes des titres, page web servie au récepteur. Règles : voir strings_common.xml. -->
+<resources>
+
+    <string name="share_hub_receive_text_v2">Второй человек запускает отправку. Если Fostiva есть у обоих, отсканируй его код камерой телефона или поднесите телефоны друг к другу (NFC): Fostiva откроется сам. Если Fostiva у тебя нет, он может выбрать «Без Fostiva»: ты просто сканируешь два кода и скачиваешь через браузер.</string>
+    <string name="share_mode_title">Как другой человек получит музыку?</string>
+    <string name="share_mode_fostiva_title">С Fostiva на обоих телефонах</string>
+    <string name="share_mode_fostiva_desc">Самый простой и полный способ: файлы проверяются и шифруются, анализы тоже передаются.</string>
+    <string name="share_mode_web_title">Без Fostiva / без интернета</string>
+    <string name="share_mode_web_desc">Другому человеку нужны только камера и браузер. Приложение и интернет не требуются.</string>
+    <string name="share_mode_web_notice">В этом режиме песни отправляются обычными файлами: без шифрования, кроме пароля временной сети Wi-Fi, без анализов и без проверки дубликатов. Скачать их могут только те, кто подключится к этой временной сети Wi-Fi (она указана в кодах).</string>
+    <string name="share_web_qr_title">Отправка песен</string>
+    <string name="share_web_qr_step2_title">2. Скачать песни</string>
+    <string name="share_web_qr_step2_desc">Подключившись к Wi-Fi, твой друг сканирует второй код: его браузер откроет список песен для скачивания.</string>
+    <string name="share_web_qr_downloaded">Получено: %1$s</string>
+    <string name="share_web_page_title">Песни, отправленные через Fostiva</string>
+    <string name="share_web_page_intro">%1$s · %2$s, готово к скачиванию. Нажми на песню или скачай всё сразу.</string>
+    <string name="share_web_page_download">Скачать</string>
+    <string name="share_web_page_download_all">Скачать всё (ZIP)</string>
+    <string name="share_web_page_zip_hint">У ZIP-файла нет индикатора прогресса: не закрывай эту страницу, пока загрузка не закончится.</string>
+    <string name="share_web_page_footer">Отправлено с телефона с Fostiva. Эта страница работает без интернета.</string>
+
+</resources>

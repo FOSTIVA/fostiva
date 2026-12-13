@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Diffusion vers les enceintes (anglais) : panneau Cast, groupes Sonos, entrée Aux. Règles : voir strings_common.xml. -->
+<resources>
+
+    <string name="cast_section_network_outputs">Network outputs</string>
+    <string name="cast_audio_output">Audio output</string>
+    <string name="cast_refresh">Refresh</string>
+    <string name="cast_wifi_speakers">Wi-Fi speakers</string>
+    <string name="cast_searching">Searching…</string>
+    <string name="cast_no_speaker_found">No speaker found.\nCheck that you are on the same Wi-Fi network,\nthen tap Refresh.</string>
+    <string name="cast_sonos_groups">Sonos groups</string>
+    <string name="cast_sonos_ports_line_in">Sonos Ports · Line-in</string>
+    <string name="cast_create_group">Create a group</string>
+    <string name="cast_line_in_title">Line-in · %1$s</string>
+    <string name="cast_line_in_explanation">The Port “%1$s” becomes the source of the group: the checked speakers join it. No speaker checked = the Port plays alone.</string>
+    <string name="cast_line_in_play">Play the line-in</string>
+    <string name="cast_line_in_playing">Line-in is playing</string>
+    <string name="cast_line_in_source_tap">Port · Audio source (line-in) — tap to choose the speakers</string>
+    <string name="cast_line_in_source">Port · Audio source (line-in)</string>
+    <string name="cast_phone">Phone</string>
+    <string name="cast_active_output">Active output</string>
+    <string name="cast_local_playback">Local playback</string>
+    <string name="cast_in_group_hint">Sonos · In a group (choosing it alone takes it out of the group)</string>
+    <string name="cast_port_line_output">Port · line output</string>
+    <string name="cast_group_title">Sonos group · %1$d speakers</string>
+    <string name="cast_group_hide_speakers">Hide the speakers</string>
+    <string name="cast_group_adjust_speakers">Adjust each speaker</string>
+    <string name="cast_group_edit">Edit the group</string>
+    <string name="cast_group_volume">Group volume</string>
+    <string name="cast_coordinator_suffix"> · coordinator</string>
+    <string name="cast_in_group_suffix"> · In a group</string>
+    <string name="cast_volume_toast">%1$s · %2$d%%</string>
+
+    <!-- ── Éditeur de groupe ───────────────────────────────────────────── -->
+    <string name="cast_editor_cd">Group editor</string>
+    <string name="cast_editor_title_create">Create a group</string>
+    <string name="cast_editor_title_edit">Edit the group</string>
+    <string name="cast_editor_button_create">Create the group</string>
+    <string name="cast_editor_button_update">Update</string>
+    <string name="cast_editor_volume">Group volume</string>
+    <string name="cast_editor_volume_will_apply">This volume will be applied to the group.</string>
+    <string name="cast_editor_volume_kept">Current volumes are kept as long as you do not touch the slider.</string>
+    <string name="cast_editor_dissolve">Dissolve the group</string>
+    <string name="cast_editor_coordinator">Group coordinator</string>
+    <string name="cast_editor_will_leave_group">Will leave its current group</string>
+    <string name="cast_editor_selected_cd">Selected</string>
+
+</resources>

@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Dimensions
+    ─────────────────────────────────────────────────────────────────────
+    Convention :
+      • dp_<n>           → espacement générique
+      • radius_<usage>   → coins arrondis
+      • size_<composant> → dimensions de composants fixes
+      • elevation_<n>    → niveaux d'élévation Material 3
+
+    Note : Jetpack Compose utilise ses propres valeurs en code (Dp).
+    Ces dimensions sont utiles pour les layouts XML (widget, notification)
+    et pour garder une référence documentée des valeurs de design.
+    ─────────────────────────────────────────────────────────────────────
+-->
+<resources>
+
+    <!-- ── Espacements génériques ────────────────────────────────────── -->
+    <dimen name="dp_2">2dp</dimen>
+    <dimen name="dp_4">4dp</dimen>
+    <dimen name="dp_6">6dp</dimen>
+    <dimen name="dp_8">8dp</dimen>
+    <dimen name="dp_12">12dp</dimen>
+    <dimen name="dp_16">16dp</dimen>
+    <dimen name="dp_20">20dp</dimen>
+    <dimen name="dp_24">24dp</dimen>
+    <dimen name="dp_32">32dp</dimen>
+    <dimen name="dp_48">48dp</dimen>
+    <dimen name="dp_64">64dp</dimen>
+
+    <!-- ── Padding standard des écrans ──────────────────────────────── -->
+    <dimen name="screen_padding_horizontal">16dp</dimen>
+    <dimen name="screen_padding_vertical">16dp</dimen>
+
+    <!-- ── Coins arrondis ───────────────────────────────────────────── -->
+    <dimen name="radius_small">8dp</dimen>
+    <dimen name="radius_medium">12dp</dimen>
+    <dimen name="radius_large">16dp</dimen>
+    <dimen name="radius_extra_large">24dp</dimen>
+    <dimen name="radius_full">100dp</dimen>   <!-- Chips et badges -->
+
+    <!-- ── Artwork (onglet Lecture) ─────────────────────────────────── -->
+    <dimen name="artwork_card_size">200dp</dimen>
+    <dimen name="artwork_card_radius">16dp</dimen>
+    <dimen name="artwork_blur_radius">24dp</dimen>
+
+    <!-- ── MiniPlayer ───────────────────────────────────────────────── -->
+    <dimen name="mini_player_height">64dp</dimen>
+    <dimen name="mini_player_artwork_size">44dp</dimen>
+    <dimen name="mini_player_artwork_radius">8dp</dimen>
+    <dimen name="mini_player_elevation">8dp</dimen>
+
+    <!-- ── SongListItem ─────────────────────────────────────────────── -->
+    <dimen name="song_item_artwork_size">48dp</dimen>
+    <dimen name="song_item_artwork_radius">6dp</dimen>
+    <dimen name="song_item_height">64dp</dimen>
+
+    <!-- ── Bottom Navigation ─────────────────────────────────────────── -->
+    <dimen name="bottom_nav_height">56dp</dimen>
+
+    <!-- ── Contrôles Player ─────────────────────────────────────────── -->
+    <dimen name="player_btn_play_size">72dp</dimen>
+    <dimen name="player_btn_skip_size">48dp</dimen>
+    <dimen name="player_btn_secondary_size">40dp</dimen>
+    <dimen name="player_btn_icon_play">36dp</dimen>
+    <dimen name="player_btn_icon_skip">24dp</dimen>
+    <dimen name="player_btn_icon_secondary">20dp</dimen>
+    <dimen name="player_progress_thumb_size">16dp</dimen>
+    <dimen name="player_progress_height">4dp</dimen>
+    <dimen name="player_progress_height_active">6dp</dimen>
+
+    <!-- ── SpeakerCard ──────────────────────────────────────────────── -->
+    <dimen name="speaker_card_icon_size">40dp</dimen>
+    <dimen name="speaker_card_icon_radius">12dp</dimen>
+
+    <!-- ── Widget écran d'accueil ────────────────────────────────────── -->
+    <!-- Dimensions min pour format 4×1 (définies aussi dans widget_provider_info.xml) -->
+    <dimen name="widget_small_min_width">250dp</dimen>
+    <dimen name="widget_small_min_height">54dp</dimen>
+    <!-- Dimensions min pour format 4×2 -->
+    <dimen name="widget_large_min_width">250dp</dimen>
+    <dimen name="widget_large_min_height">110dp</dimen>
+    <!-- Artwork dans le widget -->
+    <dimen name="widget_artwork_size_small">54dp</dimen>
+    <dimen name="widget_artwork_size_large">80dp</dimen>
+    <!-- Padding interne widget -->
+    <dimen name="widget_padding">8dp</dimen>
+    <dimen name="widget_inner_radius">12dp</dimen>
+
+    <!-- ── Notification de lecture ───────────────────────────────────── -->
+    <dimen name="notification_artwork_size">128dp</dimen>
+
+    <!-- ── Splash ────────────────────────────────────────────────────── -->
+    <dimen name="splash_logo_size">80dp</dimen>
+
+    <!-- ── Typographie ──────────────────────────────────────────────── -->
+    <dimen name="text_xs">11sp</dimen>
+    <dimen name="text_sm">12sp</dimen>
+    <dimen name="text_base">14sp</dimen>
+    <dimen name="text_md">16sp</dimen>
+    <dimen name="text_lg">18sp</dimen>
+    <dimen name="text_xl">22sp</dimen>
+    <dimen name="text_2xl">28sp</dimen>
+
+    <!-- ── Élévations Material 3 ─────────────────────────────────────── -->
+    <dimen name="elevation_0">0dp</dimen>
+    <dimen name="elevation_1">1dp</dimen>
+    <dimen name="elevation_2">3dp</dimen>
+    <dimen name="elevation_3">6dp</dimen>
+    <dimen name="elevation_4">8dp</dimen>
+    <dimen name="elevation_5">12dp</dimen>
+
+    <!-- ── Album grid ────────────────────────────────────────────────── -->
+    <dimen name="album_grid_spacing">8dp</dimen>
+    <dimen name="album_grid_item_radius">12dp</dimen>
+
+    <!-- ── Overlay artwork ───────────────────────────────────────────── -->
+    <!-- Rayon de flou (BlurMaskFilter / RenderEffect) -->
+    <dimen name="player_background_blur">24dp</dimen>
+
+</resources>

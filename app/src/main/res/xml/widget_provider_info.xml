@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Métadonnées du widget écran d'accueil
+    ─────────────────────────────────────────────────────────────────────
+    Deux formats rendus par Jetpack Glance (SizeMode.Exact, voir FostivaWidgetContent) :
+      • petit (hauteur < 100 dp, typiquement 4×1) : pochette en fond + titre + artiste + ⏮ ⏸ ⏭ ;
+      • grand (hauteur ≥ 100 dp, typiquement 4×2 et plus) : logo / pochette, titre, artiste • album,
+        favori, ⏮ ⏸ ⏭ répartis sur la largeur, barre de progression.
+
+    CORRECTIONS « Impossible de charger le widget » / widget qui ne s'initialise pas :
+      1. initialLayout / previewLayout ne référencent plus de layout contenant des attributs de thème
+         (?attr/…) : voir le commentaire de widget_fostiva_small.xml. Le launcher n'arrivait pas à
+         inflater ces layouts (redémarrage, mise à jour, ou ajout du widget → échec sur certains
+         téléphones / launchers).
+      2. minResizeWidth aligné sur minWidth (250 dp = 4 colonnes) : le grand format n'est conçu que
+         pour cette largeur minimale ; en dessous, la mise en page devenait illisible.
+      3. Le seuil du grand format dans Glance est passé de 130 dp à 100 dp : une cellule 4×2 mesure
+         ~110 dp (70 dp × 2 − 30 dp) sur un téléphone standard, elle n'atteignait donc jamais l'ancien
+         seuil de 130 dp et affichait le petit format.
+
+    Mise à jour : 0 = pas de mise à jour périodique (gérée par broadcast, FostivaWidgetReceiver).
+    Redimensionnement : horizontal|vertical. Catégorie : home_screen.
+    ─────────────────────────────────────────────────────────────────────
+-->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+
+    android:minWidth="250dp"
+    android:minHeight="54dp"
+    android:minResizeWidth="250dp"
+    android:minResizeHeight="54dp"
+    android:maxResizeWidth="500dp"
+    android:maxResizeHeight="180dp"
+
+    android:targetCellWidth="4"
+    android:targetCellHeight="1"
+
+    android:updatePeriodMillis="0"
+
+    android:previewLayout="@layout/widget_fostiva_large"
+    android:previewImage="@mipmap/ic_launcher"
+    android:description="@string/widget_label"
+
+    android:initialLayout="@layout/widget_fostiva_small"
+
+    android:resizeMode="horizontal|vertical"
+
+    android:widgetCategory="home_screen"
+
+    />

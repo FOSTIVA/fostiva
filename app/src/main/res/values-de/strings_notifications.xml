@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Notifications, widget, Android Auto, messages brefs du DJ IA (allemand). Règles : voir strings_common.xml. -->
+<resources>
+
+    <!-- ── Canaux de notification ──────────────────────────────────────── -->
+    <string name="notification_channel_analysis_name">Mediathek-Analyse</string>
+    <string name="notification_channel_analysis_desc">Fortschritt beim Erkunden und Analysieren deiner Titel.</string>
+    <string name="notification_channel_dj_ai_name">DJ</string>
+    <string name="notification_channel_dj_ai_desc">Verfügbarkeit des DJs.</string>
+
+    <!-- ── Notification de lecture et annonces DJ IA ───────────────────── -->
+    <string name="notification_playback_idle_title" translatable="false">Fostiva</string>
+    <string name="notification_playback_idle_text">Bereit zum Abspielen</string>
+    <string name="notification_dj_title">Fostiva - DJ</string>
+    <string name="notification_dj_ready_title">DJ bereit</string>
+    <string name="notification_dj_ready_text">Tippe auf Zufall, um ihn einzuschalten: Er übernimmt dann automatisch.</string>
+    <string name="notification_shuffle_ready_title">Smart-Zufallswiedergabe verfügbar ✨</string>
+    <string name="notification_shuffle_ready_text">Die DJ-Analyse ist bereit. Schalte die Smart-Zufallswiedergabe im Player ein.</string>
+
+    <!-- ── Messages brefs du DJ IA ─────────────────────────────────────── -->
+    <string name="toast_dj_ready">DJ bereit — Übergang läuft</string>
+    <string name="toast_dj_activated">DJ ein</string>
+
+    <!-- ── Widget écran d'accueil ──────────────────────────────────────── -->
+    <string name="widget_label">Fostiva — Player</string>
+    <string name="widget_no_track">Tippen, um Fostiva zu öffnen</string>
+    <string name="widget_preview_title">Titelname</string>
+    <string name="widget_preview_subtitle">Interpret • Album</string>
+
+    <!-- ── Descriptions d'accessibilité du widget ──────────────────────── -->
+    <string name="cd_artwork">Albumcover</string>
+    <string name="cd_play">Wiedergabe</string>
+    <string name="cd_pause">Pause</string>
+    <string name="cd_skip_next">Nächster Titel</string>
+    <string name="cd_skip_previous">Vorheriger Titel</string>
+
+    <!-- ── Android Auto ────────────────────────────────────────────────── -->
+    <string name="auto_root_recent">Zuletzt</string>
+    <string name="auto_root_playlists">Playlists</string>
+    <string name="auto_root_artists">Interpreten</string>
+    <string name="auto_root_albums">Alben</string>
+
+    <string name="notification_channel_fmix_name">F-Mix-Infos</string>
+    <string name="notification_fmix_paused_title">F-Mix pausiert</string>
+</resources>

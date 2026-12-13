@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Préférences › Aide et diagnostic (e-mail au support avec les journaux des 3 derniers jours) -->
+    <string name="settings_page_diagnostic">Помощь и диагностика</string>
+    <string name="settings_diagnostic_summary">Написать в поддержку с приложенными журналами</string>
+    <string name="diag_intro">Что-то не работает? Fostiva подготовит письмо на %1$s с журналами за последние 3 дня во вложении и местом, где можно описать проблему. Ничего не отправляется автоматически: ты читаешь сообщение и отправляешь его сам.</string>
+    <string name="diag_attach_title">Что будет приложено</string>
+    <string name="diag_attach_body">Файлы журнала за последние 3 дня (текстовый журнал действий приложения). В них могут встречаться названия песен и имена файлов. В сообщении также указаны версии Fostiva и Android, модель телефона и язык приложения. Никаких аккаунтов, контактов и музыкальных файлов.</string>
+    <string name="diag_action_send">Написать в поддержку</string>
+    <string name="diag_preparing">Подготовка…</string>
+    <string name="diag_logs_title">Твои журналы</string>
+    <string name="diag_logs_row_label">Файлы журнала (последние 3 дня)</string>
+    <string name="diag_logs_row_value">%1$d · %2$s</string>
+    <string name="diag_clear_row">Удалить сохранённые журналы</string>
+    <string name="diag_clear_action">Удалить</string>
+    <string name="diag_clear_hint">Журналы старше 7 дней удаляются автоматически. Журнал текущего сеанса сохраняется.</string>
+    <string name="diag_clear_confirm_title">Удалить сохранённые журналы?</string>
+    <string name="diag_clear_confirm_body">Журналы предыдущих сеансов будут удалены. Их больше нельзя будет приложить к сообщению в поддержку.</string>
+    <string name="diag_clear_done">Журналы удалены.</string>
+    <string name="diag_no_mail_app">Приложение для почты не найдено. Ты можешь написать на %1$s из любой почтовой службы.</string>
+    <string name="diag_prepare_error">Не удалось подготовить отчёт. Ты всё равно можешь написать на %1$s.</string>
+    <string name="diag_mail_subject">Fostiva %1$s — запрос помощи</string>
+    <string name="diag_mail_intro">Здравствуйте!\n\nМне нужна помощь с Fostiva.\n\nЧто произошло? (Напиши ниже: что ты делал, чего ожидал, что увидел.)\n\n</string>
+    <string name="diag_mail_tech">Техническая информация (добавлена автоматически, пожалуйста, оставь её):\nFostiva %1$s · Android %2$s (API %3$d) · %4$s · язык %5$s</string>
+    <string name="diag_mail_chooser">Отправить через…</string>
+</resources>

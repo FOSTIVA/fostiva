@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Playlists (russe) : liste, détail, sélecteur, export / import. Règles : voir strings_common.xml. -->
+<resources>
+
+    <!-- ── Écran Playlists ─────────────────────────────────────────────── -->
+    <string name="playlists_share_cd">Поделиться плейлистом</string>
+    <string name="playlists_import">Импортировать плейлист</string>
+    <string name="playlists_create_from_folder">Создать из папки</string>
+    <string name="playlists_new">Новый плейлист</string>
+    <string name="playlists_error">Ошибка: %1$s</string>
+    <string name="playlists_empty_title">Нет плейлистов</string>
+    <string name="playlists_empty_text">Создай свой первый плейлист кнопкой +.</string>
+    <string name="playlists_copy_name">%1$s (копия)</string>
+    <string name="playlists_dialog_new_title">Новый плейлист</string>
+    <string name="playlists_dialog_name_label">Название плейлиста</string>
+    <string name="playlists_dialog_new_name_label">Новое название</string>
+    <string name="playlists_dialog_copy_name_label">Название копии</string>
+    <string name="playlists_dialog_create">Создать</string>
+
+    <!-- ── Carte et détail ─────────────────────────────────────────────── -->
+    <string name="playlist_card_export_share">Экспорт / отправка…</string>
+    <string name="playlist_card_share_fostiva">Поделиться через Fostiva</string>
+    <string name="playlist_card_duplicate">Дублировать</string>
+    <string name="playlist_detail_shuffle">Вперемешку</string>
+    <string name="playlist_detail_summary">%1$s · %2$s</string>
+
+    <!-- ── Sélecteur « Ajouter à une playlist » ────────────────────────── -->
+    <string name="playlist_picker_cd">Выбор плейлиста</string>
+    <string name="playlist_picker_title">Добавить в плейлист</string>
+    <string name="playlist_picker_tracks">Треков: %1$d</string>
+    <string name="playlist_picker_new">Новый плейлист</string>
+    <string name="playlist_picker_add_count">Добавить (%1$d)</string>
+    <string name="playlist_picker_create_and_add">Создать и добавить</string>
+
+    <!-- ── Export ──────────────────────────────────────────────────────── -->
+    <string name="playlist_export_title">Экспорт «%1$s»</string>
+    <string name="playlist_export_pack">Полный пакет (.zip)</string>
+    <string name="playlist_export_pack_desc">Плейлист + музыка. Идеально, чтобы поделиться с тем, у кого нет этих треков.</string>
+    <string name="playlist_export_m3u8">Список M3U8 (.m3u8)</string>
+    <string name="playlist_export_m3u8_desc">Очень лёгкий, без музыки, сохраняет диакритику и нелатинские алфавиты. Треки уже должны быть на устройстве, которое его импортирует.</string>
+    <string name="playlist_export_xspf">Список XSPF (.xspf)</string>
+    <string name="playlist_export_xspf_desc">Без музыки. XML с названием, исполнителем, альбомом и длительностью: для VLC, Strawberry, Clementine…</string>
+    <string name="playlist_export_pls">Список PLS (.pls)</string>
+    <string name="playlist_export_pls_desc">Без музыки. Очень распространённый формат (Winamp, сетевые плееры).</string>
+    <string name="playlist_export_destination_save">Сохранить</string>
+    <string name="playlist_export_destination_share">Поделиться</string>
+
+    <!-- ── Import / progression ────────────────────────────────────────── -->
+    <string name="playlist_port_progress">%1$s (%2$d/%3$d)</string>
+    <string name="playlist_port_open">Открыть плейлист</string>
+    <string name="playlist_import_title">Импортировать плейлист?</string>
+    <string name="playlist_import_text">Fostiva сейчас прочитает «%1$s». Если это пакет, его треки будут скопированы в Music/Fostiva/Received.</string>
+    <string name="playlist_import_unnamed">этот файл</string>
+
+    <!-- Ajouts : réorganisation des playlists par glisser-déposer -->
+    <string name="playlist_reorder_handle_cd">Перетащить, чтобы изменить порядок</string>
+    <string name="playlist_reorder_needs_order">Чтобы изменить порядок треков, выбери сортировку «%1$s».</string>
+</resources>

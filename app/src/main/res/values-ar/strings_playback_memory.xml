@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Reprise de la lecture (Préférences) et réglages de la page Audio. Langue : values-ar.
+    Règles des traducteurs : voir strings_common.xml (marqueurs %1$s conservés, apostrophe = ’ ou \', « & » = &amp;).
+-->
+<resources>
+
+    <string name="settings_page_playback_memory">استئناف التشغيل</string>
+    <string name="settings_memory_summary">الوضع: %1$s · آخر أغنية: %2$s</string>
+    <string name="settings_memory_on">مفعّل</string>
+    <string name="settings_memory_off">متوقف</string>
+    <string name="settings_memory_section_mode">وضع الاستماع</string>
+    <string name="settings_memory_mode_title">تذكّر وضع الاستماع</string>
+    <string name="settings_memory_mode_desc">يعود وضع التشغيل المتسلسل أو العشوائي أو الدي جي عند فتح Fostiva من جديد. لا يتم تذكّر التكرار أبدًا.</string>
+    <string name="settings_memory_section_song">آخر أغنية</string>
+    <string name="settings_memory_song_title">تذكّر آخر أغنية</string>
+    <string name="settings_memory_song_desc">اضغط ▶ في الأداة المصغّرة أو في صفحة التشغيل لمتابعة آخر أغنية من المكان الذي توقفت عنده تمامًا.</string>
+    <string name="settings_memory_play_rule">إذا لم يكن هناك شيء محفوظ (أو كان هذا الخيار متوقفًا)، يشغّل ▶ أغنية مفضّلة عشوائية، وإلا أغنية عشوائية من مكتبتك. لا تؤثر الأغنية المحفوظة في الدي جي إلا عند الضغط على ▶، فيمكنك دائمًا البدء بأجواء جديدة.</string>
+    <string name="settings_appearance_audio_page">صفحة الصوت</string>
+    <string name="settings_appearance_genres_collapse">طيّ الأنواع تلقائيًا</string>
+    <string name="settings_appearance_genres_collapse_desc">يبقى نوع واحد فقط مفتوحًا في كل مرة، وتُغلق كلها عند مغادرة تبويب الأنواع.</string>
+    <string name="settings_appearance_remember_sorts">تذكّر الترتيب</string>
+    <string name="settings_appearance_remember_sorts_desc">يحتفظ بترتيب كل تبويب صوتي عند فتح Fostiva في المرة القادمة. عند إيقافه، يبدأ كل تبويب من A → Z.</string>
+    <string name="settings_transitions_fmix_fallback">تم الاحتفاظ باختيارك F-Mix. إلى أن يعمل من جديد، يُستخدم المزج التدريجي الكلاسيكي.</string>
+
+</resources>

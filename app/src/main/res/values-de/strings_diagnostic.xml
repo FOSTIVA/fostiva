@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Préférences › Aide et diagnostic (e-mail au support avec les journaux des 3 derniers jours) -->
+    <string name="settings_page_diagnostic">Hilfe und Diagnose</string>
+    <string name="settings_diagnostic_summary">Dem Support schreiben, mit deinen Protokollen im Anhang</string>
+    <string name="diag_intro">Etwas funktioniert nicht? Fostiva bereitet eine E-Mail an %1$s vor, mit deinen Protokollen der letzten 3 Tage im Anhang und Platz, um das Problem zu beschreiben. Nichts wird automatisch gesendet: Du liest die Nachricht und sendest sie selbst.</string>
+    <string name="diag_attach_title">Was angehängt wird</string>
+    <string name="diag_attach_body">Die Protokolldateien der letzten 3 Tage (ein Textprotokoll dessen, was die App getan hat). Sie können Songtitel und Dateinamen enthalten. Die Nachricht enthält außerdem die Fostiva- und Android-Version, dein Telefonmodell und die App-Sprache. Kein Konto, keine Kontakte, keine Musikdateien.</string>
+    <string name="diag_action_send">Dem Support schreiben</string>
+    <string name="diag_preparing">Wird vorbereitet…</string>
+    <string name="diag_logs_title">Deine Protokolle</string>
+    <string name="diag_logs_row_label">Protokolldateien (letzte 3 Tage)</string>
+    <string name="diag_logs_row_value">%1$d · %2$s</string>
+    <string name="diag_clear_row">Gespeicherte Protokolle löschen</string>
+    <string name="diag_clear_action">Löschen</string>
+    <string name="diag_clear_hint">Protokolle, die älter als 7 Tage sind, werden automatisch gelöscht. Das Protokoll der aktuellen Sitzung bleibt erhalten.</string>
+    <string name="diag_clear_confirm_title">Gespeicherte Protokolle löschen?</string>
+    <string name="diag_clear_confirm_body">Die Protokolle früherer Sitzungen werden gelöscht. Sie können dann nicht mehr an eine Nachricht an den Support angehängt werden.</string>
+    <string name="diag_clear_done">Protokolle gelöscht.</string>
+    <string name="diag_no_mail_app">Keine E-Mail-App gefunden. Du kannst von jedem E-Mail-Dienst aus an %1$s schreiben.</string>
+    <string name="diag_prepare_error">Der Bericht konnte nicht vorbereitet werden. Du kannst trotzdem an %1$s schreiben.</string>
+    <string name="diag_mail_subject">Fostiva %1$s — Hilfeanfrage</string>
+    <string name="diag_mail_intro">Hallo,\n\nich brauche Hilfe mit Fostiva.\n\nWas ist passiert? (Bitte unten schreiben: was du getan hast, was du erwartet hast, was du gesehen hast.)\n\n</string>
+    <string name="diag_mail_tech">Technische Informationen (automatisch hinzugefügt, bitte beibehalten):\nFostiva %1$s · Android %2$s (API %3$d) · %4$s · Sprache %5$s</string>
+    <string name="diag_mail_chooser">Senden mit…</string>
+</resources>

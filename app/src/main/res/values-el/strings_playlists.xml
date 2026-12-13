@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Playlists (grec) : liste, détail, sélecteur, export / import. Règles : voir strings_common.xml. -->
+<resources>
+
+    <!-- ── Écran Playlists ─────────────────────────────────────────────── -->
+    <string name="playlists_share_cd">Κοινή χρήση της λίστας αναπαραγωγής</string>
+    <string name="playlists_import">Εισαγωγή λίστας αναπαραγωγής</string>
+    <string name="playlists_create_from_folder">Δημιουργία από φάκελο</string>
+    <string name="playlists_new">Νέα λίστα αναπαραγωγής</string>
+    <string name="playlists_error">Σφάλμα: %1$s</string>
+    <string name="playlists_empty_title">Καμία λίστα αναπαραγωγής</string>
+    <string name="playlists_empty_text">Δημιούργησε την πρώτη σου λίστα αναπαραγωγής με το κουμπί +.</string>
+    <string name="playlists_copy_name">%1$s (αντίγραφο)</string>
+    <string name="playlists_dialog_new_title">Νέα λίστα αναπαραγωγής</string>
+    <string name="playlists_dialog_name_label">Όνομα λίστας αναπαραγωγής</string>
+    <string name="playlists_dialog_new_name_label">Νέο όνομα</string>
+    <string name="playlists_dialog_copy_name_label">Όνομα αντιγράφου</string>
+    <string name="playlists_dialog_create">Δημιουργία</string>
+
+    <!-- ── Carte et détail ─────────────────────────────────────────────── -->
+    <string name="playlist_card_export_share">Εξαγωγή / κοινή χρήση…</string>
+    <string name="playlist_card_share_fostiva">Κοινή χρήση με το Fostiva</string>
+    <string name="playlist_card_duplicate">Δημιουργία διπλότυπου</string>
+    <string name="playlist_detail_shuffle">Τυχαία</string>
+    <string name="playlist_detail_summary">%1$s · %2$s</string>
+
+    <!-- ── Sélecteur « Ajouter à une playlist » ────────────────────────── -->
+    <string name="playlist_picker_cd">Επιλογέας λίστας αναπαραγωγής</string>
+    <string name="playlist_picker_title">Προσθήκη σε λίστα αναπαραγωγής</string>
+    <string name="playlist_picker_tracks">%1$d κομμάτια</string>
+    <string name="playlist_picker_new">Νέα λίστα αναπαραγωγής</string>
+    <string name="playlist_picker_add_count">Προσθήκη (%1$d)</string>
+    <string name="playlist_picker_create_and_add">Δημιουργία και προσθήκη</string>
+
+    <!-- ── Export ──────────────────────────────────────────────────────── -->
+    <string name="playlist_export_title">Εξαγωγή της «%1$s»</string>
+    <string name="playlist_export_pack">Πλήρες πακέτο (.zip)</string>
+    <string name="playlist_export_pack_desc">Λίστα αναπαραγωγής + μουσική. Ιδανικό για κοινή χρήση με κάποιον που δεν έχει τα κομμάτια.</string>
+    <string name="playlist_export_m3u8">Λίστα M3U8 (.m3u8)</string>
+    <string name="playlist_export_m3u8_desc">Πολύ ελαφριά, χωρίς μουσική, με διατήρηση τόνων και μη λατινικών αλφαβήτων. Τα κομμάτια πρέπει να βρίσκονται ήδη στη συσκευή που την εισάγει.</string>
+    <string name="playlist_export_xspf">Λίστα XSPF (.xspf)</string>
+    <string name="playlist_export_xspf_desc">Χωρίς μουσική. XML με τίτλο, καλλιτέχνη, άλμπουμ και διάρκεια: για VLC, Strawberry, Clementine…</string>
+    <string name="playlist_export_pls">Λίστα PLS (.pls)</string>
+    <string name="playlist_export_pls_desc">Χωρίς μουσική. Πολύ διαδεδομένη μορφή (Winamp, συσκευές αναπαραγωγής δικτύου).</string>
+    <string name="playlist_export_destination_save">Αποθήκευση</string>
+    <string name="playlist_export_destination_share">Κοινή χρήση</string>
+
+    <!-- ── Import / progression ────────────────────────────────────────── -->
+    <string name="playlist_port_progress">%1$s (%2$d/%3$d)</string>
+    <string name="playlist_port_open">Άνοιγμα της λίστας αναπαραγωγής</string>
+    <string name="playlist_import_title">Εισαγωγή λίστας αναπαραγωγής;</string>
+    <string name="playlist_import_text">Το Fostiva πρόκειται να διαβάσει το «%1$s». Αν είναι πακέτο, τα κομμάτια του θα αντιγραφούν στο Music/Fostiva/Received.</string>
+    <string name="playlist_import_unnamed">αυτό το αρχείο</string>
+
+    <!-- Ajouts : réorganisation des playlists par glisser-déposer -->
+    <string name="playlist_reorder_handle_cd">Σύρε για αλλαγή σειράς</string>
+    <string name="playlist_reorder_needs_order">Για να αλλάξεις τη σειρά των κομματιών, διάλεξε την ταξινόμηση «%1$s».</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Statistiques d'écoute (allemand) : cadre de la page (périodes, états vides, plein écran, partage).
+    Les textes des CARTES de statistiques (catalogue dj/stats/catalog) arriveront dans un lot suivant, dans ce même fichier.
+-->
+<resources>
+    <string name="stats_period_today">Heute</string>
+    <string name="stats_period_7_days">7 Tage</string>
+    <string name="stats_period_30_days">30 Tage</string>
+    <string name="stats_period_12_months">12 Monate</string>
+    <string name="stats_period_all_time">Gesamte Zeit</string>
+    <string name="stats_not_enough_data">In diesem Zeitraum wurde noch nicht genug gehört, um eine verlässliche Statistik zu erstellen.</string>
+    <string name="stats_empty_title">Deine Musikmediathek hat noch keine Geschichte zu erzählen.</string>
+    <string name="stats_empty_text">Komm hierher zurück, nachdem du ein wenig Musik in Fostiva gehört hast.</string>
+    <string name="stats_exit_fullscreen">Vollbild beenden</string>
+    <string name="stats_share_this">Diese Statistik teilen</string>
+    <string name="stats_card_cover_summary">%1$s · %2$s</string>
+</resources>

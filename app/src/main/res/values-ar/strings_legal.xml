@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Préférences › Crédits et licences, écran de démarrage -->
+    <string name="settings_page_credits">الاعتمادات والتراخيص</string>
+    <string name="settings_credits_summary">من صنع Fostiva، نماذج الذكاء الاصطناعي، البرمجيات الحرة</string>
+    <string name="settings_section_legal">المعلومات القانونية</string>
+    <string name="splash_license_line">الشيفرة المصدرية بترخيص %1$s</string>
+    <string name="splash_badge_description">الاعتمادات: %1$s</string>
+    <string name="splash_logo_description">شعار Fostiva</string>
+    <string name="credits_intro">Fostiva %1$s. شكرًا لكل من يجعل عمله هذا التطبيق ممكنًا.</string>
+    <string name="credits_section_app">التطبيق</string>
+    <string name="credits_code_title">الشيفرة المصدرية لـ Fostiva</string>
+    <string name="credits_code_body">تُنشر الشيفرة المصدرية لـ Fostiva بترخيص %1$s: يمكنك استخدامها ودراستها ومشاركتها وتحسينها وفق شروطه. أما نماذج الذكاء الاصطناعي والشعار والبرمجيات الحرة المدرجة أدناه فلكلٍّ منها ترخيصه الخاص.</string>
+    <string name="credits_link_gpl">قراءة الترخيص</string>
+    <string name="credits_role_development">التطوير</string>
+    <string name="credits_role_logo">الشعار</string>
+    <string name="credits_section_ai">الذكاء الاصطناعي</string>
+    <string name="credits_section_ai_intro">يحلّل دي جي الذكاء الاصطناعي موسيقاك على هاتفك باستخدام نماذج مدرَّبة مسبقًا.</string>
+    <string name="credits_mtg_title">نماذج Essentia — MTG-UPF</string>
+    <string name="credits_mtg_body">النماذج المستخدمة:</string>
+    <string name="credits_link_essentia">صفحة نماذج Essentia</string>
+    <string name="credits_mtg_license_line">الترخيص: %1$s</string>
+    <string name="credits_mtg_modified">تم تحويل النماذج إلى صيغة TFLite (مع الإبقاء على ONNX كما نُشر)؛ ولا توجد أي تعديلات أخرى.</string>
+    <string name="credits_mtg_not_gpl">هذه الملفات غير مشمولة برخصة GPL v3 الخاصة بالشيفرة.</string>
+    <string name="credits_mtg_noncommercial">للاستخدام غير التجاري فقط.</string>
+    <string name="credits_mtg_no_endorsement">Fostiva مشروع مستقل: لا يحظى بتأييد أو رعاية من MTG أو من Universitat Pompeu Fabra.</string>
+    <string name="credits_refs_title">المراجع العلمية</string>
+    <string name="credits_refs_body">يطلب مؤلفو Essentia الاستشهاد بهذه الأعمال عند استخدام نماذجهم:</string>
+    <string name="credits_section_libs">البرمجيات الحرة</string>
+    <string name="credits_section_libs_intro">بُني Fostiva بهذه المكوّنات الحرة. شكرًا لمؤلفيها.</string>
+    <string name="credits_section_external">رابط خارجي</string>
+    <string name="credits_external_title">رابط تنزيل الأغاني (Notube)</string>
+    <string name="credits_external_body">يفتح زر التنزيل في صفحة التشغيل، في متصفحك، موقعًا خارجيًا لتنزيل مقاطع YouTube (Notube). وهو ليس جزءًا من Fostiva ولا يتحكم فيه Fostiva. تظهر شروط استخدامه قبل أول استخدام: تتعهد باستخدامه بشكل قانوني وفقط على ملفات كان بإمكانك الحصول عليها بطريقة قانونية أخرى.</string>
+    <string name="credits_footer">لأي معلومات إضافية، راسل %1$s.</string>
+    <string name="credits_browser_error">لم يتم العثور على متصفح ويب على هذا الهاتف.</string>
+
+    <!-- Conditions d'utilisation du lien de téléchargement (Notube) -->
+    <string name="notube_terms_heading">شروط استخدام هذا الرابط</string>
+    <string name="notube_terms_s1_t">1. ما هو هذا الرابط</string>
+    <string name="notube_terms_s1_b">يفتح هذا الزر، في متصفح الويب لديك، موقعًا خارجيًا يُدعى Notube، وهو أداة لتنزيل مقاطع YouTube. هذا الموقع لم يُنشئه Fostiva أو مطوّروه ولا يشغّلونه ولا يتحكمون فيه ولا يزكّونه. لا يستضيف Fostiva أي محتوى ولا ينسخه ولا ينزّله ولا يصل إليه، ولا يتحقق مما تنزّله.</string>
+    <string name="notube_terms_s2_t">2. تعهداتك</string>
+    <string name="notube_terms_s2_b">باستخدامك هذا الرابط عبر Fostiva، تتعهد باستخدامه بطريقة قانونية تمامًا، وفقط على ملفات كان بإمكانك الحصول عليها بطريقة أخرى قانونية تمامًا: محتواك الخاص، أو أعمال في الملك العام، أو محتوى بترخيص حر (مثل المشاع الإبداعي) يسمح بالنسخ، أو محتوى أذن لك صاحب الحقوق بتنزيله. وتتعهد أيضًا باحترام حقوق المؤلف وشروط استخدام المواقع المعنية (ومنها YouTube) والقوانين السارية عليك.</string>
+    <string name="notube_terms_s3_t">3. لا تشجيع</string>
+    <string name="notube_terms_s3_b">لا يشجعك Fostiva على نسخ المحتوى المحمي. قد يكون تنزيل محتوى دون إذن أصحاب حقوقه غير قانوني في بلدك وقد يعرّضك لعقوبات مدنية أو جنائية.</string>
+    <string name="notube_terms_s4_t">4. مسؤوليتك</string>
+    <string name="notube_terms_s4_b">أنت وحدك المسؤول عن طريقة استخدامك لهذا الرابط وعما تنزّله. وفي أقصى حدٍّ يسمح به القانون، لا يتحمل Fostiva ومطوّروه المسؤولية عن المحتوى الذي تنزّله أو طريقة استخدامك له أو أي ضرر أو خسارة مرتبطة بالموقع الخارجي (إعلانات، صفحات خبيثة، جمع بيانات، عدم توفر…). لا يسقط هذا الإشعار أي حق يمنحه لك القانون بصفتك مستهلكًا.</string>
+    <string name="notube_terms_s5_t">5. موقع خارجي</string>
+    <string name="notube_terms_s5_b">لهذا الموقع شروطه وسياسة خصوصيته وملفات تعريف الارتباط وإعلاناته الخاصة، ولا يتحكم Fostiva في أي منها. وقد يتغير أو يختفي في أي وقت. كن حذرًا: قد تُفتح صفحات إعلانية. تجاهلها وارجع، ولا تثبّت أبدًا أي شيء يُطلب منك. لا يتلقى Fostiva أي معلومات منه.</string>
+    <string name="notube_terms_s6_t">6. إثبات موافقتك</string>
+    <string name="notube_terms_s6_b">عند وضع علامة في المربع، يحفظ Fostiva على هاتفك فقط، ولا يرسل إلى أي مكان، تاريخ ووقت موافقتك ونسخة هذا النص ونسخة التطبيق. هدفه الوحيد الاحتفاظ بسجل يثبت أنك أُبلغت وأنك التزمت بهذه التعهدات.</string>
+    <string name="notube_terms_s7_t">7. إذا لم توافق</string>
+    <string name="notube_terms_s7_b">لا تضع علامة في المربع ولا تتابع. يعمل Fostiva على أكمل وجه بدون هذا الرابط.</string>
+    <string name="notube_terms_checkbox">قرأتُ هذه الشروط وأوافق عليها. أتعهد باستخدام هذا الرابط بطريقة قانونية فقط، وعلى ملفات كان بإمكاني الحصول عليها بطريقة قانونية أخرى فقط.</string>
+    <string name="notube_terms_accepted_on">لقد قبلت هذه الشروط بتاريخ %1$s.</string>
+    <string name="notube_terms_reminder">لقد قبلت شروط استخدام هذا الرابط بتاريخ %1$s: استخدام قانوني فقط، وعلى ملفات كان بإمكانك الحصول عليها بطريقة قانونية أخرى.</string>
+    <string name="notube_terms_read">قراءة الشروط</string>
+</resources>

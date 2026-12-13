@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Aperçu du grand widget (android:previewLayout, sélecteur de widgets Android 12+)
+    ─────────────────────────────────────────────────────────────────────
+    Maquette STATIQUE de la mise en page rendue par Glance (FostivaWidgetContent.LargeWidget) :
+
+      [Logo Fostiva]  Titre du morceau                                  ♥
+      [sur pastille] Artiste • Album
+      ───────────────       ⏮            ⏸/▶            ⏭      ───────────────
+      ▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
+
+    Mêmes couleurs que le vrai widget (@color/widget_red, @color/widget_surface). Comme pour
+    widget_fostiva_small.xml : ce layout est inflé par le launcher via RemoteViews → AUCUN attribut de
+    thème (?attr/…) ni style de l'app, uniquement des vues simples et des drawables sans thème.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingTop="6dp"
+        android:paddingBottom="5dp">
+
+        <!-- Logo + titre / artiste • album -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <FrameLayout
+                android:layout_width="104dp"
+                android:layout_height="50dp"
+                android:padding="5dp"
+                android:background="@drawable/widget_logo_tile">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_fostiva_logo"
+                    android:contentDescription="@string/widget_label" />
+            </FrameLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="28dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/widget_preview_title"
+                    android:textSize="15sp"
+                    android:textColor="#FFFFFFFF"
+                    android:textStyle="bold"
+                    android:maxLines="1"
+                    android:ellipsize="end" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/widget_preview_subtitle"
+                    android:textSize="12sp"
+                    android:textColor="#B8FFFFFF"
+                    android:maxLines="1"
+                    android:ellipsize="end" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Trois boutons répartis sur toute la largeur -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="32dp"
+            android:layout_marginTop="2dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <FrameLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1">
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_widget_prev"
+                    android:contentDescription="@string/cd_skip_previous" />
+            </FrameLayout>
+
+            <FrameLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1">
+                <ImageView
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_widget_play"
+                    android:contentDescription="@string/cd_play" />
+            </FrameLayout>
+
+            <FrameLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1">
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_widget_next"
+                    android:contentDescription="@string/cd_skip_next" />
+            </FrameLayout>
+        </LinearLayout>
+
+        <!-- Barre de progression (maquette : 35 %) -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="12dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="4dp"
+                android:layout_gravity="center_vertical"
+                android:orientation="horizontal"
+                android:weightSum="100"
+                android:background="#4DFFFFFF">
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="35"
+                    android:background="#FFFFFFFF" />
+            </LinearLayout>
+        </FrameLayout>
+    </LinearLayout>
+
+    <!-- Cœur favori, coin haut droit, plus discret que l'ancien (20 dp au lieu de 28 dp) -->
+    <ImageView
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_gravity="top|end"
+        android:layout_marginTop="9dp"
+        android:layout_marginEnd="11dp"
+        android:src="@drawable/ic_widget_favorite_border"
+        android:tint="#D9FFFFFF"
+        android:contentDescription="@string/widget_label" />
+
+</FrameLayout>

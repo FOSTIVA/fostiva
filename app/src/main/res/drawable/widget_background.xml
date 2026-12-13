@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Fond du widget (drawable shape)
+    Fond semi-transparent arrondi, compatible RemoteViews.
+    Le fond dynamique (artwork flouté) est appliqué par Glance en runtime.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="@dimen/widget_inner_radius" />
+    <solid android:color="@color/widget_scrim" />  <!-- ~80% opacité, noir de marque teinté de rouge -->
+</shape>

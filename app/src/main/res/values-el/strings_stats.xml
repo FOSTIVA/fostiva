@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Statistiques d'écoute (grec) : cadre de la page (périodes, états vides, plein écran, partage).
+    Les textes des CARTES de statistiques (catalogue dj/stats/catalog) arriveront dans un lot suivant, dans ce même fichier.
+-->
+<resources>
+    <string name="stats_period_today">Σήμερα</string>
+    <string name="stats_period_7_days">7 ημέρες</string>
+    <string name="stats_period_30_days">30 ημέρες</string>
+    <string name="stats_period_12_months">12 μήνες</string>
+    <string name="stats_period_all_time">Όλη η περίοδος</string>
+    <string name="stats_not_enough_data">Δεν υπάρχει ακόμη αρκετή ακρόαση σε αυτήν την περίοδο για ένα αξιόπιστο στατιστικό.</string>
+    <string name="stats_empty_title">Η μουσική σου βιβλιοθήκη δεν έχει ακόμη ιστορία να διηγηθεί.</string>
+    <string name="stats_empty_text">Γύρνα εδώ αφού ακούσεις λίγη μουσική στο Fostiva.</string>
+    <string name="stats_exit_fullscreen">Έξοδος από πλήρη οθόνη</string>
+    <string name="stats_share_this">Κοινή χρήση αυτού του στατιστικού</string>
+    <string name="stats_card_cover_summary">%1$s · %2$s</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Partage hors ligne par navigateur « Sans Fostiva » (中文) : choix du mode, QR codes des titres, page web servie au récepteur. Règles : voir strings_common.xml. -->
+<resources>
+
+    <string name="share_hub_receive_text_v2">对方开始分享。如果你们都有 Fostiva，用手机相机扫描对方的二维码，或让两部手机靠近（NFC）：Fostiva 会自动打开。如果你没有 Fostiva，对方可以选择“无需 Fostiva”：你只需扫描两个二维码，然后在浏览器中下载。</string>
+    <string name="share_mode_title">对方将如何接收？</string>
+    <string name="share_mode_fostiva_title">两部手机都有 Fostiva</string>
+    <string name="share_mode_fostiva_desc">最简单也最完整：文件会经过校验和加密，分析数据也会一并发送。</string>
+    <string name="share_mode_web_title">无需 Fostiva / 无需网络</string>
+    <string name="share_mode_web_desc">对方只需要相机和网页浏览器，无需应用，也无需联网。</string>
+    <string name="share_mode_web_notice">此模式下，歌曲以普通文件发送：除临时 Wi-Fi 密码外没有其他加密，也没有分析数据和重复检查。只有加入这个临时 Wi-Fi（由二维码显示）的人才能下载。</string>
+    <string name="share_web_qr_title">分享歌曲</string>
+    <string name="share_web_qr_step2_title">2. 下载歌曲</string>
+    <string name="share_web_qr_step2_desc">连接到 Wi-Fi 后，你的朋友扫描第二个二维码：其浏览器会打开可下载的歌曲列表。</string>
+    <string name="share_web_qr_downloaded">已接收：%1$s</string>
+    <string name="share_web_page_title">通过 Fostiva 分享的歌曲</string>
+    <string name="share_web_page_intro">%1$s · %2$s，可供下载。点按某首歌曲，或一次性全部下载。</string>
+    <string name="share_web_page_download">下载</string>
+    <string name="share_web_page_download_all">全部下载（ZIP）</string>
+    <string name="share_web_page_zip_hint">ZIP 文件不显示进度条：请保持此页面打开，直到下载结束。</string>
+    <string name="share_web_page_footer">由装有 Fostiva 的手机分享。此页面无需联网即可使用。</string>
+
+</resources>

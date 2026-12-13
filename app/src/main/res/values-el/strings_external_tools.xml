@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Outils externes : lien facultatif vers un site tiers (fichier supprimable avec la fonction, voir ExternalTools.kt) (values-el). Règles : voir strings_common.xml.
+-->
+<resources>
+    <string name="settings_page_external_tools">Εξωτερικά εργαλεία</string>
+    <string name="settings_section_external_tools">Εξωτερικά εργαλεία</string>
+    <string name="settings_external_tools_summary">Προαιρετικός σύνδεσμος προς ιστότοπο τρίτου</string>
+    <string name="settings_external_tools_intro">Μια προαιρετική συντόμευση προς έναν ανεξάρτητο ιστότοπο. Είναι απενεργοποιημένη από προεπιλογή.</string>
+    <string name="settings_external_tools_toggle">Εμφάνιση του συνδέσμου</string>
+    <string name="settings_external_tools_toggle_desc">Η ενεργοποίηση ζητά πρώτα την επιβεβαίωσή σας. Μπορείτε να την απενεργοποιήσετε οποιαδήποτε στιγμή.</string>
+    <string name="settings_external_tools_open">Άνοιγμα του ιστότοπου</string>
+    <string name="settings_external_tools_open_desc">Ανοίγει στο πρόγραμμα περιήγησής σας. Το Fostiva δεν στέλνει τίποτα σε αυτόν τον ιστότοπο.</string>
+    <string name="settings_external_tools_no_browser">Δεν υπάρχει διαθέσιμο πρόγραμμα περιήγησης για να ανοίξει αυτός ο σύνδεσμος.</string>
+    <string name="settings_external_tools_notes_title">Παρακαλούμε διαβάστε</string>
+    <string name="settings_external_tools_note_independent">Το Fostiva δεν φιλοξενεί, δεν παρέχει, δεν λειτουργεί, δεν συνιστά ούτε εγκρίνει αυτή την υπηρεσία τρίτου και δεν έχει σχέση με αυτήν ή με οποιαδήποτε πλατφόρμα. Το κουμπί απλώς ανοίγει τον ιστότοπό της στο πρόγραμμα περιήγησής σας.</string>
+    <string name="settings_external_tools_note_terms">Η υπηρεσία είναι ανεξάρτητη. Έχει δικούς της όρους χρήσης και δική της πολιτική απορρήτου, τα οποία το Fostiva δεν ελέγχει.</string>
+    <string name="settings_external_tools_note_responsibility">Είστε υπεύθυνοι για τη συμμόρφωση με τη νομοθεσία περί πνευματικών δικαιωμάτων και με τους όρους των πλατφορμών που χρησιμοποιείτε. Αντιγράφετε μόνο περιεχόμενο που έχετε δικαίωμα να αντιγράψετε: δικό σας, κοινό κτήμα, περιεχόμενο με άδεια που το επιτρέπει ή με την άδεια του δικαιούχου. Το Fostiva δεν ενθαρρύνει την αντιγραφή προστατευμένου περιεχομένου.</string>
+    <string name="settings_external_tools_note_nodata">Το Fostiva δεν στέλνει τίποτα σε αυτόν τον ιστότοπο: ούτε διεύθυνση, ούτε περιεχόμενο του πρόχειρου, ούτε αναγνωριστικό.</string>
+    <string name="settings_external_tools_note_removal">Αυτός ο σύνδεσμος μπορεί να αφαιρεθεί ανά πάσα στιγμή και χωρίς προειδοποίηση.</string>
+    <string name="settings_external_tools_consent_title">Πριν συνεχίσετε</string>
+    <string name="settings_external_tools_consent_check">Διάβασα αυτές τις σημειώσεις και κατανοώ ότι είμαι υπεύθυνος/η για ό,τι κάνω σε αυτόν τον ιστότοπο.</string>
+    <string name="settings_external_tools_consent_confirm">Ενεργοποίηση</string>
+</resources>

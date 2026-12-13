@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Diffusion vers les enceintes (français) : panneau Cast, groupes Sonos, entrée Aux. Règles : voir strings_common.xml. -->
+<resources>
+
+    <string name="cast_section_network_outputs">Sorties réseau</string>
+    <string name="cast_audio_output">Sortie audio</string>
+    <string name="cast_refresh">Actualiser</string>
+    <string name="cast_wifi_speakers">Enceintes Wi-Fi</string>
+    <string name="cast_searching">Recherche…</string>
+    <string name="cast_no_speaker_found">Aucune enceinte trouvée.\nVérifie que tu es sur le même réseau Wi-Fi,\npuis touche Actualiser.</string>
+    <string name="cast_sonos_groups">Groupes Sonos</string>
+    <string name="cast_sonos_ports_line_in">Sonos Ports · Entrée ligne</string>
+    <string name="cast_create_group">Créer un groupe</string>
+    <string name="cast_line_in_title">Entrée ligne · %1$s</string>
+    <string name="cast_line_in_explanation">Le Port « %1$s » devient la source du groupe : les enceintes cochées le rejoignent. Aucune enceinte cochée = le Port joue seul.</string>
+    <string name="cast_line_in_play">Lire l’entrée ligne</string>
+    <string name="cast_line_in_playing">L’entrée ligne est en cours de lecture</string>
+    <string name="cast_line_in_source_tap">Port · Source audio (entrée ligne) — touche pour choisir les enceintes</string>
+    <string name="cast_line_in_source">Port · Source audio (entrée ligne)</string>
+    <string name="cast_phone">Téléphone</string>
+    <string name="cast_active_output">Sortie active</string>
+    <string name="cast_local_playback">Lecture locale</string>
+    <string name="cast_in_group_hint">Sonos · Dans un groupe (le choisir seul le sort du groupe)</string>
+    <string name="cast_port_line_output">Port · sortie ligne</string>
+    <string name="cast_group_title">Groupe Sonos · %1$d enceintes</string>
+    <string name="cast_group_hide_speakers">Masquer les enceintes</string>
+    <string name="cast_group_adjust_speakers">Régler chaque enceinte</string>
+    <string name="cast_group_edit">Modifier le groupe</string>
+    <string name="cast_group_volume">Volume du groupe</string>
+    <string name="cast_coordinator_suffix"> · coordinateur</string>
+    <string name="cast_in_group_suffix"> · Dans un groupe</string>
+    <string name="cast_volume_toast">%1$s · %2$d %%</string>
+
+    <!-- ── Éditeur de groupe ───────────────────────────────────────────── -->
+    <string name="cast_editor_cd">Éditeur de groupe</string>
+    <string name="cast_editor_title_create">Créer un groupe</string>
+    <string name="cast_editor_title_edit">Modifier le groupe</string>
+    <string name="cast_editor_button_create">Créer le groupe</string>
+    <string name="cast_editor_button_update">Mettre à jour</string>
+    <string name="cast_editor_volume">Volume du groupe</string>
+    <string name="cast_editor_volume_will_apply">Ce volume sera appliqué au groupe.</string>
+    <string name="cast_editor_volume_kept">Les volumes actuels sont conservés tant que tu ne touches pas au curseur.</string>
+    <string name="cast_editor_dissolve">Dissoudre le groupe</string>
+    <string name="cast_editor_coordinator">Coordinateur du groupe</string>
+    <string name="cast_editor_will_leave_group">Quittera son groupe actuel</string>
+    <string name="cast_editor_selected_cd">Sélectionné</string>
+
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Statistiques d'écoute (chinois simplifié) : cadre de la page (périodes, états vides, plein écran, partage).
+    Les textes des CARTES de statistiques (catalogue dj/stats/catalog) arriveront dans un lot suivant, dans ce même fichier.
+-->
+<resources>
+    <string name="stats_period_today">今天</string>
+    <string name="stats_period_7_days">7 天</string>
+    <string name="stats_period_30_days">30 天</string>
+    <string name="stats_period_12_months">12 个月</string>
+    <string name="stats_period_all_time">全部时间</string>
+    <string name="stats_not_enough_data">这段时间内的收听记录还不够，无法得出可靠的统计。</string>
+    <string name="stats_empty_title">你的音乐库还没有故事可讲。</string>
+    <string name="stats_empty_text">在 Fostiva 中听一些音乐后再回到这里。</string>
+    <string name="stats_exit_fullscreen">退出全屏</string>
+    <string name="stats_share_this">分享此统计</string>
+    <string name="stats_card_cover_summary">%1$s · %2$s</string>
+</resources>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Diffusion vers les enceintes (arabe) : panneau Cast, groupes Sonos, entrée Aux. Règles : voir strings_common.xml. -->
+<resources>
+
+    <string name="cast_section_network_outputs">مخارج الشبكة</string>
+    <string name="cast_audio_output">مخرج الصوت</string>
+    <string name="cast_refresh">تحديث</string>
+    <string name="cast_wifi_speakers">مكبرات صوت Wi-Fi</string>
+    <string name="cast_searching">جارٍ البحث…</string>
+    <string name="cast_no_speaker_found">لم يتم العثور على أي مكبر صوت.\nتأكد من أنك على شبكة Wi-Fi نفسها،\nثم اضغط على تحديث.</string>
+    <string name="cast_sonos_groups">مجموعات Sonos</string>
+    <string name="cast_sonos_ports_line_in">Sonos Ports · مدخل الخط</string>
+    <string name="cast_create_group">إنشاء مجموعة</string>
+    <string name="cast_line_in_title">مدخل الخط · %1$s</string>
+    <string name="cast_line_in_explanation">يصبح الـ Port “%1$s” مصدر المجموعة: تنضم إليه مكبرات الصوت المحددة. إذا لم يُحدَّد أي مكبر صوت فسيعمل الـ Port وحده.</string>
+    <string name="cast_line_in_play">تشغيل مدخل الخط</string>
+    <string name="cast_line_in_playing">مدخل الخط قيد التشغيل</string>
+    <string name="cast_line_in_source_tap">Port · مصدر الصوت (مدخل الخط) — اضغط لاختيار مكبرات الصوت</string>
+    <string name="cast_line_in_source">Port · مصدر الصوت (مدخل الخط)</string>
+    <string name="cast_phone">الهاتف</string>
+    <string name="cast_active_output">المخرج النشط</string>
+    <string name="cast_local_playback">التشغيل المحلي</string>
+    <string name="cast_in_group_hint">Sonos · ضمن مجموعة (اختياره منفردًا يُخرجه من المجموعة)</string>
+    <string name="cast_port_line_output">Port · مخرج الخط</string>
+    <string name="cast_group_title">مجموعة Sonos · %1$d مكبرات صوت</string>
+    <string name="cast_group_hide_speakers">إخفاء مكبرات الصوت</string>
+    <string name="cast_group_adjust_speakers">ضبط كل مكبر صوت</string>
+    <string name="cast_group_edit">تعديل المجموعة</string>
+    <string name="cast_group_volume">مستوى صوت المجموعة</string>
+    <string name="cast_coordinator_suffix"> · المنسّق</string>
+    <string name="cast_in_group_suffix"> · ضمن مجموعة</string>
+    <string name="cast_volume_toast">%1$s · %2$d%%</string>
+
+    <!-- ── Éditeur de groupe ───────────────────────────────────────────── -->
+    <string name="cast_editor_cd">محرر المجموعات</string>
+    <string name="cast_editor_title_create">إنشاء مجموعة</string>
+    <string name="cast_editor_title_edit">تعديل المجموعة</string>
+    <string name="cast_editor_button_create">إنشاء المجموعة</string>
+    <string name="cast_editor_button_update">تحديث</string>
+    <string name="cast_editor_volume">مستوى صوت المجموعة</string>
+    <string name="cast_editor_volume_will_apply">سيُطبَّق مستوى الصوت هذا على المجموعة.</string>
+    <string name="cast_editor_volume_kept">تبقى مستويات الصوت الحالية كما هي ما دمت لا تلمس شريط التمرير.</string>
+    <string name="cast_editor_dissolve">حل المجموعة</string>
+    <string name="cast_editor_coordinator">منسّق المجموعة</string>
+    <string name="cast_editor_will_leave_group">سيغادر مجموعته الحالية</string>
+    <string name="cast_editor_selected_cd">محدد</string>
+
+</resources>

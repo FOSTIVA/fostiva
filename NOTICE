@@ -1,0 +1,28 @@
+Fostiva
+Copyright (C) 2026 Nicolas HOSTE
+
+Fostiva is free software: you can redistribute it and/or modify it under the terms of the GNU General
+Public License, version 3, as published by the Free Software Foundation (see the file LICENSE).
+It is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY.
+
+The name "Fostiva" and its logo are not covered by the GPL (see TRADEMARK.md).
+
+THIRD-PARTY COMPONENTS
+----------------------
+- TarsosDSP 2.4 (audio signal processing), GPL v3. Bundled as app/libs/TarsosDSP-Android-2.4.jar.
+- About 190 libraries fetched by Gradle, almost all under the Apache License 2.0, plus MIT (ONNX Runtime,
+  checker-qual), BSD 3-Clause (NanoHTTPD and a Glance utility) and LGPL 2.1 or later (JAudioTagger).
+  The full list, with versions and licences, is on https://fostiva.com/licenses/ and can be regenerated with
+  ./gradlew :app:licenseeRelease
+
+AI MODELS (NOT INCLUDED IN THIS REPOSITORY)
+-------------------------------------------
+The AI DJ uses models from the Essentia project, created by the Music Technology Group (MTG), Universitat Pompeu
+Fabra, Barcelona (https://essentia.upf.edu/models.html), under CC BY-NC-SA 4.0. They are NOT covered by the GPL v3.
+They keep their own licence: non-commercial use only, with credit, shared under the same terms. This credit does not
+imply that MTG-UPF or Essentia endorses Fostiva. See app/src/main/assets/models/NOTICE.txt.
+
+TRADEMARKS OF OTHERS
+--------------------
+Android and Android Auto are trademarks of Google LLC. Sonos is a trademark of Sonos, Inc. Fostiva is not affiliated
+with or endorsed by either.

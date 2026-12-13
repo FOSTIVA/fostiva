@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Diffusion vers les enceintes (chinois simplifié) : panneau Cast, groupes Sonos, entrée Aux. Règles : voir strings_common.xml. -->
+<resources>
+
+    <string name="cast_section_network_outputs">网络输出</string>
+    <string name="cast_audio_output">音频输出</string>
+    <string name="cast_refresh">刷新</string>
+    <string name="cast_wifi_speakers">Wi-Fi 扬声器</string>
+    <string name="cast_searching">正在搜索…</string>
+    <string name="cast_no_speaker_found">未找到扬声器。\n请确认你连接的是同一个 Wi-Fi 网络，\n然后点按“刷新”。</string>
+    <string name="cast_sonos_groups">Sonos 分组</string>
+    <string name="cast_sonos_ports_line_in">Sonos Ports · 线路输入</string>
+    <string name="cast_create_group">创建分组</string>
+    <string name="cast_line_in_title">线路输入 · %1$s</string>
+    <string name="cast_line_in_explanation">Port“%1$s”成为分组的音源：勾选的扬声器会加入它。没有勾选扬声器 = Port 单独播放。</string>
+    <string name="cast_line_in_play">播放线路输入</string>
+    <string name="cast_line_in_playing">线路输入正在播放</string>
+    <string name="cast_line_in_source_tap">Port · 音源（线路输入）— 点按以选择扬声器</string>
+    <string name="cast_line_in_source">Port · 音源（线路输入）</string>
+    <string name="cast_phone">手机</string>
+    <string name="cast_active_output">当前输出</string>
+    <string name="cast_local_playback">本地播放</string>
+    <string name="cast_in_group_hint">Sonos · 在分组中（单独选择它会使其退出分组）</string>
+    <string name="cast_port_line_output">Port · 线路输出</string>
+    <string name="cast_group_title">Sonos 分组 · %1$d 个扬声器</string>
+    <string name="cast_group_hide_speakers">隐藏扬声器</string>
+    <string name="cast_group_adjust_speakers">逐个调节扬声器</string>
+    <string name="cast_group_edit">编辑分组</string>
+    <string name="cast_group_volume">分组音量</string>
+    <string name="cast_coordinator_suffix"> · 协调者</string>
+    <string name="cast_in_group_suffix"> · 在分组中</string>
+    <string name="cast_volume_toast">%1$s · %2$d%%</string>
+
+    <!-- ── Éditeur de groupe ───────────────────────────────────────────── -->
+    <string name="cast_editor_cd">分组编辑器</string>
+    <string name="cast_editor_title_create">创建分组</string>
+    <string name="cast_editor_title_edit">编辑分组</string>
+    <string name="cast_editor_button_create">创建分组</string>
+    <string name="cast_editor_button_update">更新</string>
+    <string name="cast_editor_volume">分组音量</string>
+    <string name="cast_editor_volume_will_apply">此音量将应用于整个分组。</string>
+    <string name="cast_editor_volume_kept">只要你不触碰滑块，就会保持当前音量。</string>
+    <string name="cast_editor_dissolve">解散分组</string>
+    <string name="cast_editor_coordinator">分组协调者</string>
+    <string name="cast_editor_will_leave_group">将离开当前所在的分组</string>
+    <string name="cast_editor_selected_cd">已选择</string>
+
+</resources>

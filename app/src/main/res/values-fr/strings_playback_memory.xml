@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Reprise de la lecture (Préférences) et réglages de la page Audio. Langue : values-fr.
+    Règles des traducteurs : voir strings_common.xml (marqueurs %1$s conservés, apostrophe = ’ ou \', « & » = &amp;).
+-->
+<resources>
+
+    <string name="settings_page_playback_memory">Reprise de la lecture</string>
+    <string name="settings_memory_summary">Mode : %1$s · Dernier morceau : %2$s</string>
+    <string name="settings_memory_on">Activé</string>
+    <string name="settings_memory_off">Désactivé</string>
+    <string name="settings_memory_section_mode">Mode d’écoute</string>
+    <string name="settings_memory_mode_title">Mémoriser mon mode d’écoute</string>
+    <string name="settings_memory_mode_desc">Linéaire, Shuffle ou DJ est retrouvé quand tu rouvres Fostiva. La répétition n’est jamais mémorisée.</string>
+    <string name="settings_memory_section_song">Dernier morceau</string>
+    <string name="settings_memory_song_title">Mémoriser le dernier morceau</string>
+    <string name="settings_memory_song_desc">Appuie sur ▶ depuis le widget ou la page Lecture pour reprendre le dernier morceau exactement là où tu t’étais arrêté.</string>
+    <string name="settings_memory_play_rule">Si rien n’est mémorisé (ou si cette option est désactivée), ▶ lance un favori au hasard, sinon un morceau au hasard de ta bibliothèque. Le morceau mémorisé n’influence le DJ que si tu appuies sur ▶ : tu peux toujours changer d’ambiance.</string>
+    <string name="settings_appearance_audio_page">Page Audio</string>
+    <string name="settings_appearance_genres_collapse">Replier les genres automatiquement</string>
+    <string name="settings_appearance_genres_collapse_desc">Un seul genre reste ouvert à la fois, et tous se referment quand tu quittes l’onglet Genres.</string>
+    <string name="settings_appearance_remember_sorts">Mémoriser le tri</string>
+    <string name="settings_appearance_remember_sorts_desc">Garde le tri de chaque onglet Audio à la prochaine ouverture de Fostiva. Désactivé, chaque onglet repart de A → Z.</string>
+    <string name="settings_transitions_fmix_fallback">Ton choix F-Mix est conservé. En attendant, le fondu classique est utilisé.</string>
+
+</resources>

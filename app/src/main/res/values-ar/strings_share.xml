@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Partage de musique entre deux téléphones (arabe) : hub, émetteur, récepteur, étapes, erreurs. Règles : voir strings_common.xml. -->
+<resources>
+
+    <!-- Services NFC (déclarés dans les XML de services) -->
+    <string name="share_nfc_service_description">مشاركة موسيقى Fostiva عبر تلامس NFC</string>
+    <string name="share_nfc_aid_description">رمز مشاركة Fostiva (وسم NDEF)</string>
+
+    <!-- ── Hub : que veux-tu partager ? ────────────────────────────────── -->
+    <string name="share_hub_title">مشاركة الموسيقى</string>
+    <string name="share_hub_intro">اختر ما تريد إرساله. على الشخص الآخر فقط مسح رمز أو تقريب هاتفه.</string>
+    <string name="share_hub_selection">التحديد</string>
+    <string name="share_hub_selection_summary">%1$s · %2$s</string>
+    <string name="share_hub_what_to_share">ماذا تريد أن تشارك؟</string>
+    <string name="share_hub_option_song">الأغنية الحالية</string>
+    <string name="share_hub_option_app">تطبيق Fostiva</string>
+    <string name="share_hub_option_app_desc">أرسل المثبّت إلى صديق، حتى بدون إنترنت</string>
+    <string name="share_hub_receive_title">هل تريد استقبال موسيقى؟</string>
+    <string name="share_hub_receive_text">يبدأ الشخص الآخر المشاركة. امسح رمزه بكاميرا هاتفك أو قرّب الهاتفين من بعضهما (NFC): يفتح Fostiva تلقائيًا. إذا لم يكن Fostiva مثبتًا لديك بعد، فسيتم توجيهك إلى fostiva.com (امسح الرمز مرة أخرى بعد التثبيت).</string>
+    <plurals name="share_count_tracks">
+        <item quantity="zero">%1$d أغنية</item>
+        <item quantity="one">أغنية واحدة</item>
+        <item quantity="two">أغنيتان</item>
+        <item quantity="few">%1$d أغانٍ</item>
+        <item quantity="many">%1$d أغنية</item>
+        <item quantity="other">%1$d أغنية</item>
+    </plurals>
+
+    <!-- ── Sélection multiple (onglet Titres) ──────────────────────────── -->
+    <string name="selection_select_all_cd">تحديد الكل</string>
+
+    <!-- ── Description de la sélection ─────────────────────────────────── -->
+    <string name="share_scope_title_playlist">قائمة التشغيل “%1$s”</string>
+    <string name="share_scope_title_tracks">%1$d أغنية</string>
+    <string name="share_scope_title_one_track">“%1$s”</string>
+    <string name="share_scope_title_songs">مشاركة “%1$s”</string>
+    <string name="share_android_version_required">تتطلب المشاركة عبر Fostiva نظام Android 10 أو أحدث.</string>
+
+    <!-- ── Partager l'application (hors ligne) ────────────────────────── -->
+    <string name="share_app_title">مشاركة Fostiva</string>
+    <string name="share_app_intro">أرسل مثبّت Fostiva إلى صديق. لا حاجة إلى اتصال بالإنترنت.</string>
+    <string name="share_app_via_apps">عبر تطبيق آخر</string>
+    <string name="share_app_via_apps_desc">Quick Share أو بلوتوث أو المراسلة…</string>
+    <string name="share_app_via_wifi">بدون أي تطبيق: Wi-Fi + رموز QR</string>
+    <string name="share_app_via_wifi_desc">صديقك يحتاج فقط إلى الكاميرا ومتصفح</string>
+    <string name="share_app_install_title">التثبيت على الهاتف الآخر</string>
+    <string name="share_app_install_text">بعد استلام الملف (مجلد التنزيلات)، يفتحه صديقك لتثبيت Fostiva. سيطلب منه Android السماح بـ«تثبيت التطبيقات غير المعروفة» للتطبيق الذي يفتح منه الملف (الملفات، Chrome…).</string>
+    <string name="share_app_chooser_title">إرسال Fostiva عبر…</string>
+    <string name="share_app_unavailable">لا يمكن مشاركة هذا الإصدار من Fostiva كملف.</string>
+    <string name="share_app_error_no_ip">تعذّر العثور على عنوان نقطة اتصال Wi-Fi. حاول مرة أخرى.</string>
+    <string name="share_app_expired">انتهى وقت المشاركة. ابدأ من جديد للحصول على رموز جديدة.</string>
+    <string name="share_app_qr_title">مشاركة Fostiva</string>
+    <string name="share_app_qr_preparing">جارٍ تجهيز رابط Wi-Fi…</string>
+    <string name="share_app_qr_step1_title">1. الانضمام إلى شبكة Wi-Fi</string>
+    <string name="share_app_qr_step1_desc">يمسح صديقك هذا الرمز بكاميرا هاتفه ويوافق على الانضمام إلى الشبكة «%1$s».</string>
+    <string name="share_app_qr_step2_title">2. تنزيل Fostiva</string>
+    <string name="share_app_qr_step2_desc">بعد الاتصال بشبكة Wi-Fi، يمسح صديقك هذا الرمز الثاني: سيقوم متصفحه بتنزيل مثبّت Fostiva.</string>
+    <string name="share_app_qr_next">التالي: رمز التنزيل</string>
+    <string name="share_app_qr_previous">العودة إلى رمز Wi-Fi</string>
+    <string name="share_app_qr_downloading">جارٍ التنزيل…</string>
+    <string name="share_app_qr_downloaded">اكتمل التنزيل · %1$d هاتف</string>
+    <string name="share_app_qr_manual_address">العنوان: %1$s</string>
+    <string name="share_app_qr_keep_open">أبقِ Fostiva مفتوحًا والشاشة مضاءة أثناء تنزيل صديقك. تنبيه Android «لا يوجد إنترنت» أمر طبيعي.</string>
+    <string name="share_app_qr_retry">إعادة المحاولة</string>
+    <string name="share_app_qr_stop">إيقاف المشاركة</string>
+
+    <!-- ── Émetteur ────────────────────────────────────────────────────── -->
+    <string name="share_emitter_title">المشاركة جارية</string>
+    <string name="share_emitter_keep_open">أبقِ Fostiva مفتوحًا والهاتفين قريبين من بعضهما حتى تنتهي المشاركة.</string>
+    <string name="share_emitter_cancel">إلغاء المشاركة</string>
+    <string name="share_emitter_sending_to">جارٍ الإرسال إلى %1$s</string>
+    <string name="share_emitter_scan_this_code">اجعل الطرف الآخر يمسح هذا الرمز</string>
+    <string name="share_emitter_or_nfc">أو قرّب الهاتفين من بعضهما (NFC)</string>
+    <string name="share_emitter_nfc_unavailable">NFC غير متاح</string>
+    <string name="share_emitter_nfc_how">ظهرًا لظهر، مع تشغيل الشاشتين وفتح قفلهما، دون تحريكهما لمدة ثانية إلى ثانيتين. إذا لم يحدث شيء، فاستخدم رمز QR.</string>
+    <string name="share_emitter_nfc_disabled">NFC متوقف على هذا الهاتف.</string>
+    <string name="share_emitter_nfc_cannot_emit">لا يستطيع هذا الهاتف الإرسال عبر NFC: استخدم رمز QR.</string>
+    <string name="share_emitter_nfc_missing">لا يحتوي هذا الهاتف على NFC: استخدم رمز QR.</string>
+    <string name="share_emitter_nfc_enable">تشغيل NFC</string>
+    <string name="share_emitter_play_store_note">إذا لم يكن Fostiva مثبتًا بعد على الهاتف الآخر، فسيتم توجيهه إلى fostiva.com. وبعد التثبيت عليه مسح الرمز مرة أخرى.</string>
+    <string name="share_emitter_wifi_link">رابط Wi-Fi: %1$s</string>
+    <string name="share_emitter_5ghz_tip">نصيحة: هذا الهاتف متصل بشبكة Wi-Fi بتردد 5 غيغاهرتز (%1$d ميغاهرتز). قد لا ترى بعض الهواتف نقطة الاتصال. إذا لم تجدها: أوقف Wi-Fi في هذا الهاتف (أبقِ 4G/5G) ثم أعد بدء المشاركة، أو اختر “Wi-Fi Direct”.</string>
+    <string name="share_qr_cd">رمز QR لمشاركة Fostiva</string>
+
+    <!-- ── Récepteur ───────────────────────────────────────────────────── -->
+    <string name="share_receiver_title">الاستقبال</string>
+    <string name="share_receiver_screen_title">استقبال الموسيقى</string>
+    <string name="share_receiver_offer">هاتف يعرض عليك موسيقى</string>
+    <string name="share_receiver_receiving_from">الاستقبال من %1$s</string>
+    <string name="share_receiver_wifi_prompt">قد يطلب منك Android السماح بالاتصال بشبكة Wi-Fi الخاصة بالهاتف الآخر: وافق. قد يستغرق الأمر حتى 30 ثانية.</string>
+    <string name="share_receiver_keep_open">أبقِ Fostiva مفتوحًا والهاتفين قريبين من بعضهما حتى تنتهي المشاركة.</string>
+
+    <!-- ── Hôte : confirmations ────────────────────────────────────────── -->
+    <string name="share_host_declined">تم رفض المشاركة.</string>
+    <string name="share_host_cancel_title">إلغاء المشاركة؟</string>
+    <string name="share_host_cancel_text">ستتوقف عملية النقل الجارية. تبقى الأغاني التي استُلمت بالفعل في المكتبة.</string>
+    <string name="share_host_cancelled">تم إلغاء المشاركة.</string>
+
+    <!-- ── Carte d'acceptation ─────────────────────────────────────────── -->
+    <string name="share_offer_title">%1$s يعرض عليك موسيقى</string>
+    <string name="share_offer_summary">%1$d أغنية · %2$s</string>
+    <string name="share_offer_duplicates">%1$d موجودة بالفعل على هاتفك (ملف مطابق): تم تخطيها</string>
+    <string name="share_offer_similar">%1$d موجودة بالفعل في مكتبتك كملف آخر</string>
+    <string name="share_offer_similar_hint">العنوان نفسه والفنان نفسه والمدة نفسها. محددة: سيتم تخطيها.</string>
+    <string name="share_offer_to_receive">للاستقبال: %1$d أغنية · %2$s</string>
+    <string name="share_offer_not_enough_space">مساحة التخزين غير كافية (المتاح %1$s).</string>
+    <string name="share_offer_added_to_library">ستُضاف الأغاني إلى مكتبتك (المجلد Music/Fostiva/Received). لن تتغير مفضلتك ولا قوائم التشغيل.</string>
+    <string name="share_offer_nothing_new">لا جديد: إنهاء</string>
+    <string name="share_offer_receive">استقبال (%1$d)</string>
+
+    <!-- ── Connexion manuelle au Wi-Fi ─────────────────────────────────── -->
+    <string name="share_manual_join_mode_lan">وضع “نفس شبكة Wi-Fi”</string>
+    <string name="share_manual_join_title">لا يتصل؟ انضم إلى شبكة Wi-Fi يدويًا</string>
+    <string name="share_manual_join_header">اتصال يدوي (إذا لم يعمل المسح)</string>
+    <string name="share_manual_join_explain">يجب أن يكون الهاتفان متصلين بشبكة Wi-Fi نفسها (أو أحدهما بنقطة الاتصال المفعّلة على الآخر).</string>
+    <string name="share_manual_join_network">الشبكة: %1$s</string>
+    <string name="share_manual_join_password">كلمة المرور: %1$s</string>
+    <string name="share_manual_join_steps">افتح إعدادات Wi-Fi واختر هذه الشبكة ثم عد إلى Fostiva: سيتم الاتصال تلقائيًا.</string>
+    <string name="share_manual_join_open_settings">فتح إعدادات Wi-Fi</string>
+
+    <!-- ── Prérequis ───────────────────────────────────────────────────── -->
+    <string name="share_prereq_title">قبل أن تبدأ</string>
+    <string name="share_prereq_permissions">اسمح بالموقع والأجهزة القريبة: يشترطهما Android للعثور على شبكة Wi-Fi الخاصة بالهاتف الآخر والانضمام إليها (Fostiva لا يحدد موقعك أبدًا).</string>
+    <string name="share_prereq_wifi_on">شغّل Wi-Fi في هذا الهاتف.</string>
+    <string name="share_prereq_location_on">شغّل الموقع في هذا الهاتف: يستخدمه Android لفحص شبكات Wi-Fi، حتى وإن كان Fostiva لا يحدد موقعك.</string>
+    <string name="share_prereq_open_app_settings">فتح إعدادات التطبيق</string>
+
+    <!-- ── Progression et résultat ─────────────────────────────────────── -->
+    <string name="share_progress_title">النقل جارٍ…</string>
+    <string name="share_progress_tracks">%1$d / %2$d أغنية</string>
+    <string name="share_progress_percent">%1$d%%</string>
+    <string name="share_progress_bytes">%1$s / %2$s  %3$s</string>
+    <string name="share_progress_failed">فشلت %1$d أغنية</string>
+    <string name="share_result_technical_detail">تفاصيل تقنية (موجودة أيضًا في ملف السجل):\n%1$s</string>
+    <string name="share_result_done">تم</string>
+    <string name="share_summary_line">%1$d أغنية %2$s — %3$d ميغابايت خلال %4$d ثانية</string>
+
+    <!-- ── Étapes ──────────────────────────────────────────────────────── -->
+    <string name="share_step_emitter_preparing">جارٍ تجهيز الملفات</string>
+    <string name="share_step_emitter_link_ready">رابط Wi-Fi جاهز</string>
+    <string name="share_step_emitter_peer_connecting">الهاتف الآخر يتصل</string>
+    <string name="share_step_secure_exchange">تبادل آمن</string>
+    <string name="share_step_emitter_peer_reply">رد الهاتف الآخر</string>
+    <string name="share_step_receiver_wifi">اتصال Wi-Fi</string>
+    <string name="share_step_receiver_connecting">الاتصال بالهاتف</string>
+    <string name="share_step_receiver_adding">الإضافة إلى المكتبة</string>
+
+    <!-- ── États (écran + notification) ────────────────────────────────── -->
+    <string name="share_stage_preparing">جارٍ التجهيز…</string>
+    <string name="share_stage_waiting_peer">في انتظار الهاتف الآخر</string>
+    <string name="share_stage_token_received">تم استلام رمز المشاركة</string>
+    <string name="share_stage_joining_link">جارٍ الاتصال بشبكة Wi-Fi…</string>
+    <string name="share_stage_connecting">جارٍ الاتصال بالهاتف الآخر…</string>
+    <string name="share_stage_handshake">تبادل آمن…</string>
+    <string name="share_stage_awaiting_accept_emitter">في انتظار رد %1$s</string>
+    <string name="share_stage_awaiting_accept_receiver">قبول الاستقبال؟</string>
+    <string name="share_peer_default_name">الهاتف الآخر</string>
+    <string name="share_stage_transferring">النقل %1$d/%2$d</string>
+    <string name="share_stage_finalizing">جارٍ الإضافة إلى المكتبة…</string>
+    <string name="share_stage_done">انتهت المشاركة</string>
+    <string name="share_stage_failed">فشلت المشاركة</string>
+    <string name="share_stage_cancelled">تم إلغاء المشاركة</string>
+    <string name="share_stage_preparing_files">جارٍ تجهيز الملفات (%1$d/%2$d)…</string>
+    <string name="share_stage_preparing_list">جارٍ تجهيز القائمة…</string>
+    <string name="share_stage_waiting_reply">في انتظار رد %1$s…</string>
+    <string name="share_stage_receiver_wifi">جارٍ الاتصال بشبكة Wi-Fi الخاصة بالهاتف الآخر…</string>
+    <string name="share_stage_same_network">الهاتفان على الشبكة نفسها: اتصال مباشر…</string>
+    <string name="share_stage_receiving_list">جارٍ استلام القائمة…</string>
+    <string name="share_stage_dedup">جارٍ البحث عن المكرّرات (%1$d/%2$d)…</string>
+    <string name="share_stage_indexing">جارٍ فهرسة الملفات المستلمة…</string>
+    <string name="share_stage_updating_library">جارٍ تحديث المكتبة…</string>
+    <string name="share_stage_adding_analyses">جارٍ إضافة التحليلات (%1$d/%2$d)…</string>
+
+    <!-- ── Transports (type de lien) ───────────────────────────────────── -->
+    <string name="share_transport_hotspot">نقطة اتصال محلية</string>
+    <string name="share_transport_wifi_direct" translatable="false">Wi-Fi Direct</string>
+    <string name="share_transport_lan">نفس شبكة Wi-Fi</string>
+
+    <!-- ── Erreurs affichées à l'utilisateur ───────────────────────────── -->
+    <string name="share_error_peer_silent">لم يعد الهاتف الآخر يستجيب.</string>
+    <string name="share_error_connection_lost">انقطع الاتصال بالهاتف الآخر.</string>
+    <string name="share_error_communication">خطأ في الاتصال بالهاتف الآخر.</string>
+    <string name="share_error_permission_missing">إذن ناقص (الأجهزة القريبة / الموقع).</string>
+    <string name="share_error_unexpected">خطأ غير متوقع أثناء المشاركة.</string>
+    <string name="share_error_unexpected_exchange">تبادل غير متوقع مع الهاتف الآخر.</string>
+    <string name="share_error_incompatible_version">يستخدم الهاتف الآخر إصدارًا غير متوافق من Fostiva.</string>
+    <string name="share_error_token_expired">لم يعد رمز المشاركة هذا صالحًا. اطلب من الهاتف الآخر إنشاء رمز جديد.</string>
+    <string name="share_error_no_wifi">هذا الهاتف غير متصل بأي شبكة Wi-Fi. صله بشبكة Wi-Fi نفسها المتصل بها الهاتف الآخر، أو شغّل نقطة اتصال Wi-Fi الخاصة بك.</string>
+    <string name="share_error_same_wifi_required">يجب أن يكون الهاتفان على شبكة Wi-Fi نفسها.</string>
+    <string name="share_error_wifi_not_found">تعذّر العثور على شبكة Wi-Fi الخاصة بالهاتف الآخر أو لم يتم قبول الاتصال. قرّب الهاتفين من بعضهما ووافق على نافذة Android. إذا استمر الفشل، فاطلب من الطرف الآخر اختيار “Wi-Fi Direct” ثم امسح رمزه الجديد.</string>
+    <string name="share_error_wifi_refused">رفضت الاتصال بشبكة Wi-Fi الخاصة بالهاتف الآخر.</string>
+    <string name="share_error_auto_join_failed">فشل الاتصال التلقائي. انضم إلى شبكة Wi-Fi الموضحة أدناه من الإعدادات ثم عد إلى Fostiva: سيتم الاتصال تلقائيًا.</string>
+    <string name="share_error_join_same_wifi">صل هذا الهاتف بشبكة Wi-Fi نفسها المتصل بها الهاتف الآخر ثم عد إلى Fostiva.</string>
+    <string name="share_error_unreachable_same_wifi">تعذّر الوصول إلى الهاتف الآخر. تأكد من أنه على شبكة Wi-Fi نفسها (أو من أنك انضممت إلى الشبكة المعروضة) ثم حاول مرة أخرى.</string>
+    <string name="share_error_unreachable_closer">تعذّر الوصول إلى الهاتف الآخر. قرّبهما من بعضهما وحاول مرة أخرى.</string>
+    <string name="share_error_max_service_time">تم بلوغ الحد الأقصى لمدة الخدمة.</string>
+    <string name="share_error_cancelled_from_notification">تم إلغاء المشاركة من الإشعار.</string>
+
+    <!-- ── Notification de partage ─────────────────────────────────────── -->
+    <string name="share_notification_channel_name">مشاركة الموسيقى</string>
+    <string name="share_notification_channel_desc">تقدم مشاركة الموسيقى بين الهواتف</string>
+    <string name="share_notification_title_default">مشاركة Fostiva</string>
+    <string name="share_notification_progress">%1$d%% · %2$s · أبقِ Fostiva مفتوحًا</string>
+    <string name="share_notification_keep_foreground">أبقِ Fostiva في المقدمة</string>
+
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Partage hors ligne par navigateur « Sans Fostiva » (العربية) : choix du mode, QR codes des titres, page web servie au récepteur. Règles : voir strings_common.xml. -->
+<resources>
+
+    <string name="share_hub_receive_text_v2">يبدأ الشخص الآخر المشاركة. إذا كان لديكما Fostiva، امسح رمزه بكاميرا هاتفك أو قرّبا الهاتفين من بعضهما (NFC): يفتح Fostiva تلقائيًا. إذا لم يكن لديك Fostiva، يمكنه اختيار «بدون Fostiva»: تمسح رمزين فقط وتنزّل من متصفحك.</string>
+    <string name="share_mode_title">كيف سيستلمها الشخص الآخر؟</string>
+    <string name="share_mode_fostiva_title">مع Fostiva على الهاتفين</string>
+    <string name="share_mode_fostiva_desc">الطريقة الأبسط والأكمل: تُفحص الملفات وتُشفَّر، وتُرسَل التحليلات أيضًا.</string>
+    <string name="share_mode_web_title">بدون Fostiva / بدون إنترنت</string>
+    <string name="share_mode_web_desc">يحتاج الشخص الآخر فقط إلى كاميرا ومتصفح ويب. لا حاجة إلى تطبيق ولا إلى إنترنت.</string>
+    <string name="share_mode_web_notice">في هذا الوضع تُرسل الأغاني كملفات عادية: لا تشفير سوى كلمة مرور شبكة Wi-Fi المؤقتة، ولا تحليلات، ولا فحص للمكرّرات. لا يستطيع تنزيلها إلا من ينضم إلى شبكة Wi-Fi المؤقتة هذه (الظاهرة في الرموز).</string>
+    <string name="share_web_qr_title">مشاركة الأغاني</string>
+    <string name="share_web_qr_step2_title">2. تنزيل الأغاني</string>
+    <string name="share_web_qr_step2_desc">بعد الاتصال بشبكة Wi-Fi، يمسح صديقك هذا الرمز الثاني: يفتح متصفحه قائمة الأغاني للتنزيل.</string>
+    <string name="share_web_qr_downloaded">تم الاستلام: %1$s</string>
+    <string name="share_web_page_title">أغانٍ تمت مشاركتها عبر Fostiva</string>
+    <string name="share_web_page_intro">%1$s · %2$s، جاهزة للتنزيل. المس أغنية أو نزّلها كلها دفعة واحدة.</string>
+    <string name="share_web_page_download">تنزيل</string>
+    <string name="share_web_page_download_all">تنزيل الكل (ZIP)</string>
+    <string name="share_web_page_zip_hint">لا يعرض ملف ZIP شريط تقدّم: أبقِ هذه الصفحة مفتوحة حتى ينتهي التنزيل.</string>
+    <string name="share_web_page_footer">تمت المشاركة من هاتف يعمل بـ Fostiva. تعمل هذه الصفحة بدون إنترنت.</string>
+
+</resources>

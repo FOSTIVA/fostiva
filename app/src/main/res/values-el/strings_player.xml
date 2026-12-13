@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Lecteur (grec) : page Lecture, mini-lecteur, file, minuteur d'arrêt, Notube. Règles : voir strings_common.xml. -->
+<resources>
+
+    <!-- ── Commandes de lecture ────────────────────────────────────────── -->
+    <string name="player_queue">Ουρά</string>
+    <string name="player_previous">Προηγούμενο</string>
+    <string name="player_next">Επόμενο</string>
+    <string name="player_play">Αναπαραγωγή</string>
+    <string name="player_pause">Παύση</string>
+    <string name="player_rewind_10">10 δευτερόλεπτα πίσω</string>
+    <string name="player_forward_10">10 δευτερόλεπτα μπροστά</string>
+    <string name="player_song_actions">Ενέργειες για το τρέχον κομμάτι</string>
+    <string name="player_favorite_add">Προσθήκη στα αγαπημένα</string>
+    <string name="player_favorite_remove">Αφαίρεση από τα αγαπημένα</string>
+    <string name="player_shuffle_off">Τυχαία σειρά ανενεργή</string>
+    <string name="player_shuffle_on">Τυχαία σειρά ενεργή</string>
+    <string name="player_ai_dj_on">DJ ενεργό</string>
+    <string name="player_ai_dj_analyzing">Το DJ αναλύει…</string>
+    <string name="player_repeat_off">Επανάληψη ανενεργή</string>
+    <string name="player_repeat_all">Επανάληψη όλων</string>
+    <string name="player_repeat_one">Επανάληψη μία φορά</string>
+    <string name="player_live_badge">LIVE</string>
+    <string name="player_external_input">Εξωτερική είσοδος</string>
+
+    <!-- ── Barre du haut ───────────────────────────────────────────────── -->
+    <string name="player_topbar_download">Λήψη τραγουδιών (ανοίγει εξωτερικό ιστότοπο)</string>
+    <string name="player_topbar_share">Μοιράσου μουσική με άλλο κινητό</string>
+    <string name="player_topbar_stats">Στατιστικά</string>
+    <string name="player_topbar_speakers">Ηχεία</string>
+    <string name="player_topbar_browser_error">Δεν ήταν δυνατό το άνοιγμα του προγράμματος περιήγησης.</string>
+
+    <!-- ── Avertissement avant le téléchargement (site tiers) ──────────── -->
+    <string name="notube_title">Λήψη τραγουδιών</string>
+    <string name="notube_text_leaving">Αποχωρείς από το Fostiva: η λήψη γίνεται μέσω ιστότοπου τρίτου (Notube), ανεξάρτητου από την εφαρμογή.</string>
+    <string name="notube_text_ads">Αυτός ο ιστότοπος ανοίγει μερικές φορές σελίδες διαφημίσεων. Αγνόησέ τες: απλώς πήγαινε «πίσω».</string>
+
+    <!-- ── File de lecture ─────────────────────────────────────────────── -->
+    <string name="queue_title">Ουρά</string>
+    <string name="queue_close_cd">Κλείσιμο</string>
+    <string name="queue_suggested_by_ai_dj">Προτάθηκε από το DJ</string>
+    <string name="queue_dj_badge">DJ</string>
+    <string name="queue_remove_cd">Αφαίρεση από την ουρά</string>
+    <string name="queue_drag_cd">Πάτησε παρατεταμένα για μετακίνηση</string>
+
+    <!-- ── Minuteur d'arrêt ────────────────────────────────────────────── -->
+    <string name="sleep_timer_title">Χρονοδιακόπτης ύπνου</string>
+    <string name="sleep_timer_close_cd">Κλείσιμο</string>
+    <string name="sleep_timer_start">Έναρξη του χρονοδιακόπτη</string>
+    <string name="sleep_timer_stop">Διακοπή του χρονοδιακόπτη</string>
+    <string name="sleep_timer_chip_10_min">10 λεπ.</string>
+    <string name="sleep_timer_chip_30_min">30 λεπ.</string>
+    <string name="sleep_timer_chip_1_hour">1 ώρα</string>
+    <string name="sleep_timer_remaining_about">Περίπου</string>
+    <string name="sleep_timer_remaining">Απομένουν</string>
+    <string name="sleep_timer_or_songs">ή %1$s</string>
+    <plurals name="sleep_timer_songs_to_go">
+        <item quantity="one">Απομένει %1$d κομμάτι</item>
+        <item quantity="other">Απομένουν %1$d κομμάτια</item>
+    </plurals>
+    <string name="sleep_timer_end_current">στο τέλος του τρέχοντος κομματιού</string>
+    <string name="sleep_timer_end_next">στο τέλος του επόμενου κομματιού</string>
+    <plurals name="sleep_timer_end_after">
+        <item quantity="one">μετά από %1$d κομμάτι</item>
+        <item quantity="other">μετά από %1$d κομμάτια</item>
+    </plurals>
+    <string name="sleep_timer_summary_songs">Η μουσική θα σβήσει σταδιακά %1$s.</string>
+    <string name="sleep_timer_summary_time">Η μουσική θα σβήσει σταδιακά σε %1$s.</string>
+    <string name="sleep_timer_summary_both">Η μουσική θα σβήσει σταδιακά με το που συμβεί το πρώτο από τα δύο: σε %1$s ή %2$s.</string>
+    <string name="sleep_timer_summary_first_of_two">Η μουσική θα σβήσει σταδιακά μόλις επιτευχθεί το πρώτο από τα δύο κριτήρια.</string>
+    <string name="sleep_timer_summary_end">Η μουσική θα σβήσει σταδιακά στο τέλος.</string>
+    <string name="sleep_timer_cd_both">Ο χρονοδιακόπτης λειτουργεί, απομένουν περίπου %1$s ή %2$s, ό,τι συμβεί πρώτο. Άνοιγμα του χρονοδιακόπτη</string>
+    <string name="sleep_timer_cd_time">Ο χρονοδιακόπτης λειτουργεί, απομένουν περίπου %1$s. Άνοιγμα του χρονοδιακόπτη</string>
+    <string name="sleep_timer_cd_songs">Ο χρονοδιακόπτης λειτουργεί, απομένουν %1$s. Άνοιγμα του χρονοδιακόπτη</string>
+    <string name="sleep_timer_cd_idle">Χρονοδιακόπτης ύπνου</string>
+    <string name="sleep_timer_songs_short">%1$d ♪</string>
+
+    <!-- Bouton de téléchargement grisé (outils externes désactivés) et note qui explique comment les activer -->
+    <string name="player_topbar_download_disabled">Λήψη τραγουδιών (ενεργοποιήστε πρώτα τα εξωτερικά εργαλεία στις Ρυθμίσεις)</string>
+    <string name="player_external_tools_required_title">Τα εξωτερικά εργαλεία είναι απενεργοποιημένα</string>
+    <string name="player_external_tools_required_message">Αυτό το κουμπί ανοίγει έναν ανεξάρτητο ιστότοπο. Για να το χρησιμοποιήσετε, ενεργοποιήστε πρώτα τα εξωτερικά εργαλεία στις Ρυθμίσεις. Είναι απενεργοποιημένα από προεπιλογή.</string>
+    <string name="player_external_tools_required_open">Άνοιγμα ρυθμίσεων</string>
+</resources>

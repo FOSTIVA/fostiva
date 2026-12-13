@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Textes communs (langue de base : ANGLAIS — res/values/)
+    ─────────────────────────────────────────────────────────────────────
+    ORGANISATION : un fichier par DOMAINE (strings_common, strings_audio, strings_player, strings_playlists,
+    strings_settings, strings_cast, strings_share, strings_notifications, strings_stats) et un dossier par LANGUE :
+        res/values/      anglais (base, repli de toutes les langues)
+        res/values-fr/   français        res/values-es/   espagnol     res/values-de/   allemand
+        res/values-el/   grec            res/values-ar/   arabe        res/values-zh/   chinois simplifié
+        res/values-ru/   russe
+    Chaque langue reprend EXACTEMENT les mêmes fichiers et les mêmes clés.
+
+    RÈGLES POUR LES TRADUCTEURS
+      • Ne jamais modifier le `name` d'une clé ni les marqueurs %1$s, %2$d, %1$.1f (ils peuvent être déplacés
+        dans la phrase mais pas supprimés). `%%` = un vrai « % ».
+      • Apostrophe = \' ; « & » s'écrit &amp; ; retour à la ligne = \n ; points de suspension = …
+      • <plurals> : fournir TOUTES les formes de la langue (ru : one/few/many/other ; ar : zero/one/two/few/many/other ;
+        zh : other seulement).
+      • Les clés `translatable="false"` (marque Fostiva, noms de technologies) ne se traduisent pas.
+      • Ne pas traduire les noms propres de formats/technologies (M3U8, XSPF, PLS, NFC, Wi-Fi Direct, Sonos, DLNA…).
+      • Ton : simple, chaleureux, pour tous les âges. Tutoiement (ou équivalent informel) quand la langue le permet.
+
+    CONVENTION DE NOMMAGE : <domaine>_<écran>_<élément>
+      action_*  : verbes génériques    count_*  : pluriels génériques    time_* / size_* : formats
+      toast_*   : messages brefs       error_*  : erreurs affichées       cd_* : descriptions d'accessibilité
+-->
+<resources>
+
+    <!-- ── Marque (jamais traduite) ──────────────────────────────────── -->
+    <string name="app_name" translatable="false">Fostiva</string>
+    <string name="splash_tagline" translatable="false">Powerful. Trustworthy. Friendly.</string>
+
+    <!-- ── Choix de la langue (premier démarrage + Préférences) ───────── -->
+    <string name="language_picker_title">اختر لغتك</string>
+    <string name="language_picker_subtitle">سيظهر Fostiva بهذه اللغة. يمكنك تغييرها في أي وقت من التفضيلات.</string>
+    <string name="language_field_label">اللغة</string>
+    <string name="language_picker_continue">متابعة</string>
+    <string name="language_settings_section">لغة العرض</string>
+    <string name="language_settings_hint">اختر اللغة المستخدمة في Fostiva بالكامل: القوائم والرسائل والإشعارات وودجت الشاشة الرئيسية. يُطبَّق التغيير فورًا.</string>
+    <string name="language_settings_note">تظهر العناوين وأسماء الفنانين والألبومات وأسماء الملفات تمامًا كما هي محفوظة في ملفاتك الموسيقية.</string>
+
+    <!-- ── Navigation principale ───────────────────────────────────────── -->
+    <string name="nav_audio">الصوت</string>
+    <string name="nav_player">المشغّل</string>
+    <string name="nav_playlists">قوائم التشغيل</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- ── Actions génériques ──────────────────────────────────────────── -->
+    <string name="action_back">رجوع</string>
+    <string name="action_ok">موافق</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_confirm">تأكيد</string>
+    <string name="action_continue">متابعة</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_create">إنشاء</string>
+    <string name="action_add">إضافة</string>
+    <string name="action_remove">إزالة</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_rename">إعادة تسمية</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_retry">حاول مرة أخرى</string>
+    <string name="action_done">تم</string>
+    <string name="action_reset">إعادة ضبط</string>
+    <string name="action_grant">منح</string>
+    <string name="action_choose">اختيار</string>
+    <string name="action_expand">توسيع</string>
+    <string name="action_collapse">طي</string>
+    <string name="action_more_options">المزيد من الخيارات</string>
+    <string name="action_play">تشغيل</string>
+    <string name="action_pause">إيقاف مؤقت</string>
+    <string name="action_loading">جارٍ التحميل…</string>
+    <string name="state_selected">محدد</string>
+    <string name="state_not_selected">غير محدد</string>
+    <string name="value_yes">نعم</string>
+    <string name="value_no">لا</string>
+    <string name="value_never">أبدًا</string>
+    <string name="value_none">بدون</string>
+    <string name="coming_soon_title">قريبًا</string>
+
+    <!-- ── Valeurs par défaut quand une information manque ─────────────── -->
+    <string name="unknown_artist">فنان غير معروف</string>
+    <string name="unknown_album">ألبوم غير معروف</string>
+    <string name="unknown_genre">بدون نوع</string>
+    <string name="favorites_playlist_name">المفضلة</string>
+
+    <!-- ── Messages brefs génériques ───────────────────────────────────── -->
+    <string name="toast_added_to_playlist">تمت الإضافة إلى “%1$s”.</string>
+
+    <!-- ── Pluriels génériques ─────────────────────────────────────────── -->
+    <plurals name="count_tracks">
+        <item quantity="zero">%1$d أغنية</item>
+        <item quantity="one">أغنية واحدة</item>
+        <item quantity="two">أغنيتان</item>
+        <item quantity="few">%1$d أغانٍ</item>
+        <item quantity="many">%1$d أغنية</item>
+        <item quantity="other">%1$d أغنية</item>
+    </plurals>
+    <plurals name="count_albums">
+        <item quantity="zero">%1$d ألبوم</item>
+        <item quantity="one">ألبوم واحد</item>
+        <item quantity="two">ألبومان</item>
+        <item quantity="few">%1$d ألبومات</item>
+        <item quantity="many">%1$d ألبومًا</item>
+        <item quantity="other">%1$d ألبوم</item>
+    </plurals>
+    <plurals name="count_artists">
+        <item quantity="zero">%1$d فنان</item>
+        <item quantity="one">فنان واحد</item>
+        <item quantity="two">فنانان</item>
+        <item quantity="few">%1$d فنانين</item>
+        <item quantity="many">%1$d فنانًا</item>
+        <item quantity="other">%1$d فنان</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="zero">%1$d مجلد</item>
+        <item quantity="one">مجلد واحد</item>
+        <item quantity="two">مجلدان</item>
+        <item quantity="few">%1$d مجلدات</item>
+        <item quantity="many">%1$d مجلدًا</item>
+        <item quantity="other">%1$d مجلد</item>
+    </plurals>
+    <plurals name="count_selected_tracks">
+        <item quantity="zero">%1$d أغنية محددة</item>
+        <item quantity="one">أغنية واحدة محددة</item>
+        <item quantity="two">أغنيتان محددتان</item>
+        <item quantity="few">%1$d أغانٍ محددة</item>
+        <item quantity="many">%1$d أغنية محددة</item>
+        <item quantity="other">%1$d أغنية محددة</item>
+    </plurals>
+
+    <!-- ── Formats de durée relative et de taille ──────────────────────── -->
+    <string name="time_just_now">الآن</string>
+    <string name="time_minutes_ago">منذ %1$d د</string>
+    <string name="time_hours_ago">منذ %1$d س</string>
+    <string name="time_days_ago">منذ %1$d ي</string>
+    <string name="size_bytes">%1$d بايت</string>
+    <string name="size_kilobytes">%1$.0f كيلوبايت</string>
+    <string name="size_megabytes">%1$.1f ميغابايت</string>
+    <string name="size_gigabytes">%1$.2f غيغابايت</string>
+    <string name="size_per_second">%1$s/ث</string>
+
+    <!-- ── Libellés des réglages à choix (enums) ───────────────────────── -->
+    <string name="theme_system">النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+
+    <string name="mix_mode_off">بدون انتقالات</string>
+    <string name="mix_mode_classic">تلاشٍ كلاسيكي</string>
+    <string name="mix_mode_fmix">F-Mix</string>
+    <string name="fmix_intensity_gentle">هادئ</string>
+    <string name="fmix_intensity_normal">عادي</string>
+    <string name="fmix_intensity_bold">جريء</string>
+
+    <string name="background_mode_dynamic_full">ديناميكي بالكامل</string>
+    <string name="background_mode_dynamic_full_desc">غلاف ألبوم ضبابي، أو مشهد ضوئي متحرك عند عدم وجود غلاف</string>
+    <string name="background_mode_art_only">غلاف الألبوم فقط</string>
+    <string name="background_mode_art_only_desc">غلاف ألبوم ضبابي؛ وبدون غلاف، تظهر خلفيتك المخصصة</string>
+    <string name="background_mode_wallpaper_only">خلفية مخصصة</string>
+    <string name="background_mode_wallpaper_only_desc">صورتك دائمًا، ولا خلفية ديناميكية أبدًا</string>
+    <string name="background_mode_none">بدون</string>
+    <string name="background_mode_none_desc">لون سادة بدون تأثيرات</string>
+
+    <!-- Ajouts : flou du fond, glissé vers la file, mise à jour depuis Téléchargements -->
+    <string name="toast_song_added_to_queue">تمت إضافة الأغنية إلى قائمة التشغيل</string>
+    <!-- Garde-fous : fonction désactivée car le téléphone n'a pas la puissance nécessaire (DeviceCapability, F-Mix) -->
+    <string name="capability_unsupported_message">لا يملك هاتفك القدرة الكافية لتشغيل هذه الميزة. أوقفناها لأنها قد تبطئ هاتفك وتُجهد مكوّناته.</string>
+</resources>

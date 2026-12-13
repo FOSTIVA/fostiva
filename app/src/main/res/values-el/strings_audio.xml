@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Bibliothèque audio (grec) : onglets, recherche, tri, menus, sélection, détails album/artiste/genre,
+    historique, informations, éditeur de métadonnées, suppression de fichiers. Règles : voir strings_common.xml.
+-->
+<resources>
+
+    <!-- ── Écran Audio ─────────────────────────────────────────────────── -->
+    <string name="audio_tab_tracks">Κομμάτια</string>
+    <string name="audio_tab_artists">Καλλιτέχνες</string>
+    <string name="audio_tab_albums">Άλμπουμ</string>
+    <string name="audio_tab_genres">Είδη</string>
+    <string name="audio_search_tracks">Αναζήτηση κομματιού…</string>
+    <string name="audio_search_artists">Αναζήτηση καλλιτέχνη…</string>
+    <string name="audio_search_albums">Αναζήτηση άλμπουμ…</string>
+    <string name="audio_search_genres">Αναζήτηση είδους…</string>
+    <string name="audio_search_default">Αναζήτηση…</string>
+    <string name="audio_search_cd">Αναζήτηση</string>
+    <string name="audio_search_clear_cd">Εκκαθάριση αναζήτησης</string>
+    <string name="audio_sort_button_cd">Ταξινόμηση</string>
+    <string name="audio_history_button_cd">Ιστορικό</string>
+    <string name="audio_discovering_library">Εξερεύνηση της βιβλιοθήκης σου…</string>
+    <string name="audio_play_whole_list">Αναπαραγωγή όλης της λίστας</string>
+
+    <!-- ── Détails album / artiste / genre ─────────────────────────────── -->
+    <string name="audio_album_play">Αναπαραγωγή του άλμπουμ</string>
+    <string name="audio_artist_play">Αναπαραγωγή των κομματιών του καλλιτέχνη</string>
+    <string name="audio_play_all">Αναπαραγωγή όλων</string>
+    <string name="audio_shuffle_all">Τυχαία</string>
+    <string name="audio_shuffle_short">Τυχαία</string>
+    <string name="audio_album_title_cd">Άλμπουμ</string>
+    <string name="audio_artist_title_cd">Καλλιτέχνης</string>
+    <string name="audio_play_item_cd">Αναπαραγωγή: %1$s</string>
+    <string name="audio_play_genre_cd">Αναπαραγωγή του είδους %1$s</string>
+    <string name="audio_more_options_for_cd">Περισσότερες επιλογές για: %1$s</string>
+    <string name="audio_more_options_for_genre_cd">Περισσότερες επιλογές για το είδος %1$s</string>
+    <string name="audio_artist_summary">%1$s · %2$s</string>
+    <string name="audio_genre_see_all_more">Προβολή όλων · %1$d ακόμη</string>
+    <string name="audio_genre_expand_cd">Ανάπτυξη</string>
+    <string name="audio_genre_collapse_cd">Σύμπτυξη</string>
+    <string name="audio_total_duration">%1$s · %2$s</string>
+
+    <!-- ── Tri ─────────────────────────────────────────────────────────── -->
+    <string name="sort_title">Ταξινόμηση</string>
+    <string name="sort_title_for_tab">Ταξινόμηση · %1$s</string>
+    <string name="sort_playlist_order">Σειρά της λίστας</string>
+    <string name="sort_key_filename">Αλφαβητικά · όνομα αρχείου</string>
+    <string name="sort_key_artist">Αλφαβητικά · καλλιτέχνης</string>
+    <string name="sort_key_album">Αλφαβητικά · άλμπουμ</string>
+    <string name="sort_key_genre">Αλφαβητικά · είδος</string>
+    <string name="sort_key_recent">Πρόσφατα · ημερομηνία τροποποίησης</string>
+    <string name="sort_key_duration">Διάρκεια</string>
+    <string name="sort_key_total_duration">Συνολική διάρκεια</string>
+    <string name="sort_key_playlist_order_desc">Φθίνουσα · από το τελευταίο στο πρώτο</string>
+    <string name="sort_key_playlist_order_asc">Αύξουσα · αρχική σειρά</string>
+    <string name="sort_dir_alpha_desc">Φθίνουσα · Ω → Α</string>
+    <string name="sort_dir_alpha_asc">Αύξουσα · Α → Ω</string>
+    <string name="sort_dir_recent_desc">Φθίνουσα · πρώτα τα πιο πρόσφατα</string>
+    <string name="sort_dir_recent_asc">Αύξουσα · πρώτα τα παλαιότερα</string>
+    <string name="sort_dir_duration_desc">Φθίνουσα · πρώτα τα μεγαλύτερα</string>
+    <string name="sort_dir_duration_asc">Αύξουσα · πρώτα τα μικρότερα</string>
+    <string name="sort_key_title">Αλφαβητικά · τίτλος</string>
+    <string name="sort_key_added">Ημερομηνία προσθήκης</string>
+    <string name="sort_key_year">Έτος</string>
+    <string name="sort_key_size">Μέγεθος αρχείου</string>
+    <string name="sort_key_quality">Ποιότητα ήχου (bitrate)</string>
+    <string name="sort_key_count">Αριθμός κομματιών</string>
+    <string name="sort_dir_year_desc">Φθίνουσα · πρώτα το πιο πρόσφατο έτος</string>
+    <string name="sort_dir_year_asc">Αύξουσα · πρώτα το παλαιότερο έτος</string>
+    <string name="sort_dir_size_desc">Φθίνουσα · πρώτα τα μεγαλύτερα</string>
+    <string name="sort_dir_size_asc">Αύξουσα · πρώτα τα μικρότερα</string>
+    <string name="sort_dir_quality_desc">Φθίνουσα · πρώτα η υψηλότερη ποιότητα</string>
+    <string name="sort_dir_quality_asc">Αύξουσα · πρώτα η χαμηλότερη ποιότητα</string>
+    <string name="sort_dir_count_desc">Φθίνουσα · πρώτα τα περισσότερα κομμάτια</string>
+    <string name="sort_dir_count_asc">Αύξουσα · πρώτα τα λιγότερα κομμάτια</string>
+    <string name="sort_summary">%1$s — %2$s</string>
+
+    <!-- ── Sélection multiple ──────────────────────────────────────────── -->
+    <string name="selection_cancel_cd">Ακύρωση της επιλογής</string>
+    <string name="selection_actions_cd">Ενέργειες για την επιλογή</string>
+    <string name="selection_selected_cd">Επιλεγμένο</string>
+
+    <!-- ── Menu d'une piste (⋮) ────────────────────────────────────────── -->
+    <string name="song_menu_title">Μενού · %1$s</string>
+    <string name="song_menu_add_to_queue">Προσθήκη στην ουρά</string>
+    <string name="song_menu_add_to_playlist">Προσθήκη σε λίστα αναπαραγωγής</string>
+    <string name="song_menu_remove_from_playlist">Αφαίρεση από τη λίστα αναπαραγωγής</string>
+    <string name="song_menu_add_favorite">Προσθήκη στα αγαπημένα</string>
+    <string name="song_menu_remove_favorite">Αφαίρεση από τα αγαπημένα</string>
+    <string name="song_menu_view_artist">Προβολή του καλλιτέχνη</string>
+    <string name="song_menu_view_album">Προβολή του άλμπουμ</string>
+    <string name="song_menu_full_info">Πλήρεις πληροφορίες</string>
+    <string name="song_menu_edit_metadata">Επεξεργασία μεταδεδομένων</string>
+    <string name="song_menu_share">Κοινή χρήση</string>
+    <string name="song_menu_share_fostiva">Κοινή χρήση με το Fostiva</string>
+    <string name="song_menu_delete">Διαγραφή από το κινητό μου</string>
+    <string name="song_menu_delete_count">Διαγραφή από το κινητό μου (%1$d)</string>
+
+    <!-- ── Menu d'actions de groupe (sélection, album, artiste…) ───────── -->
+    <string name="group_menu_title_count">%1$d κομμάτι(α)</string>
+    <string name="group_menu_no_genre">Χωρίς είδος</string>
+    <string name="group_menu_stat_tracks">Κομμάτια</string>
+    <string name="group_menu_stat_duration">Συνολική διάρκεια</string>
+    <string name="group_menu_stat_size">Συνολικό μέγεθος</string>
+    <string name="group_menu_stat_artists">Καλλιτέχνες</string>
+    <string name="group_menu_stat_albums">Άλμπουμ</string>
+    <string name="group_menu_stat_genres">Είδη</string>
+    <string name="group_menu_stat_years">Έτη</string>
+    <string name="group_menu_stat_formats">Μορφές</string>
+    <string name="group_menu_stat_favorites">Αγαπημένα</string>
+    <string name="group_menu_stat_different">%1$d διαφορετικά</string>
+    <string name="group_menu_years_range">%1$d – %2$d</string>
+    <string name="group_menu_favorites_ratio">%1$d / %2$d</string>
+    <string name="group_menu_tracks_and_duration">%1$s · %2$s</string>
+
+    <!-- ── Historique ──────────────────────────────────────────────────── -->
+    <string name="history_title">Παίχτηκαν πρόσφατα</string>
+    <string name="history_empty">Δεν έχει παιχτεί κανένα κομμάτι πρόσφατα.</string>
+
+    <!-- ── Informations d'une piste ────────────────────────────────────── -->
+    <string name="song_info_title">Τίτλος</string>
+    <string name="song_info_artist">Καλλιτέχνης</string>
+    <string name="song_info_album_artist">Καλλιτέχνης άλμπουμ</string>
+    <string name="song_info_album">Άλμπουμ</string>
+    <string name="song_info_genre">Είδος</string>
+    <string name="song_info_year">Έτος</string>
+    <string name="song_info_duration">Διάρκεια</string>
+    <string name="song_info_format">Μορφή</string>
+    <string name="song_info_bitrate">Ρυθμός bit</string>
+    <string name="song_info_bitrate_value">%1$d kbps</string>
+    <string name="song_info_sample_rate">Ρυθμός δειγματοληψίας</string>
+    <string name="song_info_sample_rate_value">%1$d Hz</string>
+    <string name="song_info_size">Μέγεθος</string>
+    <string name="song_info_path">Διαδρομή</string>
+    <string name="song_info_favorite">Αγαπημένο</string>
+
+    <!-- ── Éditeur de métadonnées ──────────────────────────────────────── -->
+    <string name="meta_editor_title">Επεξεργασία μεταδεδομένων</string>
+    <string name="meta_editor_selected_count">%1$d επιλεγμένα κομμάτια</string>
+    <string name="meta_editor_save">Αποθήκευση</string>
+    <string name="meta_editor_close_cd">Κλείσιμο</string>
+    <string name="meta_editor_err_title_empty">Ο τίτλος δεν μπορεί να είναι κενός</string>
+    <string name="meta_editor_err_year">Μη έγκυρο έτος (1000–2999)</string>
+    <string name="meta_editor_err_number">Μη έγκυρος αριθμός</string>
+    <string name="meta_editor_err_filename">Μη έγκυρο όνομα αρχείου</string>
+    <string name="meta_editor_unreadable_image">Μη αναγνώσιμη εικόνα</string>
+    <string name="meta_editor_section_cover">Εξώφυλλο</string>
+    <string name="meta_editor_cover_kept_one">Διατηρήθηκε το τρέχον εξώφυλλο</string>
+    <string name="meta_editor_cover_kept_many">Διατηρήθηκαν τα τρέχοντα εξώφυλλα</string>
+    <string name="meta_editor_cover_new">Νέο εξώφυλλο (αποθηκεύεται μαζί με το αρχείο)</string>
+    <string name="meta_editor_cover_removed">Το εξώφυλλο θα αφαιρεθεί</string>
+    <string name="meta_editor_cover_gallery">Συλλογή</string>
+    <string name="meta_editor_cover_remove">Αφαίρεση</string>
+    <string name="meta_editor_cover_undo">Αναίρεση της αλλαγής</string>
+    <string name="meta_editor_section_info">Πληροφορίες</string>
+    <string name="meta_editor_unavailable_multi">Μη διαθέσιμο για επιλογή πολλών</string>
+    <string name="meta_editor_field_title">Τίτλος</string>
+    <string name="meta_editor_field_artist">Καλλιτέχνης</string>
+    <string name="meta_editor_field_album_artist">Καλλιτέχνης άλμπουμ</string>
+    <string name="meta_editor_field_album">Άλμπουμ</string>
+    <string name="meta_editor_field_genre">Είδος</string>
+    <string name="meta_editor_field_year">Έτος</string>
+    <string name="meta_editor_field_disc">Αρ. δίσκου</string>
+    <string name="meta_editor_field_track">Αρ. κομματιού</string>
+    <string name="meta_editor_field_composer">Συνθέτης</string>
+    <string name="meta_editor_field_comment">Σχόλιο</string>
+    <string name="meta_editor_reading_file">Ανάγνωση του αρχείου…</string>
+    <string name="meta_editor_multiple_values">Πολλαπλές τιμές</string>
+    <string name="meta_editor_section_file">Αρχείο</string>
+    <string name="meta_editor_field_filename">Όνομα αρχείου</string>
+    <string name="meta_editor_filename_follows_title">Ακολουθεί τον τίτλο (ίδιο στην αρχή)</string>
+    <string name="meta_editor_filename_free">Ελεύθερο όνομα</string>
+    <string name="meta_editor_section_folder">Φάκελος</string>
+    <string name="meta_editor_current_folder">Τρέχον: %1$s</string>
+    <string name="meta_editor_folder_keep">Χωρίς μετακίνηση</string>
+    <string name="meta_editor_folder_choose">Επιλογή</string>
+    <string name="meta_editor_folder_artist_album">Καλλιτέχνης / Άλμπουμ</string>
+    <string name="meta_editor_subfolders">Υποφάκελοι (προαιρετικά)</string>
+    <string name="meta_editor_destination">Προορισμός: %1$s</string>
+    <string name="meta_editor_artist_album_hint">Κάθε κομμάτι θα πάει στο Music/&lt;καλλιτέχνης&gt;/&lt;άλμπουμ&gt;/ (με βάση τις τιμές του μετά την επεξεργασία).</string>
+    <string name="meta_editor_move_restriction">Το Android επιτρέπει τη μετακίνηση μόνο σε: %1$s</string>
+    <string name="meta_editor_discard_title">Απόρριψη των αλλαγών;</string>
+    <string name="meta_editor_discard_text">Οι αλλαγές που δεν έχουν αποθηκευτεί θα χαθούν.</string>
+    <string name="meta_editor_discard_confirm">Απόρριψη</string>
+    <string name="meta_editor_discard_keep">Συνέχεια επεξεργασίας</string>
+
+    <!-- Déroulement de l'enregistrement -->
+    <string name="meta_edit_failed_title">Η επεξεργασία δεν ήταν δυνατή</string>
+    <string name="meta_edit_progress_title">Επεξεργασία σε εξέλιξη…</string>
+    <string name="meta_edit_progress_count">%1$d / %2$d</string>
+    <string name="meta_edit_saving">Αποθήκευση…</string>
+    <string name="meta_edit_done_title">Η επεξεργασία αποθηκεύτηκε</string>
+    <string name="meta_edit_done_with_problems_title">Η επεξεργασία ολοκληρώθηκε με προβλήματα</string>
+    <string name="meta_edit_done_count">Επεξεργάστηκαν %1$d κομμάτι(α).</string>
+    <string name="meta_edit_deferred">Παίζει τώρα (ή πρόκειται να παίξει): η επεξεργασία εφαρμόζεται αυτόματα μόλις τελειώσει η αναπαραγωγή του κομματιού:</string>
+    <string name="meta_edit_problems">Προβλήματα:</string>
+
+    <!-- ── Suppression de fichiers ─────────────────────────────────────── -->
+    <string name="delete_confirm_title">Επιβεβαίωση διαγραφής</string>
+    <string name="delete_confirm_one">Να διαγραφεί αυτό το κομμάτι;</string>
+    <string name="delete_confirm_many">Να διαγραφούν %1$d κομμάτια;</string>
+    <string name="delete_confirm_text_one">Το αρχείο ήχου θα διαγραφεί οριστικά από το κινητό σου. Αυτή η ενέργεια δεν αναιρείται.</string>
+    <string name="delete_confirm_text_many">Τα αρχεία ήχου θα διαγραφούν οριστικά από το κινητό σου. Αυτή η ενέργεια δεν αναιρείται.</string>
+    <string name="delete_confirm_and_others">και %1$d ακόμη…</string>
+    <string name="delete_confirm_android_asks">Το Android θα σου ζητήσει μια τελευταία άδεια.</string>
+    <string name="delete_failed_title">Η διαγραφή δεν ήταν δυνατή</string>
+    <string name="delete_progress_title">Διαγραφή…</string>
+    <string name="delete_done_with_problems_title">Η διαγραφή ολοκληρώθηκε με προβλήματα</string>
+    <string name="delete_done_count">Διαγράφηκαν %1$d κομμάτι(α).</string>
+    <string name="delete_problems">Προβλήματα:</string>
+
+    <string name="song_menu_remove_from_queue">Αφαίρεση από την ουρά</string>
+    <string name="song_menu_remove_from_search_history">Αφαίρεση από το ιστορικό αναζήτησης</string>
+</resources>

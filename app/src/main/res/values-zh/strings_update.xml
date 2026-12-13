@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bannière de rappel de mise à jour (hors ligne, sans croix, trois boutons) -->
+    <string name="update_banner_title">该检查更新了吗？</string>
+    <string name="update_banner_body">Fostiva %1$s 上次更新或检查是在 %2$s。可能已有更新的版本。</string>
+    <string name="update_action_see_latest">查看最新版本</string>
+    <string name="update_action_up_to_date">我已是最新</string>
+    <string name="update_action_later">稍后</string>
+    <string name="update_browser_hint">这将打开你的浏览器。Fostiva 本身从不联网。</string>
+    <string name="update_browser_error">此手机上未找到网页浏览器。</string>
+    <!-- Vérification d'un fichier de mise à jour choisi par l'utilisateur (sans autorisation spéciale) -->
+    <string name="update_found_title">新版本已就绪</string>
+    <string name="update_found_body">文件“%1$s”包含 Fostiva %2$s（你当前是 %3$s）。它由同一开发者签名，因此 Android 会将其作为更新接受。你的音乐、播放列表和设置都会保留。</string>
+    <string name="update_found_hint">打开你的文件，点按此文件，然后在 Android 中确认安装。</string>
+    <string name="update_found_action_open_files">打开我的文件</string>
+    <string name="update_result_title_problem">此文件无法使用</string>
+    <string name="update_result_not_fostiva">文件“%1$s”不是 Fostiva：它属于另一个应用。</string>
+    <string name="update_result_not_newer">文件“%1$s”包含 Fostiva %2$s，并不比你的版本（%3$s）更新。</string>
+    <string name="update_result_wrong_signature">文件“%1$s”与你的 Fostiva 不是由同一开发者签名，因此 Android 会拒绝将其安装到当前版本之上。请从官方网站重新下载。</string>
+    <string name="update_result_unreadable">无法读取文件“%1$s”。它可能不完整，或不是应用文件：请重新下载。</string>
+    <string name="update_picker_error">此手机上找不到文件选择器。</string>
+    <string name="update_open_files_error">无法打开你的文件。</string>
+    <!-- Préférences › Application › Mises à jour -->
+    <string name="settings_update_title">更新</string>
+    <string name="settings_update_summary">版本 %1$s · 选择已下载的更新文件进行检查</string>
+</resources>

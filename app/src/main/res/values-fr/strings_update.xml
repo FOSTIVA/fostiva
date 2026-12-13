@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bannière de rappel de mise à jour (hors ligne, sans croix, trois boutons) -->
+    <string name="update_banner_title">Un petit tour du côté des mises à jour ?</string>
+    <string name="update_banner_body">Fostiva %1$s a été mise à jour ou vérifiée pour la dernière fois le %2$s. Une version plus récente est peut-être disponible.</string>
+    <string name="update_action_see_latest">Voir la dernière version</string>
+    <string name="update_action_up_to_date">Je suis à jour</string>
+    <string name="update_action_later">Plus tard</string>
+    <string name="update_browser_hint">Cela ouvre ton navigateur. Fostiva elle-même ne se connecte jamais à Internet.</string>
+    <string name="update_browser_error">Aucun navigateur web trouvé sur ce téléphone.</string>
+    <!-- Vérification d'un fichier de mise à jour choisi par l'utilisateur (sans autorisation spéciale) -->
+    <string name="update_found_title">Une nouvelle version est prête</string>
+    <string name="update_found_body">« %1$s » contient Fostiva %2$s (tu as la version %3$s). Il est signé par le même développeur : Android l’acceptera comme mise à jour. Ta musique, tes playlists et tes réglages sont conservés.</string>
+    <string name="update_found_hint">Ouvre tes fichiers, touche ce fichier, puis confirme l’installation dans Android.</string>
+    <string name="update_found_action_open_files">Ouvrir mes fichiers</string>
+    <string name="update_result_title_problem">Ce fichier est inutilisable</string>
+    <string name="update_result_not_fostiva">« %1$s » n’est pas Fostiva : il appartient à une autre application.</string>
+    <string name="update_result_not_newer">« %1$s » contient Fostiva %2$s, qui n’est pas plus récente que ta version (%3$s).</string>
+    <string name="update_result_wrong_signature">« %1$s » n’a pas été signé par le même développeur que ta Fostiva : Android refuserait de l’installer par-dessus ta version actuelle. Télécharge-le de nouveau depuis le site officiel.</string>
+    <string name="update_result_unreadable">« %1$s » n’a pas pu être lu. Il est peut-être incomplet ou ce n’est pas un fichier d’application : télécharge-le de nouveau.</string>
+    <string name="update_picker_error">Aucun sélecteur de fichiers trouvé sur ce téléphone.</string>
+    <string name="update_open_files_error">Impossible d’ouvrir tes fichiers.</string>
+    <!-- Préférences › Application › Mises à jour -->
+    <string name="settings_update_title">Mises à jour</string>
+    <string name="settings_update_summary">Version %1$s · Choisis un fichier de mise à jour téléchargé pour le vérifier</string>
+</resources>

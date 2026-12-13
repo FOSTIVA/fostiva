@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ── Permissions stockage ─────────────────────────────────────── -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+
+    <!--
+        MISE À JOUR : AUCUNE autorisation spéciale. MANAGE_EXTERNAL_STORAGE (« Accès à tous les fichiers ») et
+        REQUEST_INSTALL_PACKAGES (« Installer des applis inconnues ») ont été SUPPRIMÉES : cumulées avec INTERNET, elles
+        forment la signature type d'un logiciel installeur malveillant et déclenchaient les alertes d'antivirus (Norton App
+        Advisor…). L'utilisateur choisit lui-même le fichier téléchargé (sélecteur de fichiers d'Android, Préférences ›
+        Application › Mises à jour) et l'installe depuis ses fichiers — voir util/ApkUpdateChecker.
+    -->
+
+    <!-- ── Permissions réseau ────────────────────────────────────────── -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+    <!--
+        CHANGE_WIFI_MULTICAST_STATE : requis pour que NsdManager (mDNS) et
+        la découverte SSDP/DLNA (SpeakerDiscoveryService) puissent envoyer/recevoir des paquets multicast sur le
+        réseau local afin de découvrir les enceintes Sonos et DLNA.
+    -->
+    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
+
+    <!-- ── Détection d'appareils à proximité (enceintes Wi-Fi) ────────── -->
+    <!-- MODIFIÉ (partage de musique) : comme dans JamSync (où le hotspot local fonctionnait), la localisation
+         précise est déclarée sur TOUTES les versions d'Android et NEARBY_WIFI_DEVICES n'a plus le drapeau
+         « neverForLocation ». Sur Android 13+, ce drapeau fait renvoyer 0 réseau aux scans Wi-Fi (constaté dans
+         les logs du Samsung A12) et empêche le téléphone de repérer le hotspot / groupe Wi-Fi Direct de l'autre. -->
+    <uses-permission
+        android:name="android.permission.NEARBY_WIFI_DEVICES"
+        android:minSdkVersion="33"
+        tools:targetApi="33" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <!-- ── Permissions Bluetooth ─────────────────────────────────────── -->
+    <uses-permission android:name="android.permission.BLUETOOTH"
+        android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"
+        android:minSdkVersion="31" />
+
+    <!-- ── Permissions service de lecture ───────────────────────────── -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <!-- CORRECTIF D'ORIGINE (voir discussion — service tué par le système en
+         arrière-plan malgré stopWithTask="false") : permet de proposer à
+         l'utilisateur d'exempter Fostiva de l'optimisation de batterie du
+         fabricant — voir PermissionsSection.kt. -->
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+    <!--
+        MEDIA_CONTENT_CONTROL supprimée : permission système uniquement,
+        inaccessible aux apps tierces → "Permission is only granted to system apps".
+        Media3 / MediaSession gère le contrôle média nativement sans elle.
+    -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
+
+    <!--
+        CORRECTIF (vitesse — voir discussion du 26/08) : requis à partir d'Android 14
+        (API 34) pour tout appel à Worker.setForeground()/ForegroundInfo avec le type
+        FOREGROUND_SERVICE_TYPE_DATA_SYNC (voir ShuffleAnalysisWorker et
+        DjDeepAnalysisWorker) — sans cette permission déclarée, l'appel lève
+        MissingForegroundServiceTypeException/SecurityException au runtime sur ces
+        versions. Aucun <service> personnalisé à déclarer : WorkManager fournit et
+        déclare déjà le sien (androidx.work.impl.foreground.SystemForegroundService,
+        fusionné automatiquement depuis son propre manifeste).
+    -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+
+    <!-- ══ PARTAGE DE MUSIQUE entre deux téléphones (QR/NFC + Wi-Fi direct) ══
+         NFC : émulation d'un tag NDEF portant le jeton de session (HostApduService ci-dessous).
+         Wi-Fi : CHANGE_WIFI_STATE / ACCESS_WIFI_STATE / CHANGE_NETWORK_STATE / NEARBY_WIFI_DEVICES /
+         localisation (≤ Android 12) et FOREGROUND_SERVICE_DATA_SYNC sont déjà déclarés plus haut.
+         Les 3 uses-feature sont « required=false » : l'app reste installable sans NFC / Wi-Fi Direct. -->
+    <uses-permission android:name="android.permission.NFC" />
+    <uses-feature android:name="android.hardware.nfc" android:required="false" />
+    <uses-feature android:name="android.hardware.nfc.hce" android:required="false" />
+    <uses-feature android:name="android.hardware.wifi.direct" android:required="false" />
+
+    <application
+        android:name=".FostivaApp"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Fostiva.Splash"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="34">
+
+        <!-- ── Fostiva — DJ IA v3 : désactive l'auto-initialisation de WorkManager
+             (voir discussion) ─────────────────────────────────────────────────
+             WorkManager s'auto-initialise via androidx.startup AVANT
+             Application.onCreate(), avec sa configuration PAR DÉFAUT — donc
+             SANS notre HiltWorkerFactory, qui n'est injectée que dans
+             onCreate(). Une fois initialisé une première fois (même par
+             défaut), WorkManager ignore toute tentative ultérieure de le
+             reconfigurer. Ce bloc retire cette auto-initialisation ; FostivaApp
+             appelle maintenant WorkManager.initialize(...) explicitement et en
+             premier dans onCreate(), avec la bonne configuration Hilt. -->
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:authorities="${applicationId}.androidx-startup"
+            android:exported="false"
+            tools:node="merge">
+            <meta-data
+                android:name="androidx.work.WorkManagerInitializer"
+                android:value="androidx.startup"
+                tools:node="remove" />
+        </provider>
+
+        <!-- ── SplashActivity ────────────────────────────────────────── -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Fostiva.Splash"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- ── MainActivity ──────────────────────────────────────────── -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:theme="@style/Theme.Fostiva"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="fostiva" android:host="player" />
+            </intent-filter>
+
+            <!-- PARTAGE DE MUSIQUE — QR lu par l'appareil photo du téléphone : App Link vérifié
+                 (assetlinks.json sur fostiva.com) → ouvre Fostiva directement, même hors ligne.
+                 Sans Fostiva, le lien s'ouvre dans le navigateur (page de secours sur fostiva.com/r → installation de l'APK ; TODO(fostiva) : adresse exacte à préciser, et mêmes hôtes que ShareConfig.LINK_HOST). -->
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https" android:host="fostiva.com" android:pathPrefix="/r" />
+            </intent-filter>
+            <!-- PARTAGE DE MUSIQUE — tag NFC émulé par l'autre téléphone (même URL que le QR). -->
+            <intent-filter>
+                <action android:name="android.nfc.action.NDEF_DISCOVERED" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="https" android:host="fostiva.com" android:pathPrefix="/r" />
+            </intent-filter>
+
+            <!-- PORTABILITÉ DES PLAYLISTS — « Ouvrir avec Fostiva » sur un pack (.zip) ou une liste
+                 (.m3u8 / .m3u / .pls / .xspf) reçu par message, mail, cloud ou gestionnaire de fichiers.
+                 L'import n'a lieu qu'après confirmation. Un .zip qui n'est pas un pack Fostiva est refusé
+                 proprement à l'import ; Fostiva apparaît donc aussi dans « Ouvrir avec » pour tout .zip. -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" />
+                <data android:scheme="file" />
+                <data android:mimeType="application/zip" />
+                <data android:mimeType="audio/x-mpegurl" />
+                <data android:mimeType="audio/mpegurl" />
+                <data android:mimeType="application/x-mpegurl" />
+                <data android:mimeType="application/vnd.apple.mpegurl" />
+                <data android:mimeType="audio/x-scpls" />
+                <data android:mimeType="application/xspf+xml" />
+            </intent-filter>
+            <!-- PORTABILITÉ DES PLAYLISTS — « Partager vers Fostiva » depuis une autre application. -->
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="application/zip" />
+                <data android:mimeType="audio/x-mpegurl" />
+                <data android:mimeType="audio/mpegurl" />
+                <data android:mimeType="application/x-mpegurl" />
+                <data android:mimeType="application/vnd.apple.mpegurl" />
+                <data android:mimeType="audio/x-scpls" />
+                <data android:mimeType="application/xspf+xml" />
+            </intent-filter>
+        </activity>
+
+        <!-- ── FostivaMediaService ─────────────────────────────────────
+             Pas de android:permission="BIND_MEDIA_BROWSER_SERVICE" :
+             cette permission est réservée à MediaBrowserServiceCompat
+             (ancienne API). MediaSessionService (Media3) ne l'utilise
+             pas → provoquait un blocage de bindService() dans MainActivity.
+
+             CORRECTIF D'ORIGINE (voir discussion — "beaucoup de fichiers de
+             logs comme si chaque entrée dans l'app était un redémarrage
+             complet") : android:stopWithTask retombait sur sa valeur par
+             défaut (true), qui n'était PAS déclarée ici. Concrètement, ça
+             veut dire que balayer Fostiva hors de la liste des applications
+             récentes — un geste extrêmement courant, souvent fait sans
+             intention d'arrêter la musique — DÉTRUISAIT le service, coupant
+             la lecture et perdant tout le suivi en mémoire du morceau en
+             cours (voir DanglingTrackStore pour la récupération partielle).
+             C'est l'exact contraire de ce que recommande la documentation
+             officielle Android pour un service de lecture audio en arrière-
+             plan. Passé à false : le service — et donc la musique — survit
+             maintenant au balayage de l'app hors du multitâche.
+        -->
+        <!-- ANDROID AUTO : FostivaMediaService est un MediaLibraryService (Media3) — UNE seule session pour le téléphone ET la voiture.
+             Media3 l'expose aux clients historiques (Android Auto) via le filtre « android.media.browse.MediaBrowserService ».
+             icon/label : c'est ce que la voiture affiche dans son lanceur (icône + nom de l'application). -->
+        <service
+            android:name=".audio.FostivaMediaService"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher"
+            android:label="@string/app_name"
+            android:stopWithTask="false"
+            android:foregroundServiceType="mediaPlayback">
+            <intent-filter>
+                <action android:name="androidx.media3.session.MediaLibraryService" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.media3.session.MediaSessionService" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.media.browse.MediaBrowserService" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MEDIA_BUTTON" />
+            </intent-filter>
+        </service>
+
+        <!-- ── Pochettes pour Android Auto ─────────────────────────────
+             La voiture (autre processus) charge les images par adresse content:// (voir auto/AutoArtworkProvider).
+             Exporté en LECTURE SEULE : il ne sert que des pochettes (le chemin est vérifié, cache privé uniquement). -->
+        <provider
+            android:name=".auto.AutoArtworkProvider"
+            android:authorities="${applicationId}.autoart"
+            android:exported="true"
+            android:grantUriPermissions="false" />
+
+        <!-- ── Android Auto : déclaration « application média » ────────
+             DOIT être dans <application> (et non dans un <service>, comme avant : la voiture ignorait alors Fostiva).
+             Couleur d'accent de la voiture = thème Theme.Fostiva.Car ; icône d'attribution = icône de notification monochrome. -->
+        <meta-data
+            android:name="com.google.android.gms.car.application"
+            android:resource="@xml/automotive_app_desc" />
+        <meta-data
+            android:name="com.google.android.gms.car.application.theme"
+            android:resource="@style/Theme.Fostiva.Car" />
+        <meta-data
+            android:name="androidx.car.app.TintableAttributionIcon"
+            android:resource="@drawable/ic_stat_fostiva" />
+
+        <!--
+            SpeakerDiscoveryService retiré : ce n'est pas un android.app.Service
+            mais un @Singleton Hilt — pas de déclaration Manifest nécessaire.
+        -->
+
+        <!-- ── Widget ─────────────────────────────────────────────────── -->
+        <!--
+            FIX WIDGET JAMAIS MIS À JOUR (cause racine) :
+            L'intent-filter ne déclarait QUE APPWIDGET_UPDATE. Le broadcast
+            ACTION_TRACK_CHANGED envoyé par FostivaMediaService (via
+            sendBroadcast + setPackage, donc un intent IMPLICITE côté
+            matching manifeste) n'avait donc AUCUN moyen d'atteindre ce
+            receiver : le système ignore silencieusement un broadcast dont
+            l'action n'est déclarée dans aucun intent-filter du receiver
+            manifeste visé. Résultat : updateWidgetState() n'était jamais
+            appelé, le DataStore Glance restait figé sur les valeurs par
+            défaut ("Fostiva" / "Aucune lecture") → widget "mort".
+
+            FIX : on déclare explicitement l'action ici (en plus, côté
+            Kotlin, FostivaWidgetReceiver.buildTrackChangedIntent cible
+            maintenant directement la classe du receiver pour ne plus
+            dépendre du tout de ce matching par intent-filter).
+        -->
+        <receiver
+            android:name=".widget.FostivaWidgetReceiver"
+            android:exported="true"
+            android:label="@string/widget_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="com.fostiva.app.ACTION_TRACK_CHANGED" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_provider_info" />
+        </receiver>
+
+        <!-- ── FileProvider ───────────────────────────────────────────── -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_provider_paths" />
+        </provider>
+
+        <!-- ── Récepteur boutons média ────────────────────────────────── -->
+        <receiver
+            android:name="androidx.media.session.MediaButtonReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.MEDIA_BUTTON" />
+            </intent-filter>
+        </receiver>
+
+
+        <!-- PARTAGE DE MUSIQUE — service au premier plan (type dataSync) pendant un transfert. -->
+        <service
+            android:name=".share.service.ShareForegroundService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
+
+        <!-- PARTAGE DE MUSIQUE — émulation NFC (tag NDEF Type 4) du jeton de session. -->
+        <service
+            android:name=".share.nfc.ShareHostApduService"
+            android:exported="true"
+            android:permission="android.permission.BIND_NFC_SERVICE">
+            <intent-filter>
+                <action android:name="android.nfc.cardemulation.action.HOST_APDU_SERVICE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.nfc.cardemulation.host_apdu_service"
+                android:resource="@xml/share_apdu_service" />
+        </service>
+    </application>
+
+</manifest>

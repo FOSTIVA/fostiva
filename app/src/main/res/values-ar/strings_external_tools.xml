@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Outils externes : lien facultatif vers un site tiers (fichier supprimable avec la fonction, voir ExternalTools.kt) (values-ar). Règles : voir strings_common.xml.
+-->
+<resources>
+    <string name="settings_page_external_tools">أدوات خارجية</string>
+    <string name="settings_section_external_tools">أدوات خارجية</string>
+    <string name="settings_external_tools_summary">رابط اختياري إلى موقع طرف ثالث</string>
+    <string name="settings_external_tools_intro">اختصار اختياري إلى موقع مستقل. وهو معطّل افتراضيًا.</string>
+    <string name="settings_external_tools_toggle">إظهار الرابط</string>
+    <string name="settings_external_tools_toggle_desc">عند تفعيله سيُطلب منك التأكيد أولًا. يمكنك إيقافه في أي وقت.</string>
+    <string name="settings_external_tools_open">فتح الموقع</string>
+    <string name="settings_external_tools_open_desc">يُفتح في متصفحك. لا يرسل Fostiva أي شيء إلى هذا الموقع.</string>
+    <string name="settings_external_tools_no_browser">لا يوجد متصفح متاح لفتح هذا الرابط.</string>
+    <string name="settings_external_tools_notes_title">يرجى القراءة</string>
+    <string name="settings_external_tools_note_independent">لا يستضيف Fostiva هذه الخدمة التابعة لطرف ثالث ولا يقدّمها ولا يشغّلها ولا يوصي بها ولا يؤيدها، وهو غير تابع لها ولا لأي منصة. يكتفي الزر بفتح موقعها في متصفحك.</string>
+    <string name="settings_external_tools_note_terms">الخدمة مستقلة. لها شروط استخدام وسياسة خصوصية خاصة بها، ولا يتحكم Fostiva بهما.</string>
+    <string name="settings_external_tools_note_responsibility">أنت مسؤول عن الالتزام بقانون حقوق المؤلف وبشروط المنصات التي تستخدمها. انسخ فقط المحتوى الذي يحق لك نسخه: محتواك الخاص، أو المحتوى العام، أو المحتوى المرخّص بما يسمح بذلك، أو بإذن من صاحب الحقوق. لا يشجّع Fostiva على نسخ المحتوى المحمي.</string>
+    <string name="settings_external_tools_note_nodata">لا يرسل Fostiva أي شيء إلى هذا الموقع: لا عنوانًا ولا محتوى الحافظة ولا معرّفًا.</string>
+    <string name="settings_external_tools_note_removal">قد تتم إزالة هذا الرابط في أي وقت ودون إشعار.</string>
+    <string name="settings_external_tools_consent_title">قبل المتابعة</string>
+    <string name="settings_external_tools_consent_check">قرأتُ هذه الملاحظات وأدرك أنني مسؤول عن تصرفاتي على هذا الموقع.</string>
+    <string name="settings_external_tools_consent_confirm">تفعيل</string>
+</resources>

@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Bibliothèque audio (arabe) : onglets, recherche, tri, menus, sélection, détails album/artiste/genre,
+    historique, informations, éditeur de métadonnées, suppression de fichiers. Règles : voir strings_common.xml.
+-->
+<resources>
+
+    <!-- ── Écran Audio ─────────────────────────────────────────────────── -->
+    <string name="audio_tab_tracks">الأغاني</string>
+    <string name="audio_tab_artists">الفنانون</string>
+    <string name="audio_tab_albums">الألبومات</string>
+    <string name="audio_tab_genres">الأنواع</string>
+    <string name="audio_search_tracks">ابحث عن أغنية…</string>
+    <string name="audio_search_artists">ابحث عن فنان…</string>
+    <string name="audio_search_albums">ابحث عن ألبوم…</string>
+    <string name="audio_search_genres">ابحث عن نوع…</string>
+    <string name="audio_search_default">بحث…</string>
+    <string name="audio_search_cd">بحث</string>
+    <string name="audio_search_clear_cd">مسح البحث</string>
+    <string name="audio_sort_button_cd">ترتيب</string>
+    <string name="audio_history_button_cd">السجل</string>
+    <string name="audio_discovering_library">جارٍ استكشاف مكتبتك…</string>
+    <string name="audio_play_whole_list">تشغيل القائمة كاملة</string>
+
+    <!-- ── Détails album / artiste / genre ─────────────────────────────── -->
+    <string name="audio_album_play">تشغيل الألبوم</string>
+    <string name="audio_artist_play">تشغيل أغاني الفنان</string>
+    <string name="audio_play_all">تشغيل الكل</string>
+    <string name="audio_shuffle_all">عشوائي</string>
+    <string name="audio_shuffle_short">عشوائي</string>
+    <string name="audio_album_title_cd">ألبوم</string>
+    <string name="audio_artist_title_cd">فنان</string>
+    <string name="audio_play_item_cd">تشغيل %1$s</string>
+    <string name="audio_play_genre_cd">تشغيل النوع %1$s</string>
+    <string name="audio_more_options_for_cd">المزيد من الخيارات لـ %1$s</string>
+    <string name="audio_more_options_for_genre_cd">المزيد من الخيارات للنوع %1$s</string>
+    <string name="audio_artist_summary">%1$s · %2$s</string>
+    <string name="audio_genre_see_all_more">عرض الكل · %1$d إضافي</string>
+    <string name="audio_genre_expand_cd">توسيع</string>
+    <string name="audio_genre_collapse_cd">طي</string>
+    <string name="audio_total_duration">%1$s · %2$s</string>
+
+    <!-- ── Tri ─────────────────────────────────────────────────────────── -->
+    <string name="sort_title">ترتيب</string>
+    <string name="sort_title_for_tab">ترتيب · %1$s</string>
+    <string name="sort_playlist_order">ترتيب القائمة</string>
+    <string name="sort_key_filename">أبجدي · اسم الملف</string>
+    <string name="sort_key_artist">أبجدي · الفنان</string>
+    <string name="sort_key_album">أبجدي · الألبوم</string>
+    <string name="sort_key_genre">أبجدي · النوع</string>
+    <string name="sort_key_recent">الأحدث · تاريخ التعديل</string>
+    <string name="sort_key_duration">المدة</string>
+    <string name="sort_key_total_duration">المدة الإجمالية</string>
+    <string name="sort_key_playlist_order_desc">تنازلي · من الأخير إلى الأول</string>
+    <string name="sort_key_playlist_order_asc">تصاعدي · الترتيب الأصلي</string>
+    <string name="sort_dir_alpha_desc">تنازلي · ي ← أ</string>
+    <string name="sort_dir_alpha_asc">تصاعدي · أ ← ي</string>
+    <string name="sort_dir_recent_desc">تنازلي · الأحدث أولًا</string>
+    <string name="sort_dir_recent_asc">تصاعدي · الأقدم أولًا</string>
+    <string name="sort_dir_duration_desc">تنازلي · الأطول أولًا</string>
+    <string name="sort_dir_duration_asc">تصاعدي · الأقصر أولًا</string>
+    <string name="sort_key_title">أبجدي · العنوان</string>
+    <string name="sort_key_added">تاريخ الإضافة</string>
+    <string name="sort_key_year">السنة</string>
+    <string name="sort_key_size">حجم الملف</string>
+    <string name="sort_key_quality">جودة الصوت (معدل البت)</string>
+    <string name="sort_key_count">عدد المقاطع</string>
+    <string name="sort_dir_year_desc">تنازلي · الأحدث سنةً أولاً</string>
+    <string name="sort_dir_year_asc">تصاعدي · الأقدم سنةً أولاً</string>
+    <string name="sort_dir_size_desc">تنازلي · الأكبر أولاً</string>
+    <string name="sort_dir_size_asc">تصاعدي · الأصغر أولاً</string>
+    <string name="sort_dir_quality_desc">تنازلي · الأعلى جودة أولاً</string>
+    <string name="sort_dir_quality_asc">تصاعدي · الأقل جودة أولاً</string>
+    <string name="sort_dir_count_desc">تنازلي · الأكثر مقاطع أولاً</string>
+    <string name="sort_dir_count_asc">تصاعدي · الأقل مقاطع أولاً</string>
+    <string name="sort_summary">%1$s — %2$s</string>
+
+    <!-- ── Sélection multiple ──────────────────────────────────────────── -->
+    <string name="selection_cancel_cd">إلغاء التحديد</string>
+    <string name="selection_actions_cd">إجراءات على التحديد</string>
+    <string name="selection_selected_cd">محدد</string>
+
+    <!-- ── Menu d'une piste (⋮) ────────────────────────────────────────── -->
+    <string name="song_menu_title">القائمة · %1$s</string>
+    <string name="song_menu_add_to_queue">إضافة إلى قائمة الانتظار</string>
+    <string name="song_menu_add_to_playlist">إضافة إلى قائمة تشغيل</string>
+    <string name="song_menu_remove_from_playlist">إزالة من قائمة التشغيل</string>
+    <string name="song_menu_add_favorite">إضافة إلى المفضلة</string>
+    <string name="song_menu_remove_favorite">إزالة من المفضلة</string>
+    <string name="song_menu_view_artist">عرض الفنان</string>
+    <string name="song_menu_view_album">عرض الألبوم</string>
+    <string name="song_menu_full_info">المعلومات الكاملة</string>
+    <string name="song_menu_edit_metadata">تعديل البيانات الوصفية</string>
+    <string name="song_menu_share">مشاركة</string>
+    <string name="song_menu_share_fostiva">مشاركة عبر Fostiva</string>
+    <string name="song_menu_delete">حذف من هاتفي</string>
+    <string name="song_menu_delete_count">حذف من هاتفي (%1$d)</string>
+
+    <!-- ── Menu d'actions de groupe (sélection, album, artiste…) ───────── -->
+    <string name="group_menu_title_count">%1$d أغنية</string>
+    <string name="group_menu_no_genre">بدون نوع</string>
+    <string name="group_menu_stat_tracks">الأغاني</string>
+    <string name="group_menu_stat_duration">المدة الإجمالية</string>
+    <string name="group_menu_stat_size">الحجم الإجمالي</string>
+    <string name="group_menu_stat_artists">الفنانون</string>
+    <string name="group_menu_stat_albums">الألبومات</string>
+    <string name="group_menu_stat_genres">الأنواع</string>
+    <string name="group_menu_stat_years">السنوات</string>
+    <string name="group_menu_stat_formats">الصيغ</string>
+    <string name="group_menu_stat_favorites">المفضلة</string>
+    <string name="group_menu_stat_different">%1$d مختلف</string>
+    <string name="group_menu_years_range">%1$d – %2$d</string>
+    <string name="group_menu_favorites_ratio">%1$d / %2$d</string>
+    <string name="group_menu_tracks_and_duration">%1$s · %2$s</string>
+
+    <!-- ── Historique ──────────────────────────────────────────────────── -->
+    <string name="history_title">شُغّلت مؤخرًا</string>
+    <string name="history_empty">لم تُشغَّل أي أغنية مؤخرًا.</string>
+
+    <!-- ── Informations d'une piste ────────────────────────────────────── -->
+    <string name="song_info_title">العنوان</string>
+    <string name="song_info_artist">الفنان</string>
+    <string name="song_info_album_artist">فنان الألبوم</string>
+    <string name="song_info_album">الألبوم</string>
+    <string name="song_info_genre">النوع</string>
+    <string name="song_info_year">السنة</string>
+    <string name="song_info_duration">المدة</string>
+    <string name="song_info_format">الصيغة</string>
+    <string name="song_info_bitrate">معدل البت</string>
+    <string name="song_info_bitrate_value">%1$d كيلوبت/ث</string>
+    <string name="song_info_sample_rate">معدل العينة</string>
+    <string name="song_info_sample_rate_value">%1$d هرتز</string>
+    <string name="song_info_size">الحجم</string>
+    <string name="song_info_path">المسار</string>
+    <string name="song_info_favorite">مفضلة</string>
+
+    <!-- ── Éditeur de métadonnées ──────────────────────────────────────── -->
+    <string name="meta_editor_title">تعديل البيانات الوصفية</string>
+    <string name="meta_editor_selected_count">%1$d أغنية محددة</string>
+    <string name="meta_editor_save">حفظ</string>
+    <string name="meta_editor_close_cd">إغلاق</string>
+    <string name="meta_editor_err_title_empty">لا يمكن أن يكون العنوان فارغًا</string>
+    <string name="meta_editor_err_year">سنة غير صالحة (1000–2999)</string>
+    <string name="meta_editor_err_number">رقم غير صالح</string>
+    <string name="meta_editor_err_filename">اسم ملف غير صالح</string>
+    <string name="meta_editor_unreadable_image">صورة غير مقروءة</string>
+    <string name="meta_editor_section_cover">غلاف الألبوم</string>
+    <string name="meta_editor_cover_kept_one">تم الاحتفاظ بالغلاف الحالي</string>
+    <string name="meta_editor_cover_kept_many">تم الاحتفاظ بالأغلفة الحالية</string>
+    <string name="meta_editor_cover_new">غلاف جديد (يُحفظ مع الملف)</string>
+    <string name="meta_editor_cover_removed">ستتم إزالة الغلاف</string>
+    <string name="meta_editor_cover_gallery">المعرض</string>
+    <string name="meta_editor_cover_remove">إزالة</string>
+    <string name="meta_editor_cover_undo">التراجع عن التغيير</string>
+    <string name="meta_editor_section_info">معلومات</string>
+    <string name="meta_editor_unavailable_multi">غير متاح عند تحديد عدة عناصر</string>
+    <string name="meta_editor_field_title">العنوان</string>
+    <string name="meta_editor_field_artist">الفنان</string>
+    <string name="meta_editor_field_album_artist">فنان الألبوم</string>
+    <string name="meta_editor_field_album">الألبوم</string>
+    <string name="meta_editor_field_genre">النوع</string>
+    <string name="meta_editor_field_year">السنة</string>
+    <string name="meta_editor_field_disc">رقم القرص</string>
+    <string name="meta_editor_field_track">رقم المقطع</string>
+    <string name="meta_editor_field_composer">الملحّن</string>
+    <string name="meta_editor_field_comment">تعليق</string>
+    <string name="meta_editor_reading_file">جارٍ قراءة الملف…</string>
+    <string name="meta_editor_multiple_values">قيم متعددة</string>
+    <string name="meta_editor_section_file">الملف</string>
+    <string name="meta_editor_field_filename">اسم الملف</string>
+    <string name="meta_editor_filename_follows_title">يتبع العنوان (مطابق في البداية)</string>
+    <string name="meta_editor_filename_free">اسم حر</string>
+    <string name="meta_editor_section_folder">المجلد</string>
+    <string name="meta_editor_current_folder">الحالي: %1$s</string>
+    <string name="meta_editor_folder_keep">عدم النقل</string>
+    <string name="meta_editor_folder_choose">اختيار</string>
+    <string name="meta_editor_folder_artist_album">الفنان / الألبوم</string>
+    <string name="meta_editor_subfolders">مجلدات فرعية (اختياري)</string>
+    <string name="meta_editor_destination">الوجهة: %1$s</string>
+    <string name="meta_editor_artist_album_hint">ستنتقل كل أغنية إلى Music/&lt;الفنان&gt;/&lt;الألبوم&gt;/ (بحسب قيمها بعد التعديل).</string>
+    <string name="meta_editor_move_restriction">يسمح Android بالنقل فقط إلى: %1$s</string>
+    <string name="meta_editor_discard_title">تجاهل التغييرات؟</string>
+    <string name="meta_editor_discard_text">ستفقد التغييرات غير المحفوظة.</string>
+    <string name="meta_editor_discard_confirm">تجاهل</string>
+    <string name="meta_editor_discard_keep">متابعة التعديل</string>
+
+    <!-- Déroulement de l'enregistrement -->
+    <string name="meta_edit_failed_title">تعذّر التعديل</string>
+    <string name="meta_edit_progress_title">التعديل قيد التنفيذ…</string>
+    <string name="meta_edit_progress_count">%1$d / %2$d</string>
+    <string name="meta_edit_saving">جارٍ الحفظ…</string>
+    <string name="meta_edit_done_title">تم حفظ التعديل</string>
+    <string name="meta_edit_done_with_problems_title">انتهى التعديل مع وجود مشاكل</string>
+    <string name="meta_edit_done_count">تم تعديل %1$d أغنية.</string>
+    <string name="meta_edit_deferred">قيد التشغيل الآن (أو على وشك): سيُطبَّق التعديل تلقائيًا فور انتهاء تشغيل الأغنية:</string>
+    <string name="meta_edit_problems">المشاكل:</string>
+
+    <!-- ── Suppression de fichiers ─────────────────────────────────────── -->
+    <string name="delete_confirm_title">تأكيد الحذف</string>
+    <string name="delete_confirm_one">حذف هذه الأغنية؟</string>
+    <string name="delete_confirm_many">حذف %1$d أغنية؟</string>
+    <string name="delete_confirm_text_one">سيتم حذف الملف الصوتي من هاتفك نهائيًا. لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="delete_confirm_text_many">سيتم حذف الملفات الصوتية من هاتفك نهائيًا. لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="delete_confirm_and_others">و%1$d أخرى…</string>
+    <string name="delete_confirm_android_asks">سيطلب منك Android إذنًا أخيرًا.</string>
+    <string name="delete_failed_title">تعذّر الحذف</string>
+    <string name="delete_progress_title">جارٍ الحذف…</string>
+    <string name="delete_done_with_problems_title">انتهى الحذف مع وجود مشاكل</string>
+    <string name="delete_done_count">تم حذف %1$d أغنية.</string>
+    <string name="delete_problems">المشاكل:</string>
+
+    <string name="song_menu_remove_from_queue">إزالة من قائمة الانتظار</string>
+    <string name="song_menu_remove_from_search_history">إزالة من سجل البحث</string>
+</resources>

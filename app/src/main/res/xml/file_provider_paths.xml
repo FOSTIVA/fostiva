@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Chemins FileProvider
+    ─────────────────────────────────────────────────────────────────────
+    Autorités : ${applicationId}.fileprovider
+
+    FIX #9 — Partage de fichiers audio depuis n'importe quel dossier :
+    L'ancienne version n'exposait que "Music/" dans le stockage externe.
+    Les fichiers audio dans "Downloads/", "Documents/", ou d'autres
+    dossiers ne pouvaient pas être partagés (FileNotFoundException).
+
+    CORRECTION : external-path couvre tout le stockage externe (path=".").
+    Le principe du moindre privilège est maintenu par :
+    - La permission android:grantUriPermissions="true" dans le Manifest
+    - Les URI FileProvider sont temporaires (révoquées à la fin de l'Intent)
+    - L'utilisateur choisit explicitement de partager via le bouton Partager
+    ─────────────────────────────────────────────────────────────────────
+-->
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+        Cache interne de l'application :
+        Artwork temporaire exporté, fichiers M3U générés pour le partage.
+        Correspond à Context.getCacheDir()
+    -->
+    <cache-path
+        name="fostiva_cache"
+        path="." />
+
+    <!--
+        Stockage interne de l'application :
+        speakers.json, presets EQ exportés.
+        Correspond à Context.getFilesDir()
+    -->
+    <files-path
+        name="fostiva_files"
+        path="." />
+
+    <!--
+        Stockage externe de l'application (visible par l'utilisateur) :
+        Playlists M3U exportées dans le dossier Music de l'app.
+        Correspond à Context.getExternalFilesDir(null)
+    -->
+    <external-files-path
+        name="fostiva_external_files"
+        path="." />
+
+    <!--
+        FIX #9 — Stockage externe partagé (tout le stockage) :
+        Couvre Music/, Downloads/, Documents/, et tout autre dossier
+        où l'utilisateur peut avoir des fichiers audio.
+        Correspond à Environment.getExternalStorageDirectory()
+
+        path="." expose tout le stockage externe — les URI sont
+        protégées par FLAG_GRANT_READ_URI_PERMISSION et révoquées
+        automatiquement après le partage.
+    -->
+    <external-path
+        name="fostiva_external_all"
+        path="." />
+
+</paths>

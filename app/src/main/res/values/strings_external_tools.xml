@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Outils externes : lien facultatif vers un site tiers (fichier supprimable avec la fonction, voir ExternalTools.kt) (values). Règles : voir strings_common.xml.
+-->
+<resources>
+    <string name="settings_page_external_tools">External tools</string>
+    <string name="settings_section_external_tools">External tools</string>
+    <string name="settings_external_tools_summary">Optional link to a third-party website</string>
+    <string name="settings_external_tools_intro">An optional shortcut to an independent website. It is off by default.</string>
+    <string name="settings_external_tools_toggle">Show the link</string>
+    <string name="settings_external_tools_toggle_desc">Turning it on asks for your confirmation first. You can turn it off at any time.</string>
+    <string name="settings_external_tools_open">Open the website</string>
+    <string name="settings_external_tools_open_desc">Opens in your browser. Fostiva sends nothing to this website.</string>
+    <string name="settings_external_tools_no_browser">No browser available to open this link.</string>
+    <string name="settings_external_tools_notes_title">Please read</string>
+    <string name="settings_external_tools_note_independent">Fostiva does not host, provide, operate, recommend or endorse this third-party service, and is not affiliated with it or with any platform. The button only opens its website in your browser.</string>
+    <string name="settings_external_tools_note_terms">The service is independent. It has its own terms and privacy policy, which Fostiva does not control.</string>
+    <string name="settings_external_tools_note_responsibility">You are responsible for complying with copyright law and with the terms of the platforms you use. Only copy content you have the right to copy: your own, public domain, content under a licence that allows it, or with the permission of the rights holder. Fostiva does not encourage copying protected content.</string>
+    <string name="settings_external_tools_note_nodata">Fostiva sends nothing to this website: no address, no clipboard content, no identifier.</string>
+    <string name="settings_external_tools_note_removal">This link may be removed at any time and without notice.</string>
+    <string name="settings_external_tools_consent_title">Before you continue</string>
+    <string name="settings_external_tools_consent_check">I have read these notes and I understand that I am responsible for what I do on this website.</string>
+    <string name="settings_external_tools_consent_confirm">Turn on</string>
+</resources>

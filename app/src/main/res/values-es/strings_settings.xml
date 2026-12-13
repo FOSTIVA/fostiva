@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Préférences (espagnol). Voir les règles en tête de strings_common.xml.
+    Pages : principale · Bibliothèque · DJ IA · Personnalisation · Transitions · Apparence · Autorisations ·
+    Tutoriels · FAQ · Confidentialité · Égaliseur. (La page Langue est dans strings_common.xml.)
+-->
+<resources>
+
+    <!-- ── Page principale ─────────────────────────────────────────────── -->
+    <string name="settings_title">Preferencias</string>
+    <string name="settings_section_playback">Reproducción</string>
+    <string name="settings_section_music_ai">Música &amp; inteligencia</string>
+    <string name="settings_section_app">Aplicación</string>
+    <string name="settings_section_help">Ayuda</string>
+    <string name="settings_section_about">Acerca de</string>
+
+    <!-- Titres des sous-pages (aussi utilisés comme titre de la ligne dans la page principale) -->
+    <string name="settings_page_library">Biblioteca</string>
+    <string name="settings_page_dj_ai">DJ</string>
+    <string name="settings_page_personalization">Personalización &amp; estadísticas</string>
+    <string name="settings_page_transitions">Transiciones entre pistas</string>
+    <string name="settings_page_appearance">Apariencia</string>
+    <string name="settings_page_language">Idioma</string>
+    <string name="settings_page_permissions">Permisos</string>
+    <string name="settings_page_tutorials">Tutoriales</string>
+    <string name="settings_page_faq">Preguntas frecuentes</string>
+    <string name="settings_page_privacy">Privacidad</string>
+
+    <!-- Résumés affichés sous chaque ligne de la page principale -->
+    <string name="settings_library_summary_auto_scan">análisis al iniciar</string>
+    <string name="settings_library_summary_manual_scan">análisis manual</string>
+    <plurals name="settings_library_summary_excluded">
+        <item quantity="one">%1$d carpeta excluida</item>
+        <item quantity="other">%1$d carpetas excluidas</item>
+    </plurals>
+    <string name="settings_dj_ai_summary">Cómo funciona, análisis de la biblioteca y diagnóstico</string>
+    <string name="settings_personalization_summary">Restablecer la personalización del DJ</string>
+    <string name="settings_appearance_summary">Tema: %1$s · %2$s</string>
+    <string name="settings_appearance_summary_wallpaper">Tema: %1$s · Fondo de pantalla personalizado · %2$s</string>
+    <string name="settings_permissions_all_granted">Todos los permisos están concedidos</string>
+    <plurals name="settings_permissions_missing">
+        <item quantity="one">%1$d permiso por conceder</item>
+        <item quantity="other">%1$d permisos por conceder</item>
+    </plurals>
+    <string name="settings_tutorials_summary">Volver a ver las introducciones y las guías</string>
+    <string name="settings_faq_summary">Preguntas frecuentes</string>
+    <string name="settings_privacy_summary">Declaración de privacidad</string>
+
+    <!-- À propos -->
+    <string name="settings_about_version">Versión</string>
+    <string name="settings_about_audio_engine">Motor de audio</string>
+    <string name="settings_about_developer">Desarrollador</string>
+    <string name="settings_about_contact">Contacto</string>
+    <string name="settings_about_no_email">No se encontró ninguna aplicación de correo.</string>
+
+    <!-- ── Égaliseur ───────────────────────────────────────────────────── -->
+    <string name="settings_eq_title">Ecualizador</string>
+    <string name="settings_eq_desc">Ajusta con precisión graves, medios y agudos. Se aplica a toda la reproducción, incluido el DJ.</string>
+    <string name="settings_eq_preset">Preajuste</string>
+    <string name="settings_eq_band">Banda %1$d</string>
+
+    <!-- ── Bibliothèque ────────────────────────────────────────────────── -->
+    <string name="settings_library_section_scan">Análisis</string>
+    <string name="settings_library_tracks_in_library">Pistas en la biblioteca</string>
+    <string name="settings_library_tracks_missing">Pistas que faltan</string>
+    <string name="settings_library_last_scan">Último análisis</string>
+    <string name="settings_library_scan_on_start">Analizar al iniciar</string>
+    <string name="settings_library_scan_on_start_desc">Busca pistas nuevas cada vez que se abre Fostiva. Si lo desactivas, aún puedes analizar a mano.</string>
+    <string name="settings_library_changes_pending">Tus cambios (carpetas excluidas, duración mínima) se aplicarán en el próximo análisis.</string>
+    <string name="settings_library_scan_now">Analizar ahora</string>
+    <string name="settings_library_scanning">Analizando…</string>
+    <string name="settings_library_min_duration">Duración mínima</string>
+    <string name="settings_library_min_duration_none">Sin duración mínima</string>
+    <string name="settings_library_min_duration_value">Ignorar las pistas de menos de %1$s segundos</string>
+    <string name="settings_library_min_duration_desc">Omite tonos de llamada, sonidos de notificación y clips muy cortos. Se aplica en el próximo análisis.</string>
+    <string name="settings_library_excluded_folders">Carpetas excluidas</string>
+    <string name="settings_library_excluded_folders_desc">Fostiva explora todo el almacenamiento de tu dispositivo. Excluye aquí las carpetas cuyas pistas no quieres en tu biblioteca (pódcasts, grabaciones, sonidos de juegos…).</string>
+    <string name="settings_library_no_excluded_folder">Ninguna carpeta excluida</string>
+    <string name="settings_library_exclude_folder">Excluir una carpeta</string>
+    <string name="settings_library_restore_folder">Volver a poner esta carpeta en la biblioteca</string>
+    <string name="settings_library_section_deletion">Eliminación de archivos</string>
+    <string name="settings_library_confirm_delete">Confirmar antes de eliminar</string>
+    <string name="settings_library_confirm_delete_desc">Muestra una página de confirmación de Fostiva antes de eliminar pistas de tu teléfono.</string>
+    <string name="settings_library_confirm_delete_note">Android siempre pide su propio permiso para eliminar un archivo, incluso con esta confirmación desactivada.</string>
+    <string name="settings_library_section_formats">Formatos compatibles</string>
+    <string name="settings_library_formats_desc">Los reproduce directamente el motor de audio de Fostiva, sin conversión.</string>
+    <string name="settings_library_formats_music">Música</string>
+    <string name="settings_library_formats_playlists">Listas de reproducción — importación y exportación</string>
+    <string name="settings_library_format_fostiva_pack" translatable="false">Fostiva ZIP pack</string>
+    <string name="settings_library_offline_note" formatted="false">Funciona 100 % sin conexión: no necesitas internet para reproducir tu música.</string>
+
+    <!-- ── DJ IA ───────────────────────────────────────────────────────── -->
+    <!-- ── À propos du DJ (encadré repliable de la page DJ) ─────────────── -->
+    <string name="settings_dj_about_title">¿Cómo funciona el DJ?</string>
+    <string name="settings_dj_about_local_title">Todo se queda en tu teléfono</string>
+    <string name="settings_dj_about_local">El DJ escucha tus canciones y elige la siguiente directamente en tu teléfono. No se envía nada por Internet.</string>
+    <string name="settings_dj_about_models_title">Modelos de IA abiertos, de universidades</string>
+    <string name="settings_dj_about_models">Para describir cada canción (ambiente, ritmo, estilo, instrumentos), el DJ usa pequeños modelos de IA abiertos (redes neuronales) creados por investigadores universitarios, no por empresas: el Music Technology Group de la Universitat Pompeu Fabra, en Barcelona. Se entrenaron una sola vez y después se reutilizan tal cual en tu teléfono. Son mucho más ligeros que las grandes IA generativas, así que su huella ecológica es modesta.</string>
+    <string name="settings_dj_about_decisions_title">Un sistema de decisión creado por Fostiva</string>
+    <string name="settings_dj_about_decisions">Las elecciones en sí provienen de un sistema matemático de recomendación que Fostiva diseñó específicamente para Fostiva: compara canciones, sigue el ambiente de tu sesión, evita repeticiones y aprende poco a poco de lo que escuchas o saltas. No genera ni música ni texto.</string>
+    <string name="settings_dj_section_analysis">Análisis de la biblioteca</string>
+    <string name="settings_dj_status_ready">Listo — disponible desde el botón Aleatorio</string>
+    <string name="settings_dj_status_analyzing">Análisis en curso…</string>
+    <string name="settings_dj_status_waiting_library">Esperando la biblioteca</string>
+    <string name="settings_dj_status_paused">En pausa (se reanudará en segundo plano)</string>
+    <string name="settings_dj_progress">%1$d / %2$d pistas analizadas</string>
+    <string name="settings_dj_progress_indexed"> — %1$d indexadas</string>
+    <string name="settings_dj_threshold">El DJ se activa en cuanto se analizan %1$d pistas (el 70 %% de la biblioteca o 4000 pistas): por debajo de eso, sus elecciones serían de muy baja calidad.</string>
+    <string name="settings_dj_section_tasks">Tareas en segundo plano</string>
+    <string name="settings_dj_task_ai_analysis">Análisis con IA</string>
+    <string name="settings_dj_task_tempo_key">Tempo y tonalidad</string>
+    <string name="settings_dj_force_analysis">Forzar el análisis ahora</string>
+    <string name="settings_dj_status_suspended">Suspendido tras un problema técnico — pulsa «Forzar el análisis ahora» para reintentarlo</string>
+    <string name="settings_dj_progress_skipped"> — %1$d omitidas</string>
+    <string name="settings_dj_section_charging">Análisis durante la carga</string>
+    <string name="settings_dj_charging_title">Analizar durante la carga</string>
+    <string name="settings_dj_charging_desc">Seguir analizando tu biblioteca mientras el teléfono se carga, aunque Fostiva esté cerrada (por ejemplo por la noche). No se muestra nada en pantalla y no gasta batería cuando está desenchufado.</string>
+    <string name="settings_dj_section_diagnostics">Diagnóstico</string>
+    <string name="settings_dj_logs_path">Registros detallados: %1$s</string>
+    <string name="settings_dj_worker_unknown">Desconocido (aún no observado)</string>
+    <string name="settings_dj_worker_never_scheduled">Nunca programada — ninguna tarea registrada en el sistema</string>
+    <string name="settings_dj_worker_enqueued">Esperando a que el sistema la ejecute</string>
+    <string name="settings_dj_worker_running">En ejecución</string>
+    <string name="settings_dj_worker_succeeded">La última ejecución terminó correctamente</string>
+    <string name="settings_dj_worker_failed">La última ejecución FALLÓ — consulta los registros detallados</string>
+    <string name="settings_dj_worker_blocked">Bloqueada, esperando a otra tarea</string>
+    <string name="settings_dj_worker_cancelled">Cancelada</string>
+
+    <!-- ── Personnalisation et statistiques ────────────────────────────── -->
+    <string name="settings_personalization_title">Personalización del DJ</string>
+    <string name="settings_personalization_desc">El DJ se adapta a lo que escuchas con el tiempo. Puedes empezar de cero si lo necesitas.</string>
+    <string name="settings_personalization_reset">Restablecer la personalización</string>
+    <string name="settings_personalization_stats_title">Estadísticas</string>
+    <string name="settings_personalization_stats_desc">Los ajustes de tus estadísticas de escucha aparecerán aquí.</string>
+    <string name="settings_personalization_reset_confirm_title">¿Restablecer la personalización?</string>
+    <string name="settings_personalization_reset_confirm_text">El DJ olvidará lo que ha aprendido sobre tus gustos. Esta acción no se puede deshacer.</string>
+    <string name="settings_personalization_reset_done">La personalización se ha restablecido.</string>
+
+    <!-- ── Transitions entre les morceaux ──────────────────────────────── -->
+    <string name="settings_transitions_mode">Modo de transición</string>
+    <string name="settings_transitions_off_desc">Cada pista suena hasta el final, sin fundido.</string>
+    <string name="settings_transitions_classic_desc">La pista se desvanece y después empieza la siguiente con un fundido de entrada. Simple, ligero y fiable.</string>
+    <string name="settings_transitions_fmix_desc">Mezcla al estilo DJ en modo DJ: tempos acompasados, cambio de graves, salidas con filtro o eco. En el resto, un fundido clásico. No tiene efecto al transmitir a un altavoz de red.</string>
+    <string name="settings_transitions_fmix_unavailable">F-Mix no está disponible: %1$s</string>
+    <string name="settings_transitions_fmix_retry">Toca “F-Mix” para intentarlo de nuevo.</string>
+    <string name="settings_transitions_intensity">Intensidad de F-Mix</string>
+    <string name="settings_transitions_gentle_desc">Mezclas cortas y cuidadosas: poco estiramiento del tempo, fundidos cortos ante la menor duda.</string>
+    <string name="settings_transitions_normal_desc">Mezclas de 4 a 16 tiempos: cambio de graves, salida con filtro o eco, corte en la frase.</string>
+    <string name="settings_transitions_bold_desc">Mezclas largas (hasta 32 tiempos) con solapamiento amplio y “graves sostenidos” cuando las tonalidades coinciden.</string>
+
+    <!-- ── Apparence ───────────────────────────────────────────────────── -->
+    <string name="settings_appearance_theme">Tema</string>
+    <string name="settings_appearance_theme_desc">Elige el aspecto de Fostiva: claro, oscuro o igual que tu dispositivo.</string>
+
+    <!-- Couleurs : palette Fostiva (défaut) ou couleurs du téléphone (Material You) -->
+    <string name="settings_appearance_colors">Colores</string>
+    <string name="settings_appearance_colors_desc">Fostiva usa sus propios colores en todas partes. Puedes dejar que, en su lugar, tomen el control los colores del fondo de pantalla de tu móvil.</string>
+    <string name="settings_appearance_system_colors">Usar los colores del sistema</string>
+    <string name="settings_appearance_system_colors_desc">Los colores se adaptan al fondo de pantalla de tu móvil (Material You). Desactivado: colores propios de Fostiva.</string>
+    <string name="settings_appearance_system_colors_unsupported">Disponible a partir de Android 12. En este dispositivo se usan los colores propios de Fostiva.</string>
+    <string name="settings_appearance_wallpaper">Fondo de pantalla personalizado</string>
+    <string name="settings_appearance_wallpaper_desc">Una imagen de tu teléfono detrás de las páginas Audio, Listas y Preferencias. Sin imagen, Fostiva mantiene su fondo habitual.</string>
+    <string name="settings_appearance_wallpaper_choose">Elegir una imagen</string>
+    <string name="settings_appearance_wallpaper_change">Cambiar imagen</string>
+    <string name="settings_appearance_wallpaper_remove">Quitar</string>
+    <string name="settings_appearance_veil">Velo de legibilidad: %1$d %%</string>
+    <string name="settings_appearance_veil_desc">Cuanto más fuerte es el velo, más fácil resulta leer el texto. Es claro en el tema claro y oscuro en el tema oscuro.</string>
+    <string name="settings_appearance_player_background">Fondo del reproductor y del widget</string>
+    <string name="settings_appearance_player_background_desc">Elige lo que se muestra detrás de la canción actual. Tu fondo de pantalla personalizado sigue visible en las demás páginas, elijas lo que elijas aquí.</string>
+    <string name="settings_appearance_no_wallpaper_note">No hay ningún fondo de pantalla personalizado: se muestra el fondo básico.</string>
+    <string name="settings_appearance_preview">Vista previa con el velo</string>
+    <string name="settings_appearance_no_image">Sin imagen — fondo básico</string>
+
+    <!-- ── Autorisations ───────────────────────────────────────────────── -->
+    <string name="settings_permissions_required">Permisos obligatorios</string>
+    <string name="settings_permissions_audio_title">Acceso a archivos de audio</string>
+    <string name="settings_permissions_audio_desc">Necesario para leer tu biblioteca de música local.</string>
+    <string name="settings_permissions_audio_label">archivos de audio</string>
+    <string name="settings_permissions_optional">Permisos opcionales</string>
+    <string name="settings_permissions_notifications_title">Notificaciones</string>
+    <string name="settings_permissions_notifications_desc">Muestra los controles de reproducción en la barra de estado.</string>
+    <string name="settings_permissions_nearby_title">Dispositivos cercanos</string>
+    <string name="settings_permissions_nearby_title_legacy">Ubicación</string>
+    <string name="settings_permissions_nearby_desc">Descubre altavoces Sonos y DLNA en tu red local.</string>
+    <string name="settings_permissions_nearby_label">dispositivos cercanos / red</string>
+    <string name="settings_permissions_battery_title">Ignorar la optimización de batería</string>
+    <string name="settings_permissions_battery_desc">Recomendado: evita que el sistema interrumpa la música o el análisis en segundo plano.</string>
+    <string name="settings_permissions_battery_label">exención de la optimización de batería</string>
+    <string name="settings_permissions_system_section">Ajustes del sistema</string>
+    <string name="settings_permissions_system_desc">Si Android ya no muestra la ventana de permisos (tras varias negativas), concédelo desde los ajustes de la aplicación.</string>
+    <string name="settings_permissions_system_label">apertura de los ajustes del sistema de la aplicación</string>
+    <string name="settings_permissions_open_settings">Abrir los ajustes de la aplicación</string>
+    <string name="settings_permissions_granted">Concedido</string>
+
+    <!-- ── Tutoriels ───────────────────────────────────────────────────── -->
+    <string name="settings_tutorials_library_title">Biblioteca de tutoriales</string>
+    <string name="settings_tutorials_library_desc">Repite un tutorial cuando quieras. Se añadirán nuevos tutoriales aquí a medida que evolucione la aplicación.</string>
+    <string name="settings_tutorials_replay">Repetir</string>
+
+    <!-- ── FAQ & Confidentialité ───────────────────────────────────────── -->
+    <string name="settings_faq_coming_soon">Aquí aparecerán las respuestas a las preguntas frecuentes.</string>
+    <string name="settings_faq_title">Preguntas frecuentes</string>
+    <string name="settings_faq_fold">Plegar</string>
+    <string name="settings_faq_unfold">Desplegar</string>
+    <string name="settings_privacy_coming_soon">Aquí aparecerá la declaración de privacidad de Fostiva.</string>
+
+    <!-- ── Messages brefs (toasts) des Préférences ─────────────────────── -->
+    <string name="settings_toast_permission_needed_for_analysis">Permite el acceso a los archivos de audio (Preferencias › Permisos) para analizar la biblioteca.</string>
+    <string name="settings_toast_folder_unidentified">No se pudo identificar esta carpeta.</string>
+    <string name="settings_toast_analysis_failed">Error en el análisis: %1$s</string>
+
+    <!-- Ajouts : flou du fond, glissé vers la file, mise à jour depuis Téléchargements -->
+    <string name="settings_appearance_blur">Desenfoque del fondo: %1$d %%</string>
+    <string name="settings_appearance_blur_desc">Desenfoca tu imagen detrás de las páginas. En el mínimo se mantiene nítida.</string>
+    <string name="settings_appearance_blur_unsupported">El desenfoque necesita Android 12 o posterior, así que está desactivado en este teléfono. Tu imagen se mantiene nítida.</string>
+    <string name="settings_appearance_spotlights">Focos</string>
+    <string name="settings_appearance_spotlights_desc">Haces de luz que recorren el fondo cuando una canción no tiene carátula. Desactivados de forma predeterminada: el movimiento puede resultar incómodo para algunas personas.</string>
+</resources>

@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Préférences (grec). Voir les règles en tête de strings_common.xml.
+    Pages : principale · Bibliothèque · DJ IA · Personnalisation · Transitions · Apparence · Autorisations ·
+    Tutoriels · FAQ · Confidentialité · Égaliseur. (La page Langue est dans strings_common.xml.)
+-->
+<resources>
+
+    <!-- ── Page principale ─────────────────────────────────────────────── -->
+    <string name="settings_title">Προτιμήσεις</string>
+    <string name="settings_section_playback">Αναπαραγωγή</string>
+    <string name="settings_section_music_ai">Μουσική &amp; ευφυΐα</string>
+    <string name="settings_section_app">Εφαρμογή</string>
+    <string name="settings_section_help">Βοήθεια</string>
+    <string name="settings_section_about">Σχετικά</string>
+
+    <!-- Titres des sous-pages (aussi utilisés comme titre de la ligne dans la page principale) -->
+    <string name="settings_page_library">Βιβλιοθήκη</string>
+    <string name="settings_page_dj_ai">DJ</string>
+    <string name="settings_page_personalization">Εξατομίκευση &amp; στατιστικά</string>
+    <string name="settings_page_transitions">Μεταβάσεις μεταξύ κομματιών</string>
+    <string name="settings_page_appearance">Εμφάνιση</string>
+    <string name="settings_page_language">Γλώσσα</string>
+    <string name="settings_page_permissions">Άδειες</string>
+    <string name="settings_page_tutorials">Οδηγοί</string>
+    <string name="settings_page_faq">Συχνές ερωτήσεις</string>
+    <string name="settings_page_privacy">Απόρρητο</string>
+
+    <!-- Résumés affichés sous chaque ligne de la page principale -->
+    <string name="settings_library_summary_auto_scan">σάρωση κατά την εκκίνηση</string>
+    <string name="settings_library_summary_manual_scan">χειροκίνητη σάρωση</string>
+    <plurals name="settings_library_summary_excluded">
+        <item quantity="one">%1$d φάκελος εξαιρέθηκε</item>
+        <item quantity="other">%1$d φάκελοι εξαιρέθηκαν</item>
+    </plurals>
+    <string name="settings_dj_ai_summary">Πώς λειτουργεί, ανάλυση βιβλιοθήκης και διαγνωστικά</string>
+    <string name="settings_personalization_summary">Επαναφορά της εξατομίκευσης του DJ</string>
+    <string name="settings_appearance_summary">Θέμα: %1$s · %2$s</string>
+    <string name="settings_appearance_summary_wallpaper">Θέμα: %1$s · Προσαρμοσμένη ταπετσαρία · %2$s</string>
+    <string name="settings_permissions_all_granted">Όλες οι άδειες έχουν παραχωρηθεί</string>
+    <plurals name="settings_permissions_missing">
+        <item quantity="one">%1$d άδεια προς παραχώρηση</item>
+        <item quantity="other">%1$d άδειες προς παραχώρηση</item>
+    </plurals>
+    <string name="settings_tutorials_summary">Δες ξανά τις εισαγωγές και τους οδηγούς</string>
+    <string name="settings_faq_summary">Συχνές ερωτήσεις</string>
+    <string name="settings_privacy_summary">Δήλωση απορρήτου</string>
+
+    <!-- À propos -->
+    <string name="settings_about_version">Έκδοση</string>
+    <string name="settings_about_audio_engine">Μηχανή ήχου</string>
+    <string name="settings_about_developer">Προγραμματιστής</string>
+    <string name="settings_about_contact">Επικοινωνία</string>
+    <string name="settings_about_no_email">Δεν βρέθηκε εφαρμογή email.</string>
+
+    <!-- ── Égaliseur ───────────────────────────────────────────────────── -->
+    <string name="settings_eq_title">Ισοσταθμιστής</string>
+    <string name="settings_eq_desc">Ρύθμισε με ακρίβεια τα μπάσα, τα μεσαία και τα πρίμα. Ισχύει για όλη την αναπαραγωγή, συμπεριλαμβανομένου του DJ.</string>
+    <string name="settings_eq_preset">Προεπιλογή</string>
+    <string name="settings_eq_band">Ζώνη %1$d</string>
+
+    <!-- ── Bibliothèque ────────────────────────────────────────────────── -->
+    <string name="settings_library_section_scan">Σάρωση</string>
+    <string name="settings_library_tracks_in_library">Κομμάτια στη βιβλιοθήκη</string>
+    <string name="settings_library_tracks_missing">Κομμάτια που λείπουν</string>
+    <string name="settings_library_last_scan">Τελευταία σάρωση</string>
+    <string name="settings_library_scan_on_start">Σάρωση κατά την εκκίνηση</string>
+    <string name="settings_library_scan_on_start_desc">Αναζητά νέα κομμάτια κάθε φορά που ανοίγει το Fostiva. Αν το απενεργοποιήσεις, μπορείς να σαρώνεις και χειροκίνητα.</string>
+    <string name="settings_library_changes_pending">Οι αλλαγές σου (εξαιρεμένοι φάκελοι, ελάχιστη διάρκεια) θα εφαρμοστούν στην επόμενη σάρωση.</string>
+    <string name="settings_library_scan_now">Σάρωση τώρα</string>
+    <string name="settings_library_scanning">Σάρωση…</string>
+    <string name="settings_library_min_duration">Ελάχιστη διάρκεια</string>
+    <string name="settings_library_min_duration_none">Χωρίς ελάχιστη διάρκεια</string>
+    <string name="settings_library_min_duration_value">Παράλειψη κομματιών μικρότερων από %1$s δευτερόλεπτα</string>
+    <string name="settings_library_min_duration_desc">Παραλείπει ήχους κλήσης, ήχους ειδοποιήσεων και πολύ σύντομα κλιπ. Εφαρμόζεται στην επόμενη σάρωση.</string>
+    <string name="settings_library_excluded_folders">Εξαιρεμένοι φάκελοι</string>
+    <string name="settings_library_excluded_folders_desc">Το Fostiva εξερευνά όλον τον αποθηκευτικό χώρο της συσκευής σου. Εξαίρεσε εδώ τους φακέλους των οποίων τα κομμάτια δεν θέλεις στη βιβλιοθήκη σου (podcast, ηχογραφήσεις, ήχοι παιχνιδιών…).</string>
+    <string name="settings_library_no_excluded_folder">Κανένας εξαιρεμένος φάκελος</string>
+    <string name="settings_library_exclude_folder">Εξαίρεση φακέλου</string>
+    <string name="settings_library_restore_folder">Επαναφορά αυτού του φακέλου στη βιβλιοθήκη</string>
+    <string name="settings_library_section_deletion">Διαγραφή αρχείων</string>
+    <string name="settings_library_confirm_delete">Επιβεβαίωση πριν από τη διαγραφή</string>
+    <string name="settings_library_confirm_delete_desc">Εμφανίζει μια σελίδα επιβεβαίωσης του Fostiva πριν από τη διαγραφή κομματιών από το κινητό σου.</string>
+    <string name="settings_library_confirm_delete_note">Το Android ζητά πάντα τη δική του άδεια για τη διαγραφή ενός αρχείου, ακόμη και όταν αυτή η επιβεβαίωση είναι απενεργοποιημένη.</string>
+    <string name="settings_library_section_formats">Υποστηριζόμενες μορφές</string>
+    <string name="settings_library_formats_desc">Αναπαράγονται απευθείας από τη μηχανή ήχου του Fostiva, χωρίς μετατροπή.</string>
+    <string name="settings_library_formats_music">Μουσική</string>
+    <string name="settings_library_formats_playlists">Λίστες αναπαραγωγής — εισαγωγή και εξαγωγή</string>
+    <string name="settings_library_format_fostiva_pack" translatable="false">Fostiva ZIP pack</string>
+    <string name="settings_library_offline_note" formatted="false">Λειτουργεί 100% χωρίς σύνδεση: δεν χρειάζεται σύνδεση για να παίξεις τη μουσική σου.</string>
+
+    <!-- ── DJ IA ───────────────────────────────────────────────────────── -->
+    <!-- ── À propos du DJ (encadré repliable de la page DJ) ─────────────── -->
+    <string name="settings_dj_about_title">Πώς λειτουργεί το DJ;</string>
+    <string name="settings_dj_about_local_title">Όλα μένουν στο τηλέφωνό σου</string>
+    <string name="settings_dj_about_local">Το DJ ακούει τα κομμάτια σου και επιλέγει το επόμενο απευθείας στο τηλέφωνό σου. Τίποτα δεν στέλνεται στο διαδίκτυο.</string>
+    <string name="settings_dj_about_models_title">Ανοιχτά μοντέλα AI από πανεπιστήμια</string>
+    <string name="settings_dj_about_models">Για να περιγράψει κάθε κομμάτι (διάθεση, ρυθμός, στυλ, όργανα), το DJ βασίζεται σε μικρά ανοιχτά μοντέλα AI (νευρωνικά δίκτυα) που δημιούργησαν ερευνητές πανεπιστημίου και όχι εταιρείες: το Music Technology Group του Universitat Pompeu Fabra στη Βαρκελώνη. Εκπαιδεύτηκαν μία φορά και στη συνέχεια απλώς επαναχρησιμοποιούνται ως έχουν στο τηλέφωνό σου. Είναι πολύ πιο ελαφριά από τα μεγάλα παραγωγικά μοντέλα AI, οπότε το οικολογικό τους αποτύπωμα είναι μικρό.</string>
+    <string name="settings_dj_about_decisions_title">Ένα σύστημα αποφάσεων από τη Fostiva</string>
+    <string name="settings_dj_about_decisions">Οι ίδιες οι επιλογές προέρχονται από ένα μαθηματικό σύστημα προτάσεων που σχεδίασε η Fostiva ειδικά για το Fostiva: συγκρίνει κομμάτια, ακολουθεί τη διάθεση της ακρόασής σου, αποφεύγει τις επαναλήψεις και μαθαίνει σιγά σιγά από ό,τι ακούς ή προσπερνάς. Δεν παράγει ούτε μουσική ούτε κείμενο.</string>
+    <string name="settings_dj_section_analysis">Ανάλυση βιβλιοθήκης</string>
+    <string name="settings_dj_status_ready">Έτοιμο — διαθέσιμο από το κουμπί «Τυχαία»</string>
+    <string name="settings_dj_status_analyzing">Ανάλυση σε εξέλιξη…</string>
+    <string name="settings_dj_status_waiting_library">Αναμονή για τη βιβλιοθήκη</string>
+    <string name="settings_dj_status_paused">Σε παύση (θα συνεχιστεί στο παρασκήνιο)</string>
+    <string name="settings_dj_progress">%1$d / %2$d κομμάτια αναλύθηκαν</string>
+    <string name="settings_dj_progress_indexed"> — %1$d ευρετηριάστηκαν</string>
+    <string name="settings_dj_threshold">Το DJ ενεργοποιείται μόλις αναλυθούν %1$d κομμάτια (70%% της βιβλιοθήκης ή 4.000 κομμάτια): κάτω από αυτό, οι επιλογές του θα ήταν πολύ χαμηλής ποιότητας.</string>
+    <string name="settings_dj_section_tasks">Εργασίες παρασκηνίου</string>
+    <string name="settings_dj_task_ai_analysis">Ανάλυση AI</string>
+    <string name="settings_dj_task_tempo_key">Ρυθμός και τονικότητα</string>
+    <string name="settings_dj_force_analysis">Εξαναγκασμός ανάλυσης τώρα</string>
+    <string name="settings_dj_status_suspended">Σε παύση μετά από τεχνικό πρόβλημα — πάτα «Εξαναγκασμός ανάλυσης τώρα» για νέα προσπάθεια</string>
+    <string name="settings_dj_progress_skipped"> — %1$d παραλείφθηκαν</string>
+    <string name="settings_dj_section_charging">Ανάλυση κατά τη φόρτιση</string>
+    <string name="settings_dj_charging_title">Ανάλυση κατά τη φόρτιση</string>
+    <string name="settings_dj_charging_desc">Συνέχιση της ανάλυσης της βιβλιοθήκης σας όσο το τηλέφωνο φορτίζει, ακόμη κι όταν το Fostiva είναι κλειστό (π.χ. τη νύχτα). Δεν εμφανίζεται τίποτα στην οθόνη και δεν καταναλώνεται μπαταρία όταν είναι αποσυνδεδεμένο.</string>
+    <string name="settings_dj_section_diagnostics">Διαγνωστικά</string>
+    <string name="settings_dj_logs_path">Αναλυτικά αρχεία καταγραφής: %1$s</string>
+    <string name="settings_dj_worker_unknown">Άγνωστο (δεν έχει παρατηρηθεί ακόμη)</string>
+    <string name="settings_dj_worker_never_scheduled">Δεν προγραμματίστηκε ποτέ — καμία εργασία δεν έχει καταχωριστεί στο σύστημα</string>
+    <string name="settings_dj_worker_enqueued">Αναμονή για εκτέλεση από το σύστημα</string>
+    <string name="settings_dj_worker_running">Σε εκτέλεση</string>
+    <string name="settings_dj_worker_succeeded">Η τελευταία εκτέλεση ολοκληρώθηκε με επιτυχία</string>
+    <string name="settings_dj_worker_failed">Η τελευταία εκτέλεση ΑΠΕΤΥΧΕ — δες τα αναλυτικά αρχεία καταγραφής</string>
+    <string name="settings_dj_worker_blocked">Αποκλεισμένη, αναμένει άλλη εργασία</string>
+    <string name="settings_dj_worker_cancelled">Ακυρώθηκε</string>
+
+    <!-- ── Personnalisation et statistiques ────────────────────────────── -->
+    <string name="settings_personalization_title">Εξατομίκευση του DJ</string>
+    <string name="settings_personalization_desc">Το DJ προσαρμόζεται στη μουσική που ακούς με την πάροδο του χρόνου. Μπορείς να ξεκινήσεις από την αρχή αν χρειαστεί.</string>
+    <string name="settings_personalization_reset">Επαναφορά της εξατομίκευσης</string>
+    <string name="settings_personalization_stats_title">Στατιστικά</string>
+    <string name="settings_personalization_stats_desc">Οι ρυθμίσεις για τα στατιστικά ακρόασής σου θα εμφανιστούν εδώ.</string>
+    <string name="settings_personalization_reset_confirm_title">Επαναφορά της εξατομίκευσης;</string>
+    <string name="settings_personalization_reset_confirm_text">Το DJ θα ξεχάσει ό,τι έχει μάθει για τα γούστα σου. Αυτή η ενέργεια δεν αναιρείται.</string>
+    <string name="settings_personalization_reset_done">Η εξατομίκευση επαναφέρθηκε.</string>
+
+    <!-- ── Transitions entre les morceaux ──────────────────────────────── -->
+    <string name="settings_transitions_mode">Λειτουργία μετάβασης</string>
+    <string name="settings_transitions_off_desc">Κάθε κομμάτι παίζει μέχρι το τέλος, χωρίς σβήσιμο.</string>
+    <string name="settings_transitions_classic_desc">Το κομμάτι σβήνει σταδιακά και μετά ξεκινά το επόμενο με σταδιακή ενίσχυση. Απλό, ελαφρύ και αξιόπιστο.</string>
+    <string name="settings_transitions_fmix_desc">Μίξη στυλ DJ στη λειτουργία DJ: συντονισμένοι ρυθμοί, ανταλλαγή μπάσων, έξοδοι με φίλτρο ή ηχώ. Παντού αλλού, κλασικό σβήσιμο. Δεν έχει καμία επίδραση όταν γίνεται αναμετάδοση σε ηχείο δικτύου.</string>
+    <string name="settings_transitions_fmix_unavailable">Το F-Mix δεν είναι διαθέσιμο: %1$s</string>
+    <string name="settings_transitions_fmix_retry">Πάτησε «F-Mix» για να δοκιμάσεις ξανά.</string>
+    <string name="settings_transitions_intensity">Ένταση του F-Mix</string>
+    <string name="settings_transitions_gentle_desc">Σύντομες, προσεκτικές μίξεις: ελάχιστη διάταση ρυθμού, σύντομα σβησίματα σε κάθε αμφιβολία.</string>
+    <string name="settings_transitions_normal_desc">Μίξεις 4 έως 16 χτύπων: ανταλλαγή μπάσων, έξοδος με φίλτρο ή ηχώ, κοπή στη φράση.</string>
+    <string name="settings_transitions_bold_desc">Μεγάλες μίξεις (έως 32 χτύπους) με εκτεταμένη επικάλυψη και «διατήρηση μπάσων» όταν οι τονικότητες ταιριάζουν.</string>
+
+    <!-- ── Apparence ───────────────────────────────────────────────────── -->
+    <string name="settings_appearance_theme">Θέμα</string>
+    <string name="settings_appearance_theme_desc">Επίλεξε πώς θα φαίνεται το Fostiva: φωτεινό, σκούρο ή ίδιο με τη συσκευή σου.</string>
+
+    <!-- Couleurs : palette Fostiva (défaut) ou couleurs du téléphone (Material You) -->
+    <string name="settings_appearance_colors">Χρώματα</string>
+    <string name="settings_appearance_colors_desc">Το Fostiva χρησιμοποιεί παντού τα δικά του χρώματα. Μπορείς να αφήσεις αντί γι’ αυτό τα χρώματα της ταπετσαρίας του τηλεφώνου σου.</string>
+    <string name="settings_appearance_system_colors">Χρήση χρωμάτων συστήματος</string>
+    <string name="settings_appearance_system_colors_desc">Τα χρώματα προσαρμόζονται στην ταπετσαρία του τηλεφώνου σου (Material You). Απενεργοποιημένο: τα δικά του χρώματα του Fostiva.</string>
+    <string name="settings_appearance_system_colors_unsupported">Διαθέσιμο από το Android 12 και μετά. Σε αυτή τη συσκευή χρησιμοποιούνται τα δικά του χρώματα του Fostiva.</string>
+    <string name="settings_appearance_wallpaper">Προσαρμοσμένη ταπετσαρία</string>
+    <string name="settings_appearance_wallpaper_desc">Μια εικόνα από το κινητό σου πίσω από τις σελίδες Ήχος, Λίστες και Προτιμήσεις. Χωρίς εικόνα, το Fostiva κρατά το συνηθισμένο του φόντο.</string>
+    <string name="settings_appearance_wallpaper_choose">Επιλογή εικόνας</string>
+    <string name="settings_appearance_wallpaper_change">Αλλαγή εικόνας</string>
+    <string name="settings_appearance_wallpaper_remove">Αφαίρεση</string>
+    <string name="settings_appearance_veil">Πέπλο αναγνωσιμότητας: %1$d%%</string>
+    <string name="settings_appearance_veil_desc">Όσο πιο δυνατό είναι το πέπλο, τόσο πιο εύκολα διαβάζεται το κείμενο. Είναι ανοιχτό στο φωτεινό θέμα και σκούρο στο σκούρο θέμα.</string>
+    <string name="settings_appearance_player_background">Φόντο αναπαραγωγέα και widget</string>
+    <string name="settings_appearance_player_background_desc">Επίλεξε τι εμφανίζεται πίσω από το τρέχον τραγούδι. Η προσαρμοσμένη ταπετσαρία σου παραμένει ορατή στις άλλες σελίδες, ό,τι κι αν επιλέξεις εδώ.</string>
+    <string name="settings_appearance_no_wallpaper_note">Δεν έχει επιλεγεί προσαρμοσμένη ταπετσαρία: εμφανίζεται αντί γι’ αυτήν το βασικό φόντο.</string>
+    <string name="settings_appearance_preview">Προεπισκόπηση με το πέπλο</string>
+    <string name="settings_appearance_no_image">Καμία εικόνα — βασικό φόντο</string>
+
+    <!-- ── Autorisations ───────────────────────────────────────────────── -->
+    <string name="settings_permissions_required">Απαιτούμενες άδειες</string>
+    <string name="settings_permissions_audio_title">Πρόσβαση σε αρχεία ήχου</string>
+    <string name="settings_permissions_audio_desc">Απαραίτητη για την ανάγνωση της τοπικής μουσικής σου βιβλιοθήκης.</string>
+    <string name="settings_permissions_audio_label">αρχεία ήχου</string>
+    <string name="settings_permissions_optional">Προαιρετικές άδειες</string>
+    <string name="settings_permissions_notifications_title">Ειδοποιήσεις</string>
+    <string name="settings_permissions_notifications_desc">Εμφανίζει τα χειριστήρια αναπαραγωγής στη γραμμή κατάστασης.</string>
+    <string name="settings_permissions_nearby_title">Συσκευές κοντά</string>
+    <string name="settings_permissions_nearby_title_legacy">Τοποθεσία</string>
+    <string name="settings_permissions_nearby_desc">Εντοπίζει ηχεία Sonos και DLNA στο τοπικό σου δίκτυο.</string>
+    <string name="settings_permissions_nearby_label">συσκευές κοντά / δίκτυο</string>
+    <string name="settings_permissions_battery_title">Παράκαμψη βελτιστοποίησης μπαταρίας</string>
+    <string name="settings_permissions_battery_desc">Συνιστάται: εμποδίζει το σύστημα να διακόψει τη μουσική ή την ανάλυση στο παρασκήνιο.</string>
+    <string name="settings_permissions_battery_label">εξαίρεση από τη βελτιστοποίηση μπαταρίας</string>
+    <string name="settings_permissions_system_section">Ρυθμίσεις συστήματος</string>
+    <string name="settings_permissions_system_desc">Αν το Android δεν εμφανίζει πια το παράθυρο αδειών (μετά από επανειλημμένες απορρίψεις), παραχώρησέ την από τις ρυθμίσεις της εφαρμογής.</string>
+    <string name="settings_permissions_system_label">άνοιγμα των ρυθμίσεων συστήματος της εφαρμογής</string>
+    <string name="settings_permissions_open_settings">Άνοιγμα ρυθμίσεων εφαρμογής</string>
+    <string name="settings_permissions_granted">Παραχωρήθηκε</string>
+
+    <!-- ── Tutoriels ───────────────────────────────────────────────────── -->
+    <string name="settings_tutorials_library_title">Βιβλιοθήκη οδηγών</string>
+    <string name="settings_tutorials_library_desc">Επανάλαβε έναν οδηγό όποτε θέλεις. Νέοι οδηγοί θα προστίθενται εδώ καθώς εξελίσσεται η εφαρμογή.</string>
+    <string name="settings_tutorials_replay">Επανάληψη</string>
+
+    <!-- ── FAQ & Confidentialité ───────────────────────────────────────── -->
+    <string name="settings_faq_coming_soon">Οι απαντήσεις στις συχνές ερωτήσεις θα εμφανιστούν εδώ.</string>
+    <string name="settings_faq_title">Συχνές ερωτήσεις</string>
+    <string name="settings_faq_fold">Σύμπτυξη</string>
+    <string name="settings_faq_unfold">Ανάπτυξη</string>
+    <string name="settings_privacy_coming_soon">Η δήλωση απορρήτου του Fostiva θα εμφανιστεί εδώ.</string>
+
+    <!-- ── Messages brefs (toasts) des Préférences ─────────────────────── -->
+    <string name="settings_toast_permission_needed_for_analysis">Επίτρεψε την πρόσβαση σε αρχεία ήχου (Προτιμήσεις › Άδειες) για να αναλυθεί η βιβλιοθήκη.</string>
+    <string name="settings_toast_folder_unidentified">Δεν ήταν δυνατή η αναγνώριση αυτού του φακέλου.</string>
+    <string name="settings_toast_analysis_failed">Η ανάλυση απέτυχε: %1$s</string>
+
+    <!-- Ajouts : flou du fond, glissé vers la file, mise à jour depuis Téléchargements -->
+    <string name="settings_appearance_blur">Θόλωμα φόντου: %1$d%%</string>
+    <string name="settings_appearance_blur_desc">Θολώνει την εικόνα σου πίσω από τις σελίδες. Στο ελάχιστο παραμένει καθαρή.</string>
+    <string name="settings_appearance_blur_unsupported">Το θόλωμα απαιτεί Android 12 ή νεότερο, γι’ αυτό είναι απενεργοποιημένο σε αυτό το τηλέφωνο. Η εικόνα σου παραμένει καθαρή.</string>
+    <string name="settings_appearance_spotlights">Προβολείς</string>
+    <string name="settings_appearance_spotlights_desc">Δέσμες φωτός που σαρώνουν το φόντο όταν ένα τραγούδι δεν έχει εξώφυλλο. Απενεργοποιημένοι από προεπιλογή, καθώς η κίνηση μπορεί να ενοχλεί μερικούς ανθρώπους.</string>
+</resources>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Playlists (anglais) : liste, détail, sélecteur, export / import. Règles : voir strings_common.xml. -->
+<resources>
+
+    <!-- ── Écran Playlists ─────────────────────────────────────────────── -->
+    <string name="playlists_share_cd">Share the playlist</string>
+    <string name="playlists_import">Import a playlist</string>
+    <string name="playlists_create_from_folder">Create from a folder</string>
+    <string name="playlists_new">New playlist</string>
+    <string name="playlists_error">Error: %1$s</string>
+    <string name="playlists_empty_title">No playlist</string>
+    <string name="playlists_empty_text">Create your first playlist with the + button.</string>
+    <string name="playlists_copy_name">%1$s (copy)</string>
+    <string name="playlists_dialog_new_title">New playlist</string>
+    <string name="playlists_dialog_name_label">Playlist name</string>
+    <string name="playlists_dialog_new_name_label">New name</string>
+    <string name="playlists_dialog_copy_name_label">Copy name</string>
+    <string name="playlists_dialog_create">Create</string>
+
+    <!-- ── Carte et détail ─────────────────────────────────────────────── -->
+    <string name="playlist_card_export_share">Export / share…</string>
+    <string name="playlist_card_share_fostiva">Share with Fostiva</string>
+    <string name="playlist_card_duplicate">Duplicate</string>
+    <string name="playlist_detail_shuffle">Shuffle</string>
+    <string name="playlist_detail_summary">%1$s · %2$s</string>
+
+    <!-- ── Sélecteur « Ajouter à une playlist » ────────────────────────── -->
+    <string name="playlist_picker_cd">Playlist picker</string>
+    <string name="playlist_picker_title">Add to a playlist</string>
+    <string name="playlist_picker_tracks">%1$d tracks</string>
+    <string name="playlist_picker_new">New playlist</string>
+    <string name="playlist_picker_add_count">Add (%1$d)</string>
+    <string name="playlist_picker_create_and_add">Create and add</string>
+
+    <!-- ── Export ──────────────────────────────────────────────────────── -->
+    <string name="playlist_export_title">Export “%1$s”</string>
+    <string name="playlist_export_pack">Full pack (.zip)</string>
+    <string name="playlist_export_pack_desc">Playlist + music. Perfect for sharing with someone who does not have the tracks.</string>
+    <string name="playlist_export_m3u8">M3U8 list (.m3u8)</string>
+    <string name="playlist_export_m3u8_desc">Very light, no music, accents and non-Latin alphabets preserved. The tracks must already be on the device that imports it.</string>
+    <string name="playlist_export_xspf">XSPF list (.xspf)</string>
+    <string name="playlist_export_xspf_desc">No music. XML with title, artist, album and duration: for VLC, Strawberry, Clementine…</string>
+    <string name="playlist_export_pls">PLS list (.pls)</string>
+    <string name="playlist_export_pls_desc">No music. Very widespread format (Winamp, network players).</string>
+    <string name="playlist_export_destination_save">Save</string>
+    <string name="playlist_export_destination_share">Share</string>
+
+    <!-- ── Import / progression ────────────────────────────────────────── -->
+    <string name="playlist_port_progress">%1$s (%2$d/%3$d)</string>
+    <string name="playlist_port_open">Open the playlist</string>
+    <string name="playlist_import_title">Import a playlist?</string>
+    <string name="playlist_import_text">“%1$s” is about to be read by Fostiva. If it is a pack, its tracks will be copied into Music/Fostiva/Received.</string>
+    <string name="playlist_import_unnamed">this file</string>
+
+    <!-- Ajouts : réorganisation des playlists par glisser-déposer -->
+    <string name="playlist_reorder_handle_cd">Drag to reorder</string>
+    <string name="playlist_reorder_needs_order">To reorder tracks, choose the “%1$s” sort.</string>
+</resources>

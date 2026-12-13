@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Diffusion vers les enceintes (espagnol) : panneau Cast, groupes Sonos, entrée Aux. Règles : voir strings_common.xml. -->
+<resources>
+
+    <string name="cast_section_network_outputs">Salidas de red</string>
+    <string name="cast_audio_output">Salida de audio</string>
+    <string name="cast_refresh">Actualizar</string>
+    <string name="cast_wifi_speakers">Altavoces Wi-Fi</string>
+    <string name="cast_searching">Buscando…</string>
+    <string name="cast_no_speaker_found">No se encontró ningún altavoz.\nComprueba que estás en la misma red Wi-Fi\ny toca Actualizar.</string>
+    <string name="cast_sonos_groups">Grupos Sonos</string>
+    <string name="cast_sonos_ports_line_in">Sonos Ports · Entrada de línea</string>
+    <string name="cast_create_group">Crear un grupo</string>
+    <string name="cast_line_in_title">Entrada de línea · %1$s</string>
+    <string name="cast_line_in_explanation">El Port “%1$s” se convierte en la fuente del grupo: los altavoces marcados se unen a él. Ningún altavoz marcado = el Port suena solo.</string>
+    <string name="cast_line_in_play">Reproducir la entrada de línea</string>
+    <string name="cast_line_in_playing">La entrada de línea se está reproduciendo</string>
+    <string name="cast_line_in_source_tap">Port · Fuente de audio (entrada de línea) — toca para elegir los altavoces</string>
+    <string name="cast_line_in_source">Port · Fuente de audio (entrada de línea)</string>
+    <string name="cast_phone">Teléfono</string>
+    <string name="cast_active_output">Salida activa</string>
+    <string name="cast_local_playback">Reproducción local</string>
+    <string name="cast_in_group_hint">Sonos · En un grupo (elegirlo solo lo saca del grupo)</string>
+    <string name="cast_port_line_output">Port · salida de línea</string>
+    <string name="cast_group_title">Grupo Sonos · %1$d altavoces</string>
+    <string name="cast_group_hide_speakers">Ocultar los altavoces</string>
+    <string name="cast_group_adjust_speakers">Ajustar cada altavoz</string>
+    <string name="cast_group_edit">Editar el grupo</string>
+    <string name="cast_group_volume">Volumen del grupo</string>
+    <string name="cast_coordinator_suffix"> · coordinador</string>
+    <string name="cast_in_group_suffix"> · En un grupo</string>
+    <string name="cast_volume_toast">%1$s · %2$d %%</string>
+
+    <!-- ── Éditeur de groupe ───────────────────────────────────────────── -->
+    <string name="cast_editor_cd">Editor de grupos</string>
+    <string name="cast_editor_title_create">Crear un grupo</string>
+    <string name="cast_editor_title_edit">Editar el grupo</string>
+    <string name="cast_editor_button_create">Crear el grupo</string>
+    <string name="cast_editor_button_update">Actualizar</string>
+    <string name="cast_editor_volume">Volumen del grupo</string>
+    <string name="cast_editor_volume_will_apply">Este volumen se aplicará al grupo.</string>
+    <string name="cast_editor_volume_kept">Los volúmenes actuales se mantienen mientras no toques el control deslizante.</string>
+    <string name="cast_editor_dissolve">Disolver el grupo</string>
+    <string name="cast_editor_coordinator">Coordinador del grupo</string>
+    <string name="cast_editor_will_leave_group">Saldrá de su grupo actual</string>
+    <string name="cast_editor_selected_cd">Seleccionado</string>
+
+</resources>

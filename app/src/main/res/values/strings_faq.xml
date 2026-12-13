@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — FAQ (anglais). Règles générales : voir strings_common.xml.
+    Page : Préférences › FAQ. Liste, ordre et priorités : ui/settings/faq/FaqContent.kt.
+    COMMENT AJOUTER DES QUESTIONS (voir aussi l'en-tête de ui/settings/faq/FaqContent.kt) :
+      1. choisir un identifiant court et unique (ex. `sleep_timer`) ;
+      2. ajouter dans CHAQUE langue les deux chaînes `faq_<id>_q` (question) et `faq_<id>_a` (réponse), MÊMES clés partout ;
+      3. ajouter UNE ligne dans FaqContent.entries avec le numéro de priorité (le plus petit s'affiche en premier).
+    RÈGLES D'ÉCRITURE : question courte comme la poserait l'utilisateur ; réponse de 2 à 4 phrases simples ; ton chaleureux, pour tous
+    les âges, tutoiement (ou équivalent) ; réglages nommés EXACTEMENT comme dans l'application dans cette langue (chemin avec « › ») ;
+    rien d'affirmé qui ne soit vérifié dans l'application, pas de chiffres susceptibles de changer ; apostrophe ’, « & » → &amp;.
+    Ne pas traduire : Fostiva, F-Mix, M3U8, XSPF, PLS, NFC, Wi-Fi, Sonos, DLNA.
+-->
+<resources>
+
+    <!-- ── Interface de la page ─────────────────────────────────────────── -->
+    <string name="settings_faq_search_hint">Search a question…</string>
+    <string name="settings_faq_no_result_title">No question found</string>
+    <string name="settings_faq_no_result_text">Try other words, or clear the search to see all questions.</string>
+
+    <!-- ── Questions / réponses (une paire par identifiant, dans l'ordre du catalogue) ── -->
+    <string name="faq_offline_q">Does Fostiva need an Internet connection?</string>
+    <string name="faq_offline_a">No. Fostiva plays the music files stored on your phone, so you can listen anywhere, even without a network. The DJ also works entirely on your phone: nothing is sent over the Internet. A connection is only used if you yourself choose to open a link in your browser.</string>
+
+    <string name="faq_library_missing_q">Some of my tracks do not show up. What can I do?</string>
+    <string name="faq_library_missing_a">First check that Fostiva may access your audio files (Preferences › Permissions › Access to audio files). Then open Preferences › Library and tap “Scan now”. If a track is still missing, check that its folder is not in “Excluded folders” and that it is not shorter than the “Minimum length”.</string>
+
+    <string name="faq_exclude_folders_q">How do I keep podcasts or recordings out of my library?</string>
+    <string name="faq_exclude_folders_a">Go to Preferences › Library › “Excluded folders” and pick the folders you do not want (podcasts, voice recordings, game sounds…). Their tracks disappear from your library at the next scan, and you can put a folder back at any time. You can also set a “Minimum length” to skip ringtones and very short clips.</string>
+
+    <string name="faq_dj_q">What is the DJ and why is it not available yet?</string>
+    <string name="faq_dj_a">The DJ chooses what plays next by analyzing your tracks directly on your phone. It turns on once enough of your library has been analyzed; the progress is shown in Preferences › DJ. When it is ready, tap the Shuffle button to use it.</string>
+
+    <string name="faq_transitions_q">How do I change the way tracks blend into each other?</string>
+    <string name="faq_transitions_a">Open Preferences › Transitions between tracks. You can choose no transition, a classic fade (the track fades out, then the next one fades in) or F-Mix, a DJ-style mix available in DJ mode. F-Mix does not apply when you play on a network speaker.</string>
+
+    <string name="faq_equalizer_q">Where can I adjust bass and treble?</string>
+    <string name="faq_equalizer_a">The Equalizer is right at the top of Preferences, in the Playback section. Pick a preset or fine-tune each band yourself; the settings apply to all your music, including the DJ.</string>
+
+    <string name="faq_background_stop_q">Why does the music stop, or the controls disappear, when my screen is off?</string>
+    <string name="faq_background_stop_a">Some phones stop apps running in the background to save battery. In Preferences › Permissions, allow Notifications (to show the playback controls) and turn on “Ignore battery optimization”, which stops the system from interrupting your music.</string>
+
+    <string name="faq_playlists_transfer_q">Can I move a playlist to another phone or share it?</string>
+    <string name="faq_playlists_transfer_a">Yes. On the Playlists page, tap “Export / share…” on a playlist. A full pack (.zip) includes the music, so it works even for someone who does not have the tracks; the lighter lists (M3U8, XSPF, PLS) contain no music. To bring a playlist in, use “Import a playlist”.</string>
+
+    <string name="faq_cast_q">How do I play my music on a Sonos or DLNA speaker?</string>
+    <string name="faq_cast_a">Connect your phone to the same Wi-Fi network as the speaker, then open the Audio output panel and pick your speaker in the “Wi-Fi speakers” list (tap Refresh if it does not appear). If nothing shows up, check that the “Nearby devices” permission is granted in Preferences › Permissions.</string>
+
+    <string name="faq_share_q">How can I share music with a friend?</string>
+    <string name="faq_share_a">Open “Share music”, choose what you want to send, and let your friend scan the code with their phone’s camera or bring the two phones close together (NFC). No Internet connection is needed. You can even send the Fostiva app itself to a friend who does not have it yet.</string>
+
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Partage hors ligne par navigateur « Sans Fostiva » (Deutsch) : choix du mode, QR codes des titres, page web servie au récepteur. Règles : voir strings_common.xml. -->
+<resources>
+
+    <string name="share_hub_receive_text_v2">Die andere Person startet das Teilen. Wenn ihr beide Fostiva habt, scanne ihren Code mit der Kamera deines Handys oder haltet die beiden Handys aneinander (NFC): Fostiva öffnet sich von selbst. Hast du Fostiva nicht, kann sie „Ohne Fostiva“ wählen: Du scannst nur zwei Codes und lädst in deinem Browser herunter.</string>
+    <string name="share_mode_title">Wie bekommt die andere Person die Songs?</string>
+    <string name="share_mode_fostiva_title">Mit Fostiva auf beiden Handys</string>
+    <string name="share_mode_fostiva_desc">Am einfachsten und vollständigsten: Dateien werden geprüft und verschlüsselt, und die Analysen werden mitgeschickt.</string>
+    <string name="share_mode_web_title">Ohne Fostiva / ohne Internet</string>
+    <string name="share_mode_web_desc">Die andere Person braucht nur eine Kamera und einen Webbrowser. Keine App und kein Internet nötig.</string>
+    <string name="share_mode_web_notice">In diesem Modus werden die Songs als einfache Dateien gesendet: keine Verschlüsselung außer dem Passwort des vorübergehenden WLANs, keine Analysen und keine Duplikatprüfung. Nur Personen, die diesem vorübergehenden WLAN beitreten (von den Codes angezeigt), können sie herunterladen.</string>
+    <string name="share_web_qr_title">Songs teilen</string>
+    <string name="share_web_qr_step2_title">2. Songs herunterladen</string>
+    <string name="share_web_qr_step2_desc">Sobald dein Freund mit dem WLAN verbunden ist, scannt er diesen zweiten Code: Sein Browser öffnet die Liste der Songs zum Herunterladen.</string>
+    <string name="share_web_qr_downloaded">Empfangen: %1$s</string>
+    <string name="share_web_page_title">Mit Fostiva geteilte Songs</string>
+    <string name="share_web_page_intro">%1$s · %2$s, bereit zum Herunterladen. Tippe auf einen Song oder lade alles auf einmal herunter.</string>
+    <string name="share_web_page_download">Herunterladen</string>
+    <string name="share_web_page_download_all">Alle herunterladen (ZIP)</string>
+    <string name="share_web_page_zip_hint">Die ZIP-Datei zeigt keinen Fortschrittsbalken: Lass diese Seite offen, bis der Download fertig ist.</string>
+    <string name="share_web_page_footer">Von einem Handy mit Fostiva geteilt. Diese Seite funktioniert ohne Internet.</string>
+
+</resources>

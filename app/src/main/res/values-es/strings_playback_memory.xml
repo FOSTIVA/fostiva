@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Reprise de la lecture (Préférences) et réglages de la page Audio. Langue : values-es.
+    Règles des traducteurs : voir strings_common.xml (marqueurs %1$s conservés, apostrophe = ’ ou \', « & » = &amp;).
+-->
+<resources>
+
+    <string name="settings_page_playback_memory">Reanudar la reproducción</string>
+    <string name="settings_memory_summary">Modo: %1$s · Última pista: %2$s</string>
+    <string name="settings_memory_on">Activado</string>
+    <string name="settings_memory_off">Desactivado</string>
+    <string name="settings_memory_section_mode">Modo de escucha</string>
+    <string name="settings_memory_mode_title">Recordar mi modo de escucha</string>
+    <string name="settings_memory_mode_desc">El modo Lineal, Aleatorio o DJ se recupera al volver a abrir Fostiva. La repetición nunca se recuerda.</string>
+    <string name="settings_memory_section_song">Última pista</string>
+    <string name="settings_memory_song_title">Recordar la última pista</string>
+    <string name="settings_memory_song_desc">Pulsa ▶ en el widget o en la página de reproducción para retomar la última pista justo donde la dejaste.</string>
+    <string name="settings_memory_play_rule">Si no hay nada guardado (o esta opción está desactivada), ▶ reproduce un favorito al azar o, si no, una pista al azar de tu biblioteca. La pista guardada solo influye en el DJ cuando pulsas ▶, así que siempre puedes empezar con otro ambiente.</string>
+    <string name="settings_appearance_audio_page">Página Audio</string>
+    <string name="settings_appearance_genres_collapse">Contraer los géneros automáticamente</string>
+    <string name="settings_appearance_genres_collapse_desc">Solo un género permanece abierto a la vez, y todos se cierran al salir de la pestaña Géneros.</string>
+    <string name="settings_appearance_remember_sorts">Recordar el orden</string>
+    <string name="settings_appearance_remember_sorts_desc">Mantiene el orden de cada pestaña de Audio la próxima vez que abras Fostiva. Si está desactivado, cada pestaña empieza de A → Z.</string>
+    <string name="settings_transitions_fmix_fallback">Se conserva tu elección de F-Mix. Mientras tanto, se usa el fundido clásico.</string>
+
+</resources>

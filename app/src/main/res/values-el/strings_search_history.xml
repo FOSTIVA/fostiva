@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Historique de recherche de la page Audio (liste + réglages Préférences › Apparence › Page Audio) (values-el). Règles : voir strings_common.xml.
+-->
+<resources>
+    <string name="search_history_empty_title">Καμία πρόσφατη αναζήτηση</string>
+    <string name="search_history_empty_hint">Τα τραγούδια, οι καλλιτέχνες, τα άλμπουμ και τα είδη στα οποία οδηγούν οι αναζητήσεις σας θα εμφανίζονται εδώ.</string>
+    <string name="search_history_genre_subtitle">Είδος · %1$s</string>
+    <string name="search_history_toast_added">Προστέθηκε στην ουρά</string>
+    <string name="settings_appearance_search_history">Ιστορικό αναζήτησης</string>
+    <string name="settings_appearance_search_history_desc">Εμφανίζει τις τελευταίες 30 επιτυχημένες αναζητήσεις σας όταν η γραμμή αναζήτησης είναι κενή. Μια αναζήτηση μετράει όταν οδηγεί στην αναπαραγωγή ενός τραγουδιού ή ενός είδους, στην προσθήκη του στην ουρά ή στο άνοιγμα ενός καλλιτέχνη ή άλμπουμ. Όλα μένουν σε αυτή τη συσκευή.</string>
+    <string name="settings_appearance_search_history_clear">Διαγραφή ιστορικού αναζήτησης</string>
+    <string name="settings_appearance_search_history_clear_title">Διαγραφή του ιστορικού αναζήτησης;</string>
+    <string name="settings_appearance_search_history_clear_body">Οι πρόσφατες αναζητήσεις που εμφανίζονται στη σελίδα Ήχος θα αφαιρεθούν. Η μουσική σας δεν επηρεάζεται.</string>
+    <string name="settings_appearance_search_history_clear_confirm">Διαγραφή</string>
+    <string name="settings_toast_search_history_cleared">Το ιστορικό αναζήτησης διαγράφηκε</string>
+    <string name="search_history_remove_cd">Αφαίρεση του %1$s από το ιστορικό αναζήτησης</string>
+</resources>

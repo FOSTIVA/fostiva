@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Règles de sauvegarde Android (API < 31)
+    ─────────────────────────────────────────────────────────────────────
+    Définit ce qui serait sauvegardé par Android (cache exclu ; base Room et préférences incluses).
+    NOTE : la sauvegarde automatique est désactivée dans le manifeste (allowBackup) : ces règles ne
+    s'appliquent donc qu'en cas de réactivation volontaire. Plus aucun jeton ni secret n'existe dans
+    l'application (Sonos Cloud a été supprimé).
+    ─────────────────────────────────────────────────────────────────────
+-->
+<full-backup-content>
+
+    <!-- Exclure le cache (artwork, fichiers temporaires) -->
+
+    <!-- Inclure explicitement la DB Room (données utilisateur précieuses) -->
+    <include domain="database" path="fostiva_database.db" />
+
+    <!-- Inclure les préférences utilisateur non-sensibles -->
+    <include domain="sharedpref" path="fostiva_user_prefs.xml" />
+
+</full-backup-content>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Notifications, widget, Android Auto, messages brefs du DJ IA (grec). Règles : voir strings_common.xml. -->
+<resources>
+
+    <!-- ── Canaux de notification ──────────────────────────────────────── -->
+    <string name="notification_channel_analysis_name">Ανάλυση βιβλιοθήκης</string>
+    <string name="notification_channel_analysis_desc">Πρόοδος της εξερεύνησης και ανάλυσης των κομματιών σου.</string>
+    <string name="notification_channel_dj_ai_name">DJ</string>
+    <string name="notification_channel_dj_ai_desc">Διαθεσιμότητα του DJ.</string>
+
+    <!-- ── Notification de lecture et annonces DJ IA ───────────────────── -->
+    <string name="notification_playback_idle_title" translatable="false">Fostiva</string>
+    <string name="notification_playback_idle_text">Έτοιμο για αναπαραγωγή</string>
+    <string name="notification_dj_title">Fostiva - DJ</string>
+    <string name="notification_dj_ready_title">Το DJ είναι έτοιμο</string>
+    <string name="notification_dj_ready_text">Πάτησε Τυχαία για να το ενεργοποιήσεις: θα αναλάβει αυτόματα.</string>
+    <string name="notification_shuffle_ready_title">Διαθέσιμη η Έξυπνη τυχαία αναπαραγωγή ✨</string>
+    <string name="notification_shuffle_ready_text">Η ανάλυση του DJ είναι έτοιμη. Ενεργοποίησε την Έξυπνη τυχαία αναπαραγωγή στον αναπαραγωγέα.</string>
+
+    <!-- ── Messages brefs du DJ IA ─────────────────────────────────────── -->
+    <string name="toast_dj_ready">Το DJ είναι έτοιμο — μετάβαση σε εξέλιξη</string>
+    <string name="toast_dj_activated">DJ ενεργό</string>
+
+    <!-- ── Widget écran d'accueil ──────────────────────────────────────── -->
+    <string name="widget_label">Fostiva — Αναπαραγωγέας</string>
+    <string name="widget_no_track">Πάτησε για να ανοίξεις το Fostiva</string>
+    <string name="widget_preview_title">Τίτλος κομματιού</string>
+    <string name="widget_preview_subtitle">Καλλιτέχνης • Άλμπουμ</string>
+
+    <!-- ── Descriptions d'accessibilité du widget ──────────────────────── -->
+    <string name="cd_artwork">Εξώφυλλο άλμπουμ</string>
+    <string name="cd_play">Αναπαραγωγή</string>
+    <string name="cd_pause">Παύση</string>
+    <string name="cd_skip_next">Επόμενο κομμάτι</string>
+    <string name="cd_skip_previous">Προηγούμενο κομμάτι</string>
+
+    <!-- ── Android Auto ────────────────────────────────────────────────── -->
+    <string name="auto_root_recent">Πρόσφατα</string>
+    <string name="auto_root_playlists">Λίστες</string>
+    <string name="auto_root_artists">Καλλιτέχνες</string>
+    <string name="auto_root_albums">Άλμπουμ</string>
+
+    <string name="notification_channel_fmix_name">Πληροφορίες F-Mix</string>
+    <string name="notification_fmix_paused_title">Το F-Mix τέθηκε σε παύση</string>
+</resources>

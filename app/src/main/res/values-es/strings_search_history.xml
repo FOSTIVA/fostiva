@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Historique de recherche de la page Audio (liste + réglages Préférences › Apparence › Page Audio) (values-es). Règles : voir strings_common.xml.
+-->
+<resources>
+    <string name="search_history_empty_title">Sin búsquedas recientes</string>
+    <string name="search_history_empty_hint">Aquí aparecerán las canciones, artistas, álbumes y géneros a los que lleguen tus búsquedas.</string>
+    <string name="search_history_genre_subtitle">Género · %1$s</string>
+    <string name="search_history_toast_added">Añadido a la cola</string>
+    <string name="settings_appearance_search_history">Historial de búsqueda</string>
+    <string name="settings_appearance_search_history_desc">Muestra tus últimas 30 búsquedas con resultado cuando la barra de búsqueda está vacía. Una búsqueda cuenta cuando lleva a reproducir una canción o un género, a añadirlo a la cola o a abrir un artista o un álbum. Todo se queda en este dispositivo.</string>
+    <string name="settings_appearance_search_history_clear">Borrar el historial de búsqueda</string>
+    <string name="settings_appearance_search_history_clear_title">¿Borrar el historial de búsqueda?</string>
+    <string name="settings_appearance_search_history_clear_body">Se eliminarán las búsquedas recientes que se muestran en la página Audio. Tu música no se verá afectada.</string>
+    <string name="settings_appearance_search_history_clear_confirm">Borrar</string>
+    <string name="settings_toast_search_history_cleared">Historial de búsqueda borrado</string>
+    <string name="search_history_remove_cd">Quitar %1$s del historial de búsqueda</string>
+</resources>

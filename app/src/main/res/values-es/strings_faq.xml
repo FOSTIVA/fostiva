@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — FAQ (espagnol). Règles générales : voir strings_common.xml.
+    Page : Préférences › FAQ. Liste, ordre et priorités : ui/settings/faq/FaqContent.kt.
+-->
+<resources>
+
+    <!-- ── Interface de la page ─────────────────────────────────────────── -->
+    <string name="settings_faq_search_hint">Buscar una pregunta…</string>
+    <string name="settings_faq_no_result_title">No se encontró ninguna pregunta</string>
+    <string name="settings_faq_no_result_text">Prueba con otras palabras o borra la búsqueda para ver todas las preguntas.</string>
+
+    <!-- ── Questions / réponses (une paire par identifiant, dans l'ordre du catalogue) ── -->
+    <string name="faq_offline_q">¿Fostiva necesita conexión a Internet?</string>
+    <string name="faq_offline_a">No. Fostiva reproduce los archivos de música que están en tu teléfono, así que puedes escucharlos en cualquier lugar, incluso sin red. El DJ también funciona por completo en tu teléfono: no se envía nada por Internet. Solo se usa una conexión si tú mismo decides abrir un enlace en tu navegador.</string>
+
+    <string name="faq_library_missing_q">Algunas de mis pistas no aparecen. ¿Qué puedo hacer?</string>
+    <string name="faq_library_missing_a">Primero comprueba que Fostiva puede acceder a tus archivos de audio (Preferencias › Permisos › Acceso a archivos de audio). Después abre Preferencias › Biblioteca y toca «Analizar ahora». Si aún falta alguna pista, revisa que su carpeta no esté en «Carpetas excluidas» y que no sea más corta que la «Duración mínima».</string>
+
+    <string name="faq_exclude_folders_q">¿Cómo evito que mis pódcast o grabaciones aparezcan en mi biblioteca?</string>
+    <string name="faq_exclude_folders_a">Ve a Preferencias › Biblioteca › «Carpetas excluidas» y elige las carpetas que no quieres (pódcast, notas de voz, sonidos de juegos…). Sus pistas desaparecen de tu biblioteca en el siguiente análisis, y puedes volver a incluir una carpeta cuando quieras. También puedes definir una «Duración mínima» para ignorar tonos de llamada y fragmentos muy cortos.</string>
+
+    <string name="faq_dj_q">¿Qué es el DJ y por qué todavía no está disponible?</string>
+    <string name="faq_dj_a">El DJ elige qué suena a continuación analizando tus pistas directamente en tu teléfono. Se activa en cuanto se ha analizado una parte suficiente de tu biblioteca; el progreso aparece en Preferencias › DJ. Cuando esté listo, toca el botón Aleatorio para usarlo.</string>
+
+    <string name="faq_transitions_q">¿Cómo cambio la forma en que se enlazan las pistas?</string>
+    <string name="faq_transitions_a">Abre Preferencias › Transiciones entre pistas. Puedes elegir ninguna transición, un fundido clásico (la pista baja y después sube la siguiente) o F-Mix, una mezcla al estilo DJ disponible en el modo DJ. F-Mix no se aplica cuando reproduces en un altavoz de la red.</string>
+
+    <string name="faq_equalizer_q">¿Dónde ajusto los graves y los agudos?</string>
+    <string name="faq_equalizer_a">El Ecualizador está arriba del todo en Preferencias, en la sección Reproducción. Elige un preajuste o ajusta tú mismo cada banda; los ajustes se aplican a toda tu música, incluido el DJ.</string>
+
+    <string name="faq_background_stop_q">¿Por qué la música se detiene o desaparecen los controles cuando la pantalla está apagada?</string>
+    <string name="faq_background_stop_a">Algunos teléfonos cierran las aplicaciones en segundo plano para ahorrar batería. En Preferencias › Permisos, permite las Notificaciones (para mostrar los controles de reproducción) y activa «Ignorar la optimización de batería», que impide que el sistema interrumpa tu música.</string>
+
+    <string name="faq_playlists_transfer_q">¿Puedo pasar una lista de reproducción a otro teléfono o compartirla?</string>
+    <string name="faq_playlists_transfer_a">Sí. En la página Listas, toca «Exportar / compartir…» en una lista. Un paquete completo (.zip) incluye la música, así que sirve incluso para quien no tiene las pistas; las listas más ligeras (M3U8, XSPF, PLS) no contienen música. Para traer una lista, usa «Importar una lista de reproducción».</string>
+
+    <string name="faq_cast_q">¿Cómo reproduzco mi música en un altavoz Sonos o DLNA?</string>
+    <string name="faq_cast_a">Conecta tu teléfono a la misma red Wi-Fi que el altavoz, abre el panel Salida de audio y elige tu altavoz en la lista «Altavoces Wi-Fi» (toca Actualizar si no aparece). Si no aparece nada, comprueba que el permiso «Dispositivos cercanos» esté concedido en Preferencias › Permisos.</string>
+
+    <string name="faq_share_q">¿Cómo comparto música con un amigo?</string>
+    <string name="faq_share_a">Abre «Compartir música», elige qué quieres enviar y deja que tu amigo escanee el código con la cámara de su teléfono o acerca los dos teléfonos (NFC). No hace falta conexión a Internet. Incluso puedes enviar la propia aplicación Fostiva a un amigo que todavía no la tenga.</string>
+
+</resources>

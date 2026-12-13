@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Préférences › Aide et diagnostic (e-mail au support avec les journaux des 3 derniers jours) -->
+    <string name="settings_page_diagnostic">Aide et diagnostic</string>
+    <string name="settings_diagnostic_summary">Écrire au support avec tes journaux joints</string>
+    <string name="diag_intro">Quelque chose ne marche pas ? Fostiva prépare un e-mail à %1$s avec tes journaux des 3 derniers jours en pièce jointe, et un espace pour expliquer le problème. Rien n’est envoyé automatiquement : tu relis le message et tu l’envoies toi-même.</string>
+    <string name="diag_attach_title">Ce qui sera joint</string>
+    <string name="diag_attach_body">Les fichiers de journal des 3 derniers jours (un journal texte de ce qu’a fait l’application). Ils peuvent mentionner des titres de morceaux et des noms de fichiers. Le message contient aussi les versions de Fostiva et d’Android, le modèle de ton téléphone et la langue de l’application. Aucun compte, aucun contact, aucun fichier musical.</string>
+    <string name="diag_action_send">Écrire au support</string>
+    <string name="diag_preparing">Préparation…</string>
+    <string name="diag_logs_title">Tes journaux</string>
+    <string name="diag_logs_row_label">Fichiers de journal (3 derniers jours)</string>
+    <string name="diag_logs_row_value">%1$d · %2$s</string>
+    <string name="diag_clear_row">Effacer les journaux enregistrés</string>
+    <string name="diag_clear_action">Effacer</string>
+    <string name="diag_clear_hint">Les journaux de plus de 7 jours sont supprimés automatiquement. Le journal de la session en cours est conservé.</string>
+    <string name="diag_clear_confirm_title">Effacer les journaux enregistrés ?</string>
+    <string name="diag_clear_confirm_body">Les journaux des sessions précédentes seront effacés. Ils ne pourront plus être joints à un message au support.</string>
+    <string name="diag_clear_done">Journaux effacés.</string>
+    <string name="diag_no_mail_app">Aucune application e-mail trouvée. Tu peux écrire à %1$s depuis n’importe quelle messagerie.</string>
+    <string name="diag_prepare_error">Impossible de préparer le rapport. Tu peux quand même écrire à %1$s.</string>
+    <string name="diag_mail_subject">Fostiva %1$s — demande d’aide</string>
+    <string name="diag_mail_intro">Bonjour,\n\nJ’ai besoin d’aide avec Fostiva.\n\nQue s’est-il passé ? (Écris ci-dessous : ce que tu as fait, ce que tu attendais, ce que tu as vu.)\n\n</string>
+    <string name="diag_mail_tech">Informations techniques (ajoutées automatiquement, merci de les garder) :\nFostiva %1$s · Android %2$s (API %3$d) · %4$s · langue %5$s</string>
+    <string name="diag_mail_chooser">Envoyer avec…</string>
+</resources>

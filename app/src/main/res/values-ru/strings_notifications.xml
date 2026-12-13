@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Notifications, widget, Android Auto, messages brefs du DJ IA (russe). Règles : voir strings_common.xml. -->
+<resources>
+
+    <!-- ── Canaux de notification ──────────────────────────────────────── -->
+    <string name="notification_channel_analysis_name">Анализ библиотеки</string>
+    <string name="notification_channel_analysis_desc">Ход обнаружения и анализа твоих треков.</string>
+    <string name="notification_channel_dj_ai_name">Диджей</string>
+    <string name="notification_channel_dj_ai_desc">Доступность диджея.</string>
+
+    <!-- ── Notification de lecture et annonces DJ IA ───────────────────── -->
+    <string name="notification_playback_idle_title" translatable="false">Fostiva</string>
+    <string name="notification_playback_idle_text">Готово к воспроизведению</string>
+    <string name="notification_dj_title">Fostiva - Диджей</string>
+    <string name="notification_dj_ready_title">Диджей готов</string>
+    <string name="notification_dj_ready_text">Нажми «Вперемешку», чтобы включить его: дальше он всё возьмёт на себя.</string>
+    <string name="notification_shuffle_ready_title">Доступно умное перемешивание ✨</string>
+    <string name="notification_shuffle_ready_text">Анализ для диджея готов. Включи умное перемешивание в плеере.</string>
+
+    <!-- ── Messages brefs du DJ IA ─────────────────────────────────────── -->
+    <string name="toast_dj_ready">Диджей готов — идёт переход</string>
+    <string name="toast_dj_activated">Диджей включён</string>
+
+    <!-- ── Widget écran d'accueil ──────────────────────────────────────── -->
+    <string name="widget_label">Fostiva — Плеер</string>
+    <string name="widget_no_track">Нажми, чтобы открыть Fostiva</string>
+    <string name="widget_preview_title">Название трека</string>
+    <string name="widget_preview_subtitle">Исполнитель • Альбом</string>
+
+    <!-- ── Descriptions d'accessibilité du widget ──────────────────────── -->
+    <string name="cd_artwork">Обложка альбома</string>
+    <string name="cd_play">Играть</string>
+    <string name="cd_pause">Пауза</string>
+    <string name="cd_skip_next">Следующий трек</string>
+    <string name="cd_skip_previous">Предыдущий трек</string>
+
+    <!-- ── Android Auto ────────────────────────────────────────────────── -->
+    <string name="auto_root_recent">Недавние</string>
+    <string name="auto_root_playlists">Плейлисты</string>
+    <string name="auto_root_artists">Исполнители</string>
+    <string name="auto_root_albums">Альбомы</string>
+
+    <string name="notification_channel_fmix_name">Информация F-Mix</string>
+    <string name="notification_fmix_paused_title">F-Mix приостановлен</string>
+</resources>

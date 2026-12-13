@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bannière de rappel de mise à jour (hors ligne, sans croix, trois boutons) -->
+    <string name="update_banner_title">Ώρα να ελέγξεις για ενημερώσεις;</string>
+    <string name="update_banner_body">Το Fostiva %1$s ενημερώθηκε ή ελέγχθηκε τελευταία φορά στις %2$s. Μπορεί να υπάρχει νεότερη έκδοση.</string>
+    <string name="update_action_see_latest">Δες την τελευταία έκδοση</string>
+    <string name="update_action_up_to_date">Είμαι ενημερωμένος</string>
+    <string name="update_action_later">Αργότερα</string>
+    <string name="update_browser_hint">Ανοίγει το πρόγραμμα περιήγησής σου. Το ίδιο το Fostiva δεν συνδέεται ποτέ στο διαδίκτυο.</string>
+    <string name="update_browser_error">Δεν βρέθηκε πρόγραμμα περιήγησης σε αυτό το τηλέφωνο.</string>
+    <!-- Vérification d'un fichier de mise à jour choisi par l'utilisateur (sans autorisation spéciale) -->
+    <string name="update_found_title">Μια νέα έκδοση είναι έτοιμη</string>
+    <string name="update_found_body">Το «%1$s» περιέχει το Fostiva %2$s (έχεις την %3$s). Είναι υπογεγραμμένο από τον ίδιο προγραμματιστή, οπότε το Android θα το δεχτεί ως ενημέρωση. Η μουσική, οι λίστες αναπαραγωγής και οι ρυθμίσεις σου διατηρούνται.</string>
+    <string name="update_found_hint">Άνοιξε τα αρχεία σου, πάτα αυτό το αρχείο και επιβεβαίωσε την εγκατάσταση στο Android.</string>
+    <string name="update_found_action_open_files">Άνοιγμα των αρχείων μου</string>
+    <string name="update_result_title_problem">Αυτό το αρχείο δεν μπορεί να χρησιμοποιηθεί</string>
+    <string name="update_result_not_fostiva">Το «%1$s» δεν είναι Fostiva: ανήκει σε άλλη εφαρμογή.</string>
+    <string name="update_result_not_newer">Το «%1$s» περιέχει το Fostiva %2$s, που δεν είναι πιο πρόσφατο από τη δική σου έκδοση (%3$s).</string>
+    <string name="update_result_wrong_signature">Το «%1$s» δεν έχει υπογραφεί από τον ίδιο προγραμματιστή με το Fostiva σου, γι’ αυτό το Android θα αρνηθεί να το εγκαταστήσει πάνω από την τρέχουσα έκδοση. Κατέβασέ το ξανά από τον επίσημο ιστότοπο.</string>
+    <string name="update_result_unreadable">Το «%1$s» δεν μπόρεσε να διαβαστεί. Ίσως είναι ελλιπές ή δεν είναι αρχείο εφαρμογής: κατέβασέ το ξανά.</string>
+    <string name="update_picker_error">Δεν βρέθηκε επιλογέας αρχείων σε αυτό το τηλέφωνο.</string>
+    <string name="update_open_files_error">Δεν ήταν δυνατό να ανοίξουν τα αρχεία σου.</string>
+    <!-- Préférences › Application › Mises à jour -->
+    <string name="settings_update_title">Ενημερώσεις</string>
+    <string name="settings_update_summary">Έκδοση %1$s · Επίλεξε ένα αρχείο ενημέρωσης που κατέβασες για έλεγχο</string>
+</resources>

@@ -1,0 +1,106 @@
+{
+  "_comment": "Matrice de distances entre genres musicaux. Valeurs entre 0.0 (identique) et 1.0 (opposé). Utilisée par SimilarityCalculator.kt.",
+  "genres": [
+    "pop", "rock", "metal", "jazz", "blues", "classical", "electronic",
+    "hip-hop", "r&b", "soul", "reggae", "folk", "country", "latin",
+    "afrobeat", "punk"
+  ],
+  "matrix": {
+    "pop": {
+      "pop": 0.00, "rock": 0.30, "metal": 0.70, "jazz": 0.50, "blues": 0.55,
+      "classical": 0.65, "electronic": 0.35, "hip-hop": 0.40, "r&b": 0.30,
+      "soul": 0.35, "reggae": 0.50, "folk": 0.55, "country": 0.45,
+      "latin": 0.40, "afrobeat": 0.55, "punk": 0.60
+    },
+    "rock": {
+      "pop": 0.30, "rock": 0.00, "metal": 0.40, "jazz": 0.60, "blues": 0.40,
+      "classical": 0.75, "electronic": 0.55, "hip-hop": 0.65, "r&b": 0.55,
+      "soul": 0.60, "reggae": 0.60, "folk": 0.45, "country": 0.40,
+      "latin": 0.60, "afrobeat": 0.65, "punk": 0.25
+    },
+    "metal": {
+      "pop": 0.70, "rock": 0.40, "metal": 0.00, "jazz": 0.80, "blues": 0.65,
+      "classical": 0.60, "electronic": 0.50, "hip-hop": 0.80, "r&b": 0.85,
+      "soul": 0.85, "reggae": 0.85, "folk": 0.80, "country": 0.80,
+      "latin": 0.80, "afrobeat": 0.85, "punk": 0.35
+    },
+    "jazz": {
+      "pop": 0.50, "rock": 0.60, "metal": 0.80, "jazz": 0.00, "blues": 0.20,
+      "classical": 0.35, "electronic": 0.55, "hip-hop": 0.45, "r&b": 0.30,
+      "soul": 0.25, "reggae": 0.55, "folk": 0.45, "country": 0.55,
+      "latin": 0.35, "afrobeat": 0.40, "punk": 0.75
+    },
+    "blues": {
+      "pop": 0.55, "rock": 0.40, "metal": 0.65, "jazz": 0.20, "blues": 0.00,
+      "classical": 0.55, "electronic": 0.70, "hip-hop": 0.55, "r&b": 0.25,
+      "soul": 0.20, "reggae": 0.50, "folk": 0.35, "country": 0.30,
+      "latin": 0.55, "afrobeat": 0.50, "punk": 0.65
+    },
+    "classical": {
+      "pop": 0.65, "rock": 0.75, "metal": 0.60, "jazz": 0.35, "blues": 0.55,
+      "classical": 0.00, "electronic": 0.70, "hip-hop": 0.90, "r&b": 0.80,
+      "soul": 0.75, "reggae": 0.85, "folk": 0.50, "country": 0.65,
+      "latin": 0.55, "afrobeat": 0.75, "punk": 0.90
+    },
+    "electronic": {
+      "pop": 0.35, "rock": 0.55, "metal": 0.50, "jazz": 0.55, "blues": 0.70,
+      "classical": 0.70, "electronic": 0.00, "hip-hop": 0.35, "r&b": 0.45,
+      "soul": 0.55, "reggae": 0.55, "folk": 0.75, "country": 0.75,
+      "latin": 0.50, "afrobeat": 0.45, "punk": 0.50
+    },
+    "hip-hop": {
+      "pop": 0.40, "rock": 0.65, "metal": 0.80, "jazz": 0.45, "blues": 0.55,
+      "classical": 0.90, "electronic": 0.35, "hip-hop": 0.00, "r&b": 0.20,
+      "soul": 0.30, "reggae": 0.40, "folk": 0.80, "country": 0.80,
+      "latin": 0.45, "afrobeat": 0.35, "punk": 0.65
+    },
+    "r&b": {
+      "pop": 0.30, "rock": 0.55, "metal": 0.85, "jazz": 0.30, "blues": 0.25,
+      "classical": 0.80, "electronic": 0.45, "hip-hop": 0.20, "r&b": 0.00,
+      "soul": 0.10, "reggae": 0.40, "folk": 0.70, "country": 0.65,
+      "latin": 0.35, "afrobeat": 0.30, "punk": 0.75
+    },
+    "soul": {
+      "pop": 0.35, "rock": 0.60, "metal": 0.85, "jazz": 0.25, "blues": 0.20,
+      "classical": 0.75, "electronic": 0.55, "hip-hop": 0.30, "r&b": 0.10,
+      "soul": 0.00, "reggae": 0.35, "folk": 0.60, "country": 0.60,
+      "latin": 0.35, "afrobeat": 0.30, "punk": 0.75
+    },
+    "reggae": {
+      "pop": 0.50, "rock": 0.60, "metal": 0.85, "jazz": 0.55, "blues": 0.50,
+      "classical": 0.85, "electronic": 0.55, "hip-hop": 0.40, "r&b": 0.40,
+      "soul": 0.35, "reggae": 0.00, "folk": 0.55, "country": 0.55,
+      "latin": 0.30, "afrobeat": 0.25, "punk": 0.70
+    },
+    "folk": {
+      "pop": 0.55, "rock": 0.45, "metal": 0.80, "jazz": 0.45, "blues": 0.35,
+      "classical": 0.50, "electronic": 0.75, "hip-hop": 0.80, "r&b": 0.70,
+      "soul": 0.60, "reggae": 0.55, "folk": 0.00, "country": 0.20,
+      "latin": 0.50, "afrobeat": 0.60, "punk": 0.60
+    },
+    "country": {
+      "pop": 0.45, "rock": 0.40, "metal": 0.80, "jazz": 0.55, "blues": 0.30,
+      "classical": 0.65, "electronic": 0.75, "hip-hop": 0.80, "r&b": 0.65,
+      "soul": 0.60, "reggae": 0.55, "folk": 0.20, "country": 0.00,
+      "latin": 0.45, "afrobeat": 0.65, "punk": 0.65
+    },
+    "latin": {
+      "pop": 0.40, "rock": 0.60, "metal": 0.80, "jazz": 0.35, "blues": 0.55,
+      "classical": 0.55, "electronic": 0.50, "hip-hop": 0.45, "r&b": 0.35,
+      "soul": 0.35, "reggae": 0.30, "folk": 0.50, "country": 0.45,
+      "latin": 0.00, "afrobeat": 0.20, "punk": 0.70
+    },
+    "afrobeat": {
+      "pop": 0.55, "rock": 0.65, "metal": 0.85, "jazz": 0.40, "blues": 0.50,
+      "classical": 0.75, "electronic": 0.45, "hip-hop": 0.35, "r&b": 0.30,
+      "soul": 0.30, "reggae": 0.25, "folk": 0.60, "country": 0.65,
+      "latin": 0.20, "afrobeat": 0.00, "punk": 0.75
+    },
+    "punk": {
+      "pop": 0.60, "rock": 0.25, "metal": 0.35, "jazz": 0.75, "blues": 0.65,
+      "classical": 0.90, "electronic": 0.50, "hip-hop": 0.65, "r&b": 0.75,
+      "soul": 0.75, "reggae": 0.70, "folk": 0.60, "country": 0.65,
+      "latin": 0.70, "afrobeat": 0.75, "punk": 0.00
+    }
+  }
+}

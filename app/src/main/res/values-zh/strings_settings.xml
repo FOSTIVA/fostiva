@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Préférences (chinois simplifié). Voir les règles en tête de strings_common.xml.
+    Pages : principale · Bibliothèque · DJ IA · Personnalisation · Transitions · Apparence · Autorisations ·
+    Tutoriels · FAQ · Confidentialité · Égaliseur. (La page Langue est dans strings_common.xml.)
+-->
+<resources>
+
+    <!-- ── Page principale ─────────────────────────────────────────────── -->
+    <string name="settings_title">偏好设置</string>
+    <string name="settings_section_playback">播放</string>
+    <string name="settings_section_music_ai">音乐 &amp; 智能</string>
+    <string name="settings_section_app">应用</string>
+    <string name="settings_section_help">帮助</string>
+    <string name="settings_section_about">关于</string>
+
+    <!-- Titres des sous-pages (aussi utilisés comme titre de la ligne dans la page principale) -->
+    <string name="settings_page_library">音乐库</string>
+    <string name="settings_page_dj_ai">DJ</string>
+    <string name="settings_page_personalization">个性化 &amp; 统计</string>
+    <string name="settings_page_transitions">歌曲之间的过渡</string>
+    <string name="settings_page_appearance">外观</string>
+    <string name="settings_page_language">语言</string>
+    <string name="settings_page_permissions">权限</string>
+    <string name="settings_page_tutorials">教程</string>
+    <string name="settings_page_faq">常见问题</string>
+    <string name="settings_page_privacy">隐私</string>
+
+    <!-- Résumés affichés sous chaque ligne de la page principale -->
+    <string name="settings_library_summary_auto_scan">启动时扫描</string>
+    <string name="settings_library_summary_manual_scan">手动扫描</string>
+    <plurals name="settings_library_summary_excluded">
+        <item quantity="other">已排除 %1$d 个文件夹</item>
+    </plurals>
+    <string name="settings_dj_ai_summary">工作原理、音乐库分析与诊断</string>
+    <string name="settings_personalization_summary">重置 DJ 个性化</string>
+    <string name="settings_appearance_summary">主题：%1$s · %2$s</string>
+    <string name="settings_appearance_summary_wallpaper">主题：%1$s · 自定义壁纸 · %2$s</string>
+    <string name="settings_permissions_all_granted">所有权限均已授予</string>
+    <plurals name="settings_permissions_missing">
+        <item quantity="other">有 %1$d 项权限待授予</item>
+    </plurals>
+    <string name="settings_tutorials_summary">重新观看介绍和指南</string>
+    <string name="settings_faq_summary">常见问题</string>
+    <string name="settings_privacy_summary">隐私声明</string>
+
+    <!-- À propos -->
+    <string name="settings_about_version">版本</string>
+    <string name="settings_about_audio_engine">音频引擎</string>
+    <string name="settings_about_developer">开发者</string>
+    <string name="settings_about_contact">联系方式</string>
+    <string name="settings_about_no_email">未找到电子邮件应用。</string>
+
+    <!-- ── Égaliseur ───────────────────────────────────────────────────── -->
+    <string name="settings_eq_title">均衡器</string>
+    <string name="settings_eq_desc">精细调节低音、中音和高音。适用于所有播放，包括 DJ。</string>
+    <string name="settings_eq_preset">预设</string>
+    <string name="settings_eq_band">频段 %1$d</string>
+
+    <!-- ── Bibliothèque ────────────────────────────────────────────────── -->
+    <string name="settings_library_section_scan">扫描</string>
+    <string name="settings_library_tracks_in_library">音乐库中的歌曲</string>
+    <string name="settings_library_tracks_missing">缺失的歌曲</string>
+    <string name="settings_library_last_scan">上次扫描</string>
+    <string name="settings_library_scan_on_start">启动时扫描</string>
+    <string name="settings_library_scan_on_start_desc">每次打开 Fostiva 时查找新歌曲。关闭后，你仍可手动扫描。</string>
+    <string name="settings_library_changes_pending">你的更改（排除的文件夹、最短时长）将在下次扫描时生效。</string>
+    <string name="settings_library_scan_now">立即扫描</string>
+    <string name="settings_library_scanning">正在扫描…</string>
+    <string name="settings_library_min_duration">最短时长</string>
+    <string name="settings_library_min_duration_none">无最短时长</string>
+    <string name="settings_library_min_duration_value">忽略短于 %1$s 秒的歌曲</string>
+    <string name="settings_library_min_duration_desc">跳过铃声、通知提示音和极短的片段。下次扫描时生效。</string>
+    <string name="settings_library_excluded_folders">排除的文件夹</string>
+    <string name="settings_library_excluded_folders_desc">Fostiva 会浏览你设备的全部存储空间。请在此排除你不希望出现在音乐库中的歌曲所在的文件夹（播客、录音、游戏音效…）。</string>
+    <string name="settings_library_no_excluded_folder">没有排除的文件夹</string>
+    <string name="settings_library_exclude_folder">排除文件夹</string>
+    <string name="settings_library_restore_folder">将此文件夹重新放回音乐库</string>
+    <string name="settings_library_section_deletion">文件删除</string>
+    <string name="settings_library_confirm_delete">删除前确认</string>
+    <string name="settings_library_confirm_delete_desc">从手机中删除歌曲前，显示 Fostiva 的确认页面。</string>
+    <string name="settings_library_confirm_delete_note">即使关闭此确认，Android 仍会始终请求自己的权限才能删除文件。</string>
+    <string name="settings_library_section_formats">支持的格式</string>
+    <string name="settings_library_formats_desc">由 Fostiva 音频引擎直接播放，无需转换。</string>
+    <string name="settings_library_formats_music">音乐</string>
+    <string name="settings_library_formats_playlists">播放列表 — 导入和导出</string>
+    <string name="settings_library_format_fostiva_pack" translatable="false">Fostiva ZIP pack</string>
+    <string name="settings_library_offline_note" formatted="false">100% 离线运行：播放音乐无需网络连接。</string>
+
+    <!-- ── DJ IA ───────────────────────────────────────────────────────── -->
+    <!-- ── À propos du DJ (encadré repliable de la page DJ) ─────────────── -->
+    <string name="settings_dj_about_title">DJ 是如何工作的？</string>
+    <string name="settings_dj_about_local_title">一切都留在你的手机上</string>
+    <string name="settings_dj_about_local">DJ 直接在你的手机上聆听你的歌曲并选择下一首。不会通过互联网发送任何内容。</string>
+    <string name="settings_dj_about_models_title">来自大学的开放 AI 模型</string>
+    <string name="settings_dj_about_models">为了描述每首歌曲（氛围、节奏、风格、乐器），DJ 使用由大学研究人员而非公司开发的小型开放 AI 模型（神经网络）：巴塞罗那庞培法布拉大学（Universitat Pompeu Fabra）的音乐技术小组（Music Technology Group）。这些模型只训练过一次，之后在你的手机上原样重复使用。它们比大型生成式 AI 轻得多，因此生态足迹很小。</string>
+    <string name="settings_dj_about_decisions_title">Fostiva 打造的决策系统</string>
+    <string name="settings_dj_about_decisions">具体的选择来自 Fostiva 专为 Fostiva 设计的数学推荐系统：它会比较歌曲、跟随你本次听歌的氛围、避免重复，并从你听完或跳过的歌曲中慢慢学习。它不会生成任何音乐或文字。</string>
+    <string name="settings_dj_section_analysis">音乐库分析</string>
+    <string name="settings_dj_status_ready">就绪 — 可通过“随机播放”按钮使用</string>
+    <string name="settings_dj_status_analyzing">正在分析…</string>
+    <string name="settings_dj_status_waiting_library">正在等待音乐库</string>
+    <string name="settings_dj_status_paused">已暂停（将在后台继续）</string>
+    <string name="settings_dj_progress">已分析 %1$d / %2$d 首歌曲</string>
+    <string name="settings_dj_progress_indexed"> — 已索引 %1$d 首</string>
+    <string name="settings_dj_threshold">分析 %1$d 首歌曲（音乐库的 70%% 或 4000 首）后，DJ 即会开启：低于此数量，它的选择质量会过低。</string>
+    <string name="settings_dj_section_tasks">后台任务</string>
+    <string name="settings_dj_task_ai_analysis">AI 分析</string>
+    <string name="settings_dj_task_tempo_key">节奏与调性</string>
+    <string name="settings_dj_force_analysis">立即强制分析</string>
+    <string name="settings_dj_status_suspended">因技术问题已暂停——点按“立即强制分析”重试</string>
+    <string name="settings_dj_progress_skipped"> — 已跳过 %1$d 首</string>
+    <string name="settings_dj_section_charging">充电时分析</string>
+    <string name="settings_dj_charging_title">充电时分析</string>
+    <string name="settings_dj_charging_desc">手机充电时（例如夜间），即使 Fostiva 已关闭，也会继续分析您的音乐库。屏幕上不会显示任何内容，拔掉充电器后不会消耗电量。</string>
+    <string name="settings_dj_section_diagnostics">诊断</string>
+    <string name="settings_dj_logs_path">详细日志：%1$s</string>
+    <string name="settings_dj_worker_unknown">未知（尚未观察到）</string>
+    <string name="settings_dj_worker_never_scheduled">从未安排 — 系统中没有注册任务</string>
+    <string name="settings_dj_worker_enqueued">正在等待系统运行</string>
+    <string name="settings_dj_worker_running">运行中</string>
+    <string name="settings_dj_worker_succeeded">上次运行成功完成</string>
+    <string name="settings_dj_worker_failed">上次运行失败 — 请查看详细日志</string>
+    <string name="settings_dj_worker_blocked">已阻塞，正在等待另一个任务</string>
+    <string name="settings_dj_worker_cancelled">已取消</string>
+
+    <!-- ── Personnalisation et statistiques ────────────────────────────── -->
+    <string name="settings_personalization_title">DJ 个性化</string>
+    <string name="settings_personalization_desc">DJ 会随着时间推移适应你的听歌习惯。如有需要，你可以从头开始。</string>
+    <string name="settings_personalization_reset">重置个性化</string>
+    <string name="settings_personalization_stats_title">统计</string>
+    <string name="settings_personalization_stats_desc">听歌统计的设置将显示在这里。</string>
+    <string name="settings_personalization_reset_confirm_title">重置个性化？</string>
+    <string name="settings_personalization_reset_confirm_text">DJ 将忘记它了解到的你的喜好。此操作无法撤销。</string>
+    <string name="settings_personalization_reset_done">个性化已重置。</string>
+
+    <!-- ── Transitions entre les morceaux ──────────────────────────────── -->
+    <string name="settings_transitions_mode">过渡模式</string>
+    <string name="settings_transitions_off_desc">每首歌曲播放到结尾，无淡入淡出。</string>
+    <string name="settings_transitions_classic_desc">当前歌曲淡出，然后下一首开始并淡入。简单、轻巧、可靠。</string>
+    <string name="settings_transitions_fmix_desc">DJ 模式下的 DJ 风格混音：匹配节奏、低音交换、滤波或回声退出。其他情况下为经典淡入淡出。投射到网络扬声器时不起作用。</string>
+    <string name="settings_transitions_fmix_unavailable">F-Mix 不可用：%1$s</string>
+    <string name="settings_transitions_fmix_retry">点按“F-Mix”重试。</string>
+    <string name="settings_transitions_intensity">F-Mix 强度</string>
+    <string name="settings_transitions_gentle_desc">简短而谨慎的混音：几乎不拉伸节奏，有疑问时使用短淡入淡出。</string>
+    <string name="settings_transitions_normal_desc">4 到 16 拍的混音：低音交换、滤波或回声退出、在乐句处切换。</string>
+    <string name="settings_transitions_bold_desc">长混音（最多 32 拍），重叠时间更长，调性匹配时会“保留低音”。</string>
+
+    <!-- ── Apparence ───────────────────────────────────────────────────── -->
+    <string name="settings_appearance_theme">主题</string>
+    <string name="settings_appearance_theme_desc">选择 Fostiva 的外观：浅色、深色，或与设备保持一致。</string>
+
+    <!-- Couleurs : palette Fostiva (défaut) ou couleurs du téléphone (Material You) -->
+    <string name="settings_appearance_colors">颜色</string>
+    <string name="settings_appearance_colors_desc">Fostiva 在所有界面使用自己的配色。你也可以改为跟随手机壁纸的颜色。</string>
+    <string name="settings_appearance_system_colors">使用系统颜色</string>
+    <string name="settings_appearance_system_colors_desc">颜色会根据手机壁纸自动调整（Material You）。关闭时：使用 Fostiva 自己的配色。</string>
+    <string name="settings_appearance_system_colors_unsupported">需要 Android 12 及以上版本。此设备使用 Fostiva 自己的配色。</string>
+    <string name="settings_appearance_wallpaper">自定义壁纸</string>
+    <string name="settings_appearance_wallpaper_desc">在“音频”、“播放列表”和“偏好设置”页面后面显示你手机中的一张图片。没有图片时，Fostiva 保持其惯用背景。</string>
+    <string name="settings_appearance_wallpaper_choose">选择图片</string>
+    <string name="settings_appearance_wallpaper_change">更换图片</string>
+    <string name="settings_appearance_wallpaper_remove">移除</string>
+    <string name="settings_appearance_veil">可读性遮罩：%1$d%%</string>
+    <string name="settings_appearance_veil_desc">遮罩越强，文字越容易阅读。浅色主题下为浅色，深色主题下为深色。</string>
+    <string name="settings_appearance_player_background">播放器和小组件背景</string>
+    <string name="settings_appearance_player_background_desc">选择当前歌曲后面显示的内容。无论你在此处如何选择，自定义壁纸仍会在其他页面显示。</string>
+    <string name="settings_appearance_no_wallpaper_note">未选择自定义壁纸：将显示基本背景。</string>
+    <string name="settings_appearance_preview">带遮罩预览</string>
+    <string name="settings_appearance_no_image">无图片 — 基本背景</string>
+
+    <!-- ── Autorisations ───────────────────────────────────────────────── -->
+    <string name="settings_permissions_required">必需的权限</string>
+    <string name="settings_permissions_audio_title">访问音频文件</string>
+    <string name="settings_permissions_audio_desc">读取本地音乐库所必需。</string>
+    <string name="settings_permissions_audio_label">音频文件</string>
+    <string name="settings_permissions_optional">可选权限</string>
+    <string name="settings_permissions_notifications_title">通知</string>
+    <string name="settings_permissions_notifications_desc">在状态栏中显示播放控制。</string>
+    <string name="settings_permissions_nearby_title">附近的设备</string>
+    <string name="settings_permissions_nearby_title_legacy">位置信息</string>
+    <string name="settings_permissions_nearby_desc">在你的本地网络中发现 Sonos 和 DLNA 扬声器。</string>
+    <string name="settings_permissions_nearby_label">附近的设备 / 网络</string>
+    <string name="settings_permissions_battery_title">忽略电池优化</string>
+    <string name="settings_permissions_battery_desc">推荐：防止系统中断音乐或后台分析。</string>
+    <string name="settings_permissions_battery_label">电池优化豁免</string>
+    <string name="settings_permissions_system_section">系统设置</string>
+    <string name="settings_permissions_system_desc">如果 Android 不再显示权限窗口（多次拒绝之后），请在应用设置中授予。</string>
+    <string name="settings_permissions_system_label">打开应用的系统设置</string>
+    <string name="settings_permissions_open_settings">打开应用设置</string>
+    <string name="settings_permissions_granted">已授予</string>
+
+    <!-- ── Tutoriels ───────────────────────────────────────────────────── -->
+    <string name="settings_tutorials_library_title">教程库</string>
+    <string name="settings_tutorials_library_desc">随时重播教程。随着应用的发展，新教程将添加到这里。</string>
+    <string name="settings_tutorials_replay">重播</string>
+
+    <!-- ── FAQ & Confidentialité ───────────────────────────────────────── -->
+    <string name="settings_faq_coming_soon">常见问题的解答将显示在这里。</string>
+    <string name="settings_faq_title">常见问题</string>
+    <string name="settings_faq_fold">折叠</string>
+    <string name="settings_faq_unfold">展开</string>
+    <string name="settings_privacy_coming_soon">Fostiva 的隐私声明将显示在这里。</string>
+
+    <!-- ── Messages brefs (toasts) des Préférences ─────────────────────── -->
+    <string name="settings_toast_permission_needed_for_analysis">请允许访问音频文件（偏好设置 › 权限）以分析音乐库。</string>
+    <string name="settings_toast_folder_unidentified">无法识别此文件夹。</string>
+    <string name="settings_toast_analysis_failed">分析失败：%1$s</string>
+
+    <!-- Ajouts : flou du fond, glissé vers la file, mise à jour depuis Téléchargements -->
+    <string name="settings_appearance_blur">背景模糊：%1$d%%</string>
+    <string name="settings_appearance_blur_desc">让页面后面的图片变模糊。调到最小时保持清晰。</string>
+    <string name="settings_appearance_blur_unsupported">模糊效果需要 Android 12 或更高版本，因此在这部手机上已关闭。你的图片保持清晰。</string>
+    <string name="settings_appearance_spotlights">聚光灯</string>
+    <string name="settings_appearance_spotlights_desc">歌曲没有封面时，在背景中扫过的光束。默认关闭，因为这种移动可能让部分人感到不适。</string>
+</resources>

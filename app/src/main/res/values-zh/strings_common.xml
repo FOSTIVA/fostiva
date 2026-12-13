@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Textes communs (langue de base : ANGLAIS — res/values/)
+    ─────────────────────────────────────────────────────────────────────
+    ORGANISATION : un fichier par DOMAINE (strings_common, strings_audio, strings_player, strings_playlists,
+    strings_settings, strings_cast, strings_share, strings_notifications, strings_stats) et un dossier par LANGUE :
+        res/values/      anglais (base, repli de toutes les langues)
+        res/values-fr/   français        res/values-es/   espagnol     res/values-de/   allemand
+        res/values-el/   grec            res/values-ar/   arabe        res/values-zh/   chinois simplifié
+        res/values-ru/   russe
+    Chaque langue reprend EXACTEMENT les mêmes fichiers et les mêmes clés.
+
+    RÈGLES POUR LES TRADUCTEURS
+      • Ne jamais modifier le `name` d'une clé ni les marqueurs %1$s, %2$d, %1$.1f (ils peuvent être déplacés
+        dans la phrase mais pas supprimés). `%%` = un vrai « % ».
+      • Apostrophe = \' ; « & » s'écrit &amp; ; retour à la ligne = \n ; points de suspension = …
+      • <plurals> : fournir TOUTES les formes de la langue (ru : one/few/many/other ; ar : zero/one/two/few/many/other ;
+        zh : other seulement).
+      • Les clés `translatable="false"` (marque Fostiva, noms de technologies) ne se traduisent pas.
+      • Ne pas traduire les noms propres de formats/technologies (M3U8, XSPF, PLS, NFC, Wi-Fi Direct, Sonos, DLNA…).
+      • Ton : simple, chaleureux, pour tous les âges. Tutoiement (ou équivalent informel) quand la langue le permet.
+
+    CONVENTION DE NOMMAGE : <domaine>_<écran>_<élément>
+      action_*  : verbes génériques    count_*  : pluriels génériques    time_* / size_* : formats
+      toast_*   : messages brefs       error_*  : erreurs affichées       cd_* : descriptions d'accessibilité
+-->
+<resources>
+
+    <!-- ── Marque (jamais traduite) ──────────────────────────────────── -->
+    <string name="app_name" translatable="false">Fostiva</string>
+    <string name="splash_tagline" translatable="false">Powerful. Trustworthy. Friendly.</string>
+
+    <!-- ── Choix de la langue (premier démarrage + Préférences) ───────── -->
+    <string name="language_picker_title">选择你的语言</string>
+    <string name="language_picker_subtitle">Fostiva 将以此语言显示。你可以随时在“偏好设置”中更改。</string>
+    <string name="language_field_label">语言</string>
+    <string name="language_picker_continue">继续</string>
+    <string name="language_settings_section">显示语言</string>
+    <string name="language_settings_hint">选择 Fostiva 全局使用的语言：菜单、消息、通知和主屏幕小组件。更改会立即生效。</string>
+    <string name="language_settings_note">标题、艺术家、专辑和文件名将按它们在你的音乐文件中保存的原样显示。</string>
+
+    <!-- ── Navigation principale ───────────────────────────────────────── -->
+    <string name="nav_audio">音频</string>
+    <string name="nav_player">播放器</string>
+    <string name="nav_playlists">播放列表</string>
+    <string name="nav_settings">设置</string>
+
+    <!-- ── Actions génériques ──────────────────────────────────────────── -->
+    <string name="action_back">返回</string>
+    <string name="action_ok">确定</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_close">关闭</string>
+    <string name="action_confirm">确认</string>
+    <string name="action_continue">继续</string>
+    <string name="action_save">保存</string>
+    <string name="action_create">创建</string>
+    <string name="action_add">添加</string>
+    <string name="action_remove">移除</string>
+    <string name="action_delete">删除</string>
+    <string name="action_rename">重命名</string>
+    <string name="action_share">分享</string>
+    <string name="action_retry">重试</string>
+    <string name="action_done">完成</string>
+    <string name="action_reset">重置</string>
+    <string name="action_grant">授予</string>
+    <string name="action_choose">选择</string>
+    <string name="action_expand">展开</string>
+    <string name="action_collapse">收起</string>
+    <string name="action_more_options">更多选项</string>
+    <string name="action_play">播放</string>
+    <string name="action_pause">暂停</string>
+    <string name="action_loading">正在加载…</string>
+    <string name="state_selected">已选择</string>
+    <string name="state_not_selected">未选择</string>
+    <string name="value_yes">是</string>
+    <string name="value_no">否</string>
+    <string name="value_never">从不</string>
+    <string name="value_none">无</string>
+    <string name="coming_soon_title">即将推出</string>
+
+    <!-- ── Valeurs par défaut quand une information manque ─────────────── -->
+    <string name="unknown_artist">未知艺术家</string>
+    <string name="unknown_album">未知专辑</string>
+    <string name="unknown_genre">无流派</string>
+    <string name="favorites_playlist_name">收藏</string>
+
+    <!-- ── Messages brefs génériques ───────────────────────────────────── -->
+    <string name="toast_added_to_playlist">已添加到“%1$s”。</string>
+
+    <!-- ── Pluriels génériques ─────────────────────────────────────────── -->
+    <plurals name="count_tracks">
+        <item quantity="other">%1$d 首歌曲</item>
+    </plurals>
+    <plurals name="count_albums">
+        <item quantity="other">%1$d 张专辑</item>
+    </plurals>
+    <plurals name="count_artists">
+        <item quantity="other">%1$d 位艺术家</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d 个文件夹</item>
+    </plurals>
+    <plurals name="count_selected_tracks">
+        <item quantity="other">已选择 %1$d 首歌曲</item>
+    </plurals>
+
+    <!-- ── Formats de durée relative et de taille ──────────────────────── -->
+    <string name="time_just_now">刚刚</string>
+    <string name="time_minutes_ago">%1$d 分钟前</string>
+    <string name="time_hours_ago">%1$d 小时前</string>
+    <string name="time_days_ago">%1$d 天前</string>
+    <string name="size_bytes">%1$d B</string>
+    <string name="size_kilobytes">%1$.0f KB</string>
+    <string name="size_megabytes">%1$.1f MB</string>
+    <string name="size_gigabytes">%1$.2f GB</string>
+    <string name="size_per_second">%1$s/秒</string>
+
+    <!-- ── Libellés des réglages à choix (enums) ───────────────────────── -->
+    <string name="theme_system">跟随系统</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_dark">深色</string>
+
+    <string name="mix_mode_off">无过渡</string>
+    <string name="mix_mode_classic">经典淡入淡出</string>
+    <string name="mix_mode_fmix">F-Mix</string>
+    <string name="fmix_intensity_gentle">柔和</string>
+    <string name="fmix_intensity_normal">标准</string>
+    <string name="fmix_intensity_bold">强烈</string>
+
+    <string name="background_mode_dynamic_full">完全动态</string>
+    <string name="background_mode_dynamic_full_desc">模糊的专辑封面；没有封面时显示动态光影场景</string>
+    <string name="background_mode_art_only">仅专辑封面</string>
+    <string name="background_mode_art_only_desc">模糊的专辑封面；没有封面时显示你的自定义壁纸</string>
+    <string name="background_mode_wallpaper_only">自定义壁纸</string>
+    <string name="background_mode_wallpaper_only_desc">始终显示你的图片，绝不使用动态背景</string>
+    <string name="background_mode_none">无</string>
+    <string name="background_mode_none_desc">纯色，无特效</string>
+
+    <!-- Ajouts : flou du fond, glissé vers la file, mise à jour depuis Téléchargements -->
+    <string name="toast_song_added_to_queue">歌曲已添加到播放队列</string>
+    <!-- Garde-fous : fonction désactivée car le téléphone n'a pas la puissance nécessaire (DeviceCapability, F-Mix) -->
+    <string name="capability_unsupported_message">您的手机性能不足，无法运行此功能。为避免手机变慢并损耗硬件，我们已将其关闭。</string>
+</resources>

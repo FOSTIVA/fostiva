@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Reprise de la lecture (Préférences) et réglages de la page Audio. Langue : values-zh.
+    Règles des traducteurs : voir strings_common.xml (marqueurs %1$s conservés, apostrophe = ’ ou \', « & » = &amp;).
+-->
+<resources>
+
+    <string name="settings_page_playback_memory">恢复播放</string>
+    <string name="settings_memory_summary">模式：%1$s · 上次歌曲：%2$s</string>
+    <string name="settings_memory_on">开</string>
+    <string name="settings_memory_off">关</string>
+    <string name="settings_memory_section_mode">收听模式</string>
+    <string name="settings_memory_mode_title">记住我的收听模式</string>
+    <string name="settings_memory_mode_desc">重新打开 Fostiva 时，会恢复顺序播放、随机播放或 DJ。重复播放不会被记住。</string>
+    <string name="settings_memory_section_song">上次歌曲</string>
+    <string name="settings_memory_song_title">记住上次歌曲</string>
+    <string name="settings_memory_song_desc">在小组件或播放页点按 ▶，即可从上次停下的位置继续播放。</string>
+    <string name="settings_memory_play_rule">如果没有记住的歌曲（或此选项已关闭），▶ 会随机播放一首收藏的歌曲，否则随机播放资料库中的一首。记住的歌曲只有在你点按 ▶ 时才会影响 DJ，所以你随时可以换一种氛围。</string>
+    <string name="settings_appearance_audio_page">音频页面</string>
+    <string name="settings_appearance_genres_collapse">自动收起曲风</string>
+    <string name="settings_appearance_genres_collapse_desc">同一时间只展开一个曲风；离开“曲风”标签页时，所有曲风都会收起。</string>
+    <string name="settings_appearance_remember_sorts">记住排序方式</string>
+    <string name="settings_appearance_remember_sorts_desc">下次打开 Fostiva 时保留每个音频标签页的排序方式。关闭后，每个标签页都从 A → Z 开始。</string>
+    <string name="settings_transitions_fmix_fallback">已保留你选择的 F-Mix。在它恢复可用之前，将使用经典淡入淡出。</string>
+
+</resources>

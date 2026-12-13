@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Reprise de la lecture (Préférences) et réglages de la page Audio. Langue : values-de.
+    Règles des traducteurs : voir strings_common.xml (marqueurs %1$s conservés, apostrophe = ’ ou \', « & » = &amp;).
+-->
+<resources>
+
+    <string name="settings_page_playback_memory">Wiedergabe fortsetzen</string>
+    <string name="settings_memory_summary">Modus: %1$s · Letzter Titel: %2$s</string>
+    <string name="settings_memory_on">An</string>
+    <string name="settings_memory_off">Aus</string>
+    <string name="settings_memory_section_mode">Hörmodus</string>
+    <string name="settings_memory_mode_title">Meinen Hörmodus merken</string>
+    <string name="settings_memory_mode_desc">Linear, Zufall oder DJ ist wieder da, wenn du Fostiva erneut öffnest. Die Wiederholung wird nie gemerkt.</string>
+    <string name="settings_memory_section_song">Letzter Titel</string>
+    <string name="settings_memory_song_title">Letzten Titel merken</string>
+    <string name="settings_memory_song_desc">Tippe auf ▶ im Widget oder auf der Wiedergabeseite, um den letzten Titel genau dort fortzusetzen, wo du aufgehört hast.</string>
+    <string name="settings_memory_play_rule">Ist nichts gemerkt (oder ist diese Option aus), spielt ▶ einen zufälligen Favoriten, sonst einen zufälligen Titel aus deiner Bibliothek. Ein gemerkter Titel beeinflusst den DJ nur, wenn du ▶ drückst – so kannst du jederzeit eine neue Stimmung starten.</string>
+    <string name="settings_appearance_audio_page">Audio-Seite</string>
+    <string name="settings_appearance_genres_collapse">Genres automatisch einklappen</string>
+    <string name="settings_appearance_genres_collapse_desc">Immer nur ein Genre bleibt offen, und alle schließen sich, wenn du den Reiter Genres verlässt.</string>
+    <string name="settings_appearance_remember_sorts">Sortierung merken</string>
+    <string name="settings_appearance_remember_sorts_desc">Behält die Sortierung jedes Audio-Reiters beim nächsten Öffnen von Fostiva. Ist die Option aus, beginnt jeder Reiter bei A → Z.</string>
+    <string name="settings_transitions_fmix_fallback">Deine F-Mix-Auswahl bleibt erhalten. Bis es wieder klappt, wird die klassische Überblendung genutzt.</string>
+
+</resources>

@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Partage de musique entre deux téléphones (chinois simplifié) : hub, émetteur, récepteur, étapes, erreurs. Règles : voir strings_common.xml. -->
+<resources>
+
+    <!-- Services NFC (déclarés dans les XML de services) -->
+    <string name="share_nfc_service_description">通过 NFC 接触分享 Fostiva 音乐</string>
+    <string name="share_nfc_aid_description">Fostiva 分享令牌（NDEF 标签）</string>
+
+    <!-- ── Hub : que veux-tu partager ? ────────────────────────────────── -->
+    <string name="share_hub_title">分享音乐</string>
+    <string name="share_hub_intro">选择你想发送的内容。对方只需扫描一个二维码或把手机靠近即可。</string>
+    <string name="share_hub_selection">所选内容</string>
+    <string name="share_hub_selection_summary">%1$s · %2$s</string>
+    <string name="share_hub_what_to_share">你想分享什么？</string>
+    <string name="share_hub_option_song">当前播放的歌曲</string>
+    <string name="share_hub_option_app">Fostiva 应用</string>
+    <string name="share_hub_option_app_desc">把安装包发给朋友，无需联网</string>
+    <string name="share_hub_receive_title">想接收音乐吗？</string>
+    <string name="share_hub_receive_text">对方发起分享。用手机相机扫描对方的二维码，或将两部手机靠在一起（NFC）：Fostiva 会自动打开。如果你还没有 Fostiva，会被引导到 fostiva.com（安装后请再次扫描二维码）。</string>
+    <plurals name="share_count_tracks">
+        <item quantity="other">%1$d 首歌曲</item>
+    </plurals>
+
+    <!-- ── Sélection multiple (onglet Titres) ──────────────────────────── -->
+    <string name="selection_select_all_cd">全选</string>
+
+    <!-- ── Description de la sélection ─────────────────────────────────── -->
+    <string name="share_scope_title_playlist">播放列表“%1$s”</string>
+    <string name="share_scope_title_tracks">%1$d 首歌曲</string>
+    <string name="share_scope_title_one_track">“%1$s”</string>
+    <string name="share_scope_title_songs">分享“%1$s”</string>
+    <string name="share_android_version_required">Fostiva 分享需要 Android 10 或更高版本。</string>
+
+    <!-- ── Partager l'application (hors ligne) ────────────────────────── -->
+    <string name="share_app_title">分享 Fostiva</string>
+    <string name="share_app_intro">把 Fostiva 安装包发给朋友，无需联网。</string>
+    <string name="share_app_via_apps">通过其他应用</string>
+    <string name="share_app_via_apps_desc">Quick Share、蓝牙、聊天应用……</string>
+    <string name="share_app_via_wifi">无需任何应用：Wi-Fi + 二维码</string>
+    <string name="share_app_via_wifi_desc">朋友只需要相机和浏览器</string>
+    <string name="share_app_install_title">在对方手机上安装</string>
+    <string name="share_app_install_text">收到文件后（“下载”文件夹），朋友打开它即可安装 Fostiva。Android 会要求他为打开文件的应用（文件管理器、Chrome……）允许“安装未知应用”。</string>
+    <string name="share_app_chooser_title">通过以下方式发送 Fostiva…</string>
+    <string name="share_app_unavailable">此版本的 Fostiva 无法以文件形式分享。</string>
+    <string name="share_app_error_no_ip">找不到 Wi-Fi 热点的地址，请重试。</string>
+    <string name="share_app_expired">分享时间已结束。请重新开始以获取新的二维码。</string>
+    <string name="share_app_qr_title">分享 Fostiva</string>
+    <string name="share_app_qr_preparing">正在准备 Wi-Fi 连接……</string>
+    <string name="share_app_qr_step1_title">1. 加入 Wi-Fi</string>
+    <string name="share_app_qr_step1_desc">朋友用手机相机扫描此二维码，并同意加入网络“%1$s”。</string>
+    <string name="share_app_qr_step2_title">2. 下载 Fostiva</string>
+    <string name="share_app_qr_step2_desc">连接 Wi-Fi 后，朋友扫描第二个二维码：浏览器将下载 Fostiva 安装包。</string>
+    <string name="share_app_qr_next">下一步：下载二维码</string>
+    <string name="share_app_qr_previous">返回 Wi-Fi 二维码</string>
+    <string name="share_app_qr_downloading">正在下载……</string>
+    <string name="share_app_qr_downloaded">下载完成 · %1$d 部手机</string>
+    <string name="share_app_qr_manual_address">地址：%1$s</string>
+    <string name="share_app_qr_keep_open">朋友下载期间，请保持 Fostiva 打开且屏幕常亮。Android 提示“无网络”属正常现象。</string>
+    <string name="share_app_qr_retry">重试</string>
+    <string name="share_app_qr_stop">停止分享</string>
+
+    <!-- ── Émetteur ────────────────────────────────────────────────────── -->
+    <string name="share_emitter_title">正在分享</string>
+    <string name="share_emitter_keep_open">请保持 Fostiva 打开，并让两部手机靠近，直到分享结束。</string>
+    <string name="share_emitter_cancel">取消分享</string>
+    <string name="share_emitter_sending_to">正在发送给 %1$s</string>
+    <string name="share_emitter_scan_this_code">请对方扫描此二维码</string>
+    <string name="share_emitter_or_nfc">或将两部手机靠在一起（NFC）</string>
+    <string name="share_emitter_nfc_unavailable">NFC 不可用</string>
+    <string name="share_emitter_nfc_how">背靠背，屏幕亮起并已解锁，保持不动 1 到 2 秒。如果没有反应，请使用二维码。</string>
+    <string name="share_emitter_nfc_disabled">此手机已关闭 NFC。</string>
+    <string name="share_emitter_nfc_cannot_emit">此手机无法通过 NFC 发送：请使用二维码。</string>
+    <string name="share_emitter_nfc_missing">此手机没有 NFC：请使用二维码。</string>
+    <string name="share_emitter_nfc_enable">开启 NFC</string>
+    <string name="share_emitter_play_store_note">如果对方手机还没有 Fostiva，会被引导到 fostiva.com。安装后，需要再次扫描二维码。</string>
+    <string name="share_emitter_wifi_link">Wi-Fi 连接：%1$s</string>
+    <string name="share_emitter_5ghz_tip">提示：此手机连接的是 5 GHz Wi-Fi（%1$d MHz）。部分手机看不到热点。如果找不到：请关闭此手机的 Wi-Fi（保持 4G/5G），然后重新开始分享，或选择“Wi-Fi Direct”。</string>
+    <string name="share_qr_cd">Fostiva 分享二维码</string>
+
+    <!-- ── Récepteur ───────────────────────────────────────────────────── -->
+    <string name="share_receiver_title">正在接收</string>
+    <string name="share_receiver_screen_title">接收音乐</string>
+    <string name="share_receiver_offer">有手机想给你分享音乐</string>
+    <string name="share_receiver_receiving_from">正在接收来自 %1$s 的内容</string>
+    <string name="share_receiver_wifi_prompt">Android 可能会询问你是否允许连接到对方手机的 Wi-Fi：请接受。最长可能需要 30 秒。</string>
+    <string name="share_receiver_keep_open">请保持 Fostiva 打开，并让两部手机靠近，直到分享结束。</string>
+
+    <!-- ── Hôte : confirmations ────────────────────────────────────────── -->
+    <string name="share_host_declined">分享已被拒绝。</string>
+    <string name="share_host_cancel_title">取消分享？</string>
+    <string name="share_host_cancel_text">正在进行的传输将被中断。已收到的歌曲会保留在音乐库中。</string>
+    <string name="share_host_cancelled">分享已取消。</string>
+
+    <!-- ── Carte d'acceptation ─────────────────────────────────────────── -->
+    <string name="share_offer_title">%1$s 想给你分享音乐</string>
+    <string name="share_offer_summary">%1$d 首歌曲 · %2$s</string>
+    <string name="share_offer_duplicates">%1$d 首已在你的手机上（文件相同）：已跳过</string>
+    <string name="share_offer_similar">%1$d 首已作为其他文件存在于你的音乐库中</string>
+    <string name="share_offer_similar_hint">标题、艺术家和时长均相同。已勾选：将被跳过。</string>
+    <string name="share_offer_to_receive">待接收：%1$d 首歌曲 · %2$s</string>
+    <string name="share_offer_not_enough_space">存储空间不足（可用 %1$s）。</string>
+    <string name="share_offer_added_to_library">歌曲将添加到你的音乐库（文件夹 Music/Fostiva/Received）。你的收藏和播放列表不会改变。</string>
+    <string name="share_offer_nothing_new">没有新内容：完成</string>
+    <string name="share_offer_receive">接收（%1$d）</string>
+
+    <!-- ── Connexion manuelle au Wi-Fi ─────────────────────────────────── -->
+    <string name="share_manual_join_mode_lan">“同一 Wi-Fi”模式</string>
+    <string name="share_manual_join_title">连不上？手动加入 Wi-Fi</string>
+    <string name="share_manual_join_header">手动连接（如果扫描无效）</string>
+    <string name="share_manual_join_explain">两部手机必须连接到同一个 Wi-Fi（或其中一部连接到另一部开启的热点）。</string>
+    <string name="share_manual_join_network">网络：%1$s</string>
+    <string name="share_manual_join_password">密码：%1$s</string>
+    <string name="share_manual_join_steps">打开 Wi-Fi 设置，选择此网络，然后返回 Fostiva：连接会自动完成。</string>
+    <string name="share_manual_join_open_settings">打开 Wi-Fi 设置</string>
+
+    <!-- ── Prérequis ───────────────────────────────────────────────────── -->
+    <string name="share_prereq_title">开始之前</string>
+    <string name="share_prereq_permissions">请允许位置信息和附近的设备：Android 要求这样才能找到并加入对方手机的 Wi-Fi（Fostiva 绝不会定位你）。</string>
+    <string name="share_prereq_wifi_on">请打开此手机的 Wi-Fi。</string>
+    <string name="share_prereq_location_on">请打开此手机的位置信息：Android 用它来扫描 Wi-Fi，即使 Fostiva 不会定位你。</string>
+    <string name="share_prereq_open_app_settings">打开应用设置</string>
+
+    <!-- ── Progression et résultat ─────────────────────────────────────── -->
+    <string name="share_progress_title">正在传输…</string>
+    <string name="share_progress_tracks">%1$d / %2$d 首歌曲</string>
+    <string name="share_progress_percent">%1$d%%</string>
+    <string name="share_progress_bytes">%1$s / %2$s  %3$s</string>
+    <string name="share_progress_failed">%1$d 首歌曲失败</string>
+    <string name="share_result_technical_detail">技术详情（日志文件中也有）：\n%1$s</string>
+    <string name="share_result_done">完成</string>
+    <string name="share_summary_line">%1$d 首歌曲%2$s — %3$d MB，用时 %4$d 秒</string>
+
+    <!-- ── Étapes ──────────────────────────────────────────────────────── -->
+    <string name="share_step_emitter_preparing">正在准备文件</string>
+    <string name="share_step_emitter_link_ready">Wi-Fi 连接已就绪</string>
+    <string name="share_step_emitter_peer_connecting">对方手机正在连接</string>
+    <string name="share_step_secure_exchange">安全交换</string>
+    <string name="share_step_emitter_peer_reply">对方手机的回复</string>
+    <string name="share_step_receiver_wifi">Wi-Fi 连接</string>
+    <string name="share_step_receiver_connecting">正在连接手机</string>
+    <string name="share_step_receiver_adding">正在添加到音乐库</string>
+
+    <!-- ── États (écran + notification) ────────────────────────────────── -->
+    <string name="share_stage_preparing">正在准备…</string>
+    <string name="share_stage_waiting_peer">正在等待对方手机</string>
+    <string name="share_stage_token_received">已收到分享码</string>
+    <string name="share_stage_joining_link">正在连接 Wi-Fi…</string>
+    <string name="share_stage_connecting">正在连接对方手机…</string>
+    <string name="share_stage_handshake">安全交换中…</string>
+    <string name="share_stage_awaiting_accept_emitter">正在等待 %1$s 的回复</string>
+    <string name="share_stage_awaiting_accept_receiver">接受接收吗？</string>
+    <string name="share_peer_default_name">对方手机</string>
+    <string name="share_stage_transferring">传输 %1$d/%2$d</string>
+    <string name="share_stage_finalizing">正在添加到音乐库…</string>
+    <string name="share_stage_done">分享已完成</string>
+    <string name="share_stage_failed">分享失败</string>
+    <string name="share_stage_cancelled">分享已取消</string>
+    <string name="share_stage_preparing_files">正在准备文件（%1$d/%2$d）…</string>
+    <string name="share_stage_preparing_list">正在准备列表…</string>
+    <string name="share_stage_waiting_reply">正在等待 %1$s 的回复…</string>
+    <string name="share_stage_receiver_wifi">正在连接对方手机的 Wi-Fi…</string>
+    <string name="share_stage_same_network">两部手机在同一网络中：直接连接…</string>
+    <string name="share_stage_receiving_list">正在接收列表…</string>
+    <string name="share_stage_dedup">正在查找重复项（%1$d/%2$d）…</string>
+    <string name="share_stage_indexing">正在为收到的文件建立索引…</string>
+    <string name="share_stage_updating_library">正在更新音乐库…</string>
+    <string name="share_stage_adding_analyses">正在添加分析数据（%1$d/%2$d）…</string>
+
+    <!-- ── Transports (type de lien) ───────────────────────────────────── -->
+    <string name="share_transport_hotspot">本地热点</string>
+    <string name="share_transport_wifi_direct" translatable="false">Wi-Fi Direct</string>
+    <string name="share_transport_lan">同一 Wi-Fi</string>
+
+    <!-- ── Erreurs affichées à l'utilisateur ───────────────────────────── -->
+    <string name="share_error_peer_silent">对方手机不再响应。</string>
+    <string name="share_error_connection_lost">与对方手机的连接已中断。</string>
+    <string name="share_error_communication">与对方手机通信出错。</string>
+    <string name="share_error_permission_missing">缺少权限（附近的设备 / 位置信息）。</string>
+    <string name="share_error_unexpected">分享时出现意外错误。</string>
+    <string name="share_error_unexpected_exchange">与对方手机发生意外交换。</string>
+    <string name="share_error_incompatible_version">对方手机使用的 Fostiva 版本不兼容。</string>
+    <string name="share_error_token_expired">此分享码已失效。请让对方手机重新生成一个。</string>
+    <string name="share_error_no_wifi">此手机未连接任何 Wi-Fi。请将它连接到与对方手机相同的 Wi-Fi，或打开你的 Wi-Fi 热点。</string>
+    <string name="share_error_same_wifi_required">两部手机必须在同一个 Wi-Fi 上。</string>
+    <string name="share_error_wifi_not_found">找不到对方手机的 Wi-Fi，或连接未被接受。请让手机靠得更近，并接受 Android 对话框。如果仍然失败，请让对方选择“Wi-Fi Direct”，然后扫描对方的新二维码。</string>
+    <string name="share_error_wifi_refused">你拒绝了连接到对方手机的 Wi-Fi。</string>
+    <string name="share_error_auto_join_failed">自动连接失败。请在设置中加入下方的 Wi-Fi，然后返回 Fostiva：连接会自动完成。</string>
+    <string name="share_error_join_same_wifi">请将此手机连接到与对方手机相同的 Wi-Fi，然后返回 Fostiva。</string>
+    <string name="share_error_unreachable_same_wifi">无法连接对方手机。请确认对方在同一个 Wi-Fi 上（或你已加入所显示的 Wi-Fi），然后重试。</string>
+    <string name="share_error_unreachable_closer">无法连接对方手机。请让手机靠得更近，然后重试。</string>
+    <string name="share_error_max_service_time">已达到最长服务时间。</string>
+    <string name="share_error_cancelled_from_notification">已从通知中取消分享。</string>
+
+    <!-- ── Notification de partage ─────────────────────────────────────── -->
+    <string name="share_notification_channel_name">音乐分享</string>
+    <string name="share_notification_channel_desc">手机之间音乐分享的进度</string>
+    <string name="share_notification_title_default">Fostiva 分享</string>
+    <string name="share_notification_progress">%1$d%% · %2$s · 请保持 Fostiva 打开</string>
+    <string name="share_notification_keep_foreground">请让 Fostiva 保持在前台</string>
+
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Notifications, widget, Android Auto, messages brefs du DJ IA (arabe). Règles : voir strings_common.xml. -->
+<resources>
+
+    <!-- ── Canaux de notification ──────────────────────────────────────── -->
+    <string name="notification_channel_analysis_name">تحليل المكتبة</string>
+    <string name="notification_channel_analysis_desc">تقدم اكتشاف أغانيك وتحليلها.</string>
+    <string name="notification_channel_dj_ai_name">الدي جي</string>
+    <string name="notification_channel_dj_ai_desc">توفر الدي جي.</string>
+
+    <!-- ── Notification de lecture et annonces DJ IA ───────────────────── -->
+    <string name="notification_playback_idle_title" translatable="false">Fostiva</string>
+    <string name="notification_playback_idle_text">جاهز للتشغيل</string>
+    <string name="notification_dj_title">Fostiva - الدي جي</string>
+    <string name="notification_dj_ready_title">الدي جي جاهز</string>
+    <string name="notification_dj_ready_text">اضغط على عشوائي لتشغيله: سيتولى المهمة تلقائيًا.</string>
+    <string name="notification_shuffle_ready_title">التشغيل العشوائي الذكي متاح ✨</string>
+    <string name="notification_shuffle_ready_text">تحليل الدي جي جاهز. فعّل التشغيل العشوائي الذكي في المشغّل.</string>
+
+    <!-- ── Messages brefs du DJ IA ─────────────────────────────────────── -->
+    <string name="toast_dj_ready">الدي جي جاهز — الانتقال جارٍ</string>
+    <string name="toast_dj_activated">الدي جي قيد التشغيل</string>
+
+    <!-- ── Widget écran d'accueil ──────────────────────────────────────── -->
+    <string name="widget_label">Fostiva — المشغّل</string>
+    <string name="widget_no_track">اضغط لفتح Fostiva</string>
+    <string name="widget_preview_title">عنوان الأغنية</string>
+    <string name="widget_preview_subtitle">الفنان • الألبوم</string>
+
+    <!-- ── Descriptions d'accessibilité du widget ──────────────────────── -->
+    <string name="cd_artwork">غلاف الألبوم</string>
+    <string name="cd_play">تشغيل</string>
+    <string name="cd_pause">إيقاف مؤقت</string>
+    <string name="cd_skip_next">الأغنية التالية</string>
+    <string name="cd_skip_previous">الأغنية السابقة</string>
+
+    <!-- ── Android Auto ────────────────────────────────────────────────── -->
+    <string name="auto_root_recent">الأحدث</string>
+    <string name="auto_root_playlists">قوائم التشغيل</string>
+    <string name="auto_root_artists">الفنانون</string>
+    <string name="auto_root_albums">الألبومات</string>
+
+    <string name="notification_channel_fmix_name">معلومات F-Mix</string>
+    <string name="notification_fmix_paused_title">تم إيقاف F-Mix مؤقتًا</string>
+</resources>

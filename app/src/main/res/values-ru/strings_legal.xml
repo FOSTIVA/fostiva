@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Préférences › Crédits et licences, écran de démarrage -->
+    <string name="settings_page_credits">Авторы и лицензии</string>
+    <string name="settings_credits_summary">Кто создал Fostiva, модели ИИ, свободное ПО</string>
+    <string name="settings_section_legal">Правовая информация</string>
+    <string name="splash_license_line">Исходный код под лицензией %1$s</string>
+    <string name="splash_badge_description">Авторство: %1$s</string>
+    <string name="splash_logo_description">Логотип Fostiva</string>
+    <string name="credits_intro">Fostiva %1$s. Спасибо всем, чей труд делает это приложение возможным.</string>
+    <string name="credits_section_app">Приложение</string>
+    <string name="credits_code_title">Исходный код Fostiva</string>
+    <string name="credits_code_body">Исходный код Fostiva опубликован под лицензией %1$s: ты можешь использовать, изучать, распространять и улучшать его на её условиях. У моделей ИИ, логотипа и перечисленного ниже свободного ПО свои лицензии.</string>
+    <string name="credits_link_gpl">Прочитать лицензию</string>
+    <string name="credits_role_development">Разработка</string>
+    <string name="credits_role_logo">Логотип</string>
+    <string name="credits_section_ai">Искусственный интеллект</string>
+    <string name="credits_section_ai_intro">ИИ-диджей анализирует твою музыку на телефоне с помощью предобученных моделей.</string>
+    <string name="credits_mtg_title">Модели Essentia — MTG-UPF</string>
+    <string name="credits_mtg_body">Используемые модели:</string>
+    <string name="credits_link_essentia">Страница моделей Essentia</string>
+    <string name="credits_mtg_license_line">Лицензия: %1$s</string>
+    <string name="credits_mtg_modified">Модели преобразованы в формат TFLite (ONNX сохранён в опубликованном виде); других изменений нет.</string>
+    <string name="credits_mtg_not_gpl">Эти файлы не охватываются лицензией GPL v3 на код.</string>
+    <string name="credits_mtg_noncommercial">Только некоммерческое использование.</string>
+    <string name="credits_mtg_no_endorsement">Fostiva — независимый проект: он не одобрен и не поддерживается MTG или Universitat Pompeu Fabra.</string>
+    <string name="credits_refs_title">Научные источники</string>
+    <string name="credits_refs_body">Авторы Essentia просят ссылаться на эти работы при использовании их моделей:</string>
+    <string name="credits_section_libs">Свободное ПО</string>
+    <string name="credits_section_libs_intro">Fostiva построена на этих свободных компонентах. Спасибо их авторам.</string>
+    <string name="credits_section_external">Внешняя ссылка</string>
+    <string name="credits_external_title">Ссылка для скачивания песен (Notube)</string>
+    <string name="credits_external_body">Кнопка скачивания на странице воспроизведения открывает в твоём браузере сторонний сайт для скачивания с YouTube (Notube). Он не является частью Fostiva, и Fostiva его не контролирует. Условия использования показываются перед первым применением: ты обязуешься использовать его законно и только для файлов, которые мог бы законно получить другим способом.</string>
+    <string name="credits_footer">За любой дополнительной информацией пиши на %1$s.</string>
+    <string name="credits_browser_error">На этом телефоне не найден веб-браузер.</string>
+
+    <!-- Conditions d'utilisation du lien de téléchargement (Notube) -->
+    <string name="notube_terms_heading">Условия использования этой ссылки</string>
+    <string name="notube_terms_s1_t">1. Что это за ссылка</string>
+    <string name="notube_terms_s1_b">Эта кнопка открывает в твоём веб-браузере сторонний сайт Notube. Это загрузчик YouTube. Этот сайт не создан, не управляется, не контролируется и не одобрен Fostiva или её разработчиками. Fostiva не размещает, не копирует, не скачивает контент и не получает к нему доступ, а также не проверяет, что ты скачиваешь.</string>
+    <string name="notube_terms_s2_t">2. Твои обязательства</string>
+    <string name="notube_terms_s2_b">Используя эту ссылку через Fostiva, ты обязуешься использовать её полностью законно и только для файлов, которые мог бы получить иным полностью законным способом: твой собственный контент, произведения общественного достояния, контент под свободной лицензией (например, Creative Commons), разрешающей копирование, или контент, который правообладатель разрешил тебе скачивать. Ты также обязуешься соблюдать авторское право, условия использования соответствующих сайтов (включая YouTube) и применимые к тебе законы.</string>
+    <string name="notube_terms_s3_t">3. Никакого поощрения</string>
+    <string name="notube_terms_s3_b">Fostiva не призывает тебя копировать защищённый контент. Скачивание контента без разрешения правообладателей может быть незаконным в твоей стране и повлечь гражданскую или уголовную ответственность.</string>
+    <string name="notube_terms_s4_t">4. Твоя ответственность</string>
+    <string name="notube_terms_s4_b">Только ты отвечаешь за то, как используешь эту ссылку и что скачиваешь. В максимально допустимой законом степени Fostiva и её разработчики не несут ответственности за скачанный тобой контент, за то, как ты его используешь, и за любой ущерб или убытки, связанные со сторонним сайтом (реклама, вредоносные страницы, сбор данных, недоступность…). Ничто в этом уведомлении не лишает тебя прав, которые закон предоставляет тебе как потребителю.</string>
+    <string name="notube_terms_s5_t">5. Сторонний сайт</string>
+    <string name="notube_terms_s5_b">У этого сайта свои условия, политика конфиденциальности, файлы cookie и реклама, которые Fostiva не контролирует. Он может измениться или исчезнуть в любой момент. Будь осторожен: могут открываться рекламные страницы. Игнорируй их, возвращайся назад и никогда ничего не устанавливай по их требованию. Fostiva не получает от него никакой информации.</string>
+    <string name="notube_terms_s6_t">6. Подтверждение твоего согласия</string>
+    <string name="notube_terms_s6_b">Когда ты ставишь галочку, Fostiva сохраняет только на твоём телефоне и никуда не отправляет дату и время твоего согласия, версию этого текста и версию приложения. Единственная цель — сохранить подтверждение того, что ты был проинформирован и принял на себя эти обязательства.</string>
+    <string name="notube_terms_s7_t">7. Если ты не согласен</string>
+    <string name="notube_terms_s7_b">Не ставь галочку и не продолжай. Fostiva прекрасно работает и без этой ссылки.</string>
+    <string name="notube_terms_checkbox">Я прочитал эти условия и принимаю их. Я обязуюсь использовать эту ссылку только законно и только для файлов, которые мог бы законно получить другим способом.</string>
+    <string name="notube_terms_accepted_on">Ты принял эти условия %1$s.</string>
+    <string name="notube_terms_reminder">Ты принял условия использования этой ссылки %1$s: только законное использование, для файлов, которые мог бы законно получить другим способом.</string>
+    <string name="notube_terms_read">Прочитать условия</string>
+</resources>

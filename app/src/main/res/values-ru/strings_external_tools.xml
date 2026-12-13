@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Outils externes : lien facultatif vers un site tiers (fichier supprimable avec la fonction, voir ExternalTools.kt) (values-ru). Règles : voir strings_common.xml.
+-->
+<resources>
+    <string name="settings_page_external_tools">Внешние инструменты</string>
+    <string name="settings_section_external_tools">Внешние инструменты</string>
+    <string name="settings_external_tools_summary">Необязательная ссылка на сторонний сайт</string>
+    <string name="settings_external_tools_intro">Необязательный ярлык на независимый сайт. По умолчанию он выключен.</string>
+    <string name="settings_external_tools_toggle">Показывать ссылку</string>
+    <string name="settings_external_tools_toggle_desc">При включении сначала потребуется ваше подтверждение. Отключить её можно в любой момент.</string>
+    <string name="settings_external_tools_open">Открыть сайт</string>
+    <string name="settings_external_tools_open_desc">Открывается в вашем браузере. Fostiva ничего не отправляет на этот сайт.</string>
+    <string name="settings_external_tools_no_browser">Нет браузера, чтобы открыть эту ссылку.</string>
+    <string name="settings_external_tools_notes_title">Пожалуйста, прочитайте</string>
+    <string name="settings_external_tools_note_independent">Fostiva не размещает, не предоставляет, не эксплуатирует, не рекомендует и не одобряет этот сторонний сервис и не связана ни с ним, ни с какой-либо платформой. Кнопка лишь открывает его сайт в вашем браузере.</string>
+    <string name="settings_external_tools_note_terms">Сервис независим. У него свои условия использования и своя политика конфиденциальности, которые Fostiva не контролирует.</string>
+    <string name="settings_external_tools_note_responsibility">Вы сами отвечаете за соблюдение закона об авторском праве и условий платформ, которыми пользуетесь. Копируйте только то, что вам разрешено копировать: ваши собственные материалы, общественное достояние, материалы под лицензией, которая это допускает, или с разрешения правообладателя. Fostiva не поощряет копирование защищённого контента.</string>
+    <string name="settings_external_tools_note_nodata">Fostiva ничего не отправляет на этот сайт: ни адреса, ни содержимого буфера обмена, ни идентификаторов.</string>
+    <string name="settings_external_tools_note_removal">Эта ссылка может быть удалена в любое время и без предупреждения.</string>
+    <string name="settings_external_tools_consent_title">Прежде чем продолжить</string>
+    <string name="settings_external_tools_consent_check">Я прочитал(а) эти сведения и понимаю, что сам(а) отвечаю за свои действия на этом сайте.</string>
+    <string name="settings_external_tools_consent_confirm">Включить</string>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bannière de rappel de mise à jour (hors ligne, sans croix, trois boutons) -->
+    <string name="update_banner_title">Пора проверить обновления?</string>
+    <string name="update_banner_body">Fostiva %1$s в последний раз обновлялась или проверялась %2$s. Возможно, доступна более новая версия.</string>
+    <string name="update_action_see_latest">Посмотреть последнюю версию</string>
+    <string name="update_action_up_to_date">У меня последняя версия</string>
+    <string name="update_action_later">Позже</string>
+    <string name="update_browser_hint">Откроется твой браузер. Сама Fostiva никогда не выходит в интернет.</string>
+    <string name="update_browser_error">На этом телефоне не найден веб-браузер.</string>
+    <!-- Vérification d'un fichier de mise à jour choisi par l'utilisateur (sans autorisation spéciale) -->
+    <string name="update_found_title">Новая версия готова</string>
+    <string name="update_found_body">Файл «%1$s» содержит Fostiva %2$s (у тебя %3$s). Он подписан тем же разработчиком, поэтому Android примет его как обновление. Твоя музыка, плейлисты и настройки сохранятся.</string>
+    <string name="update_found_hint">Открой свои файлы, нажми на этот файл и подтверди установку в Android.</string>
+    <string name="update_found_action_open_files">Открыть мои файлы</string>
+    <string name="update_result_title_problem">Этот файл нельзя использовать</string>
+    <string name="update_result_not_fostiva">Файл «%1$s» — не Fostiva: он принадлежит другому приложению.</string>
+    <string name="update_result_not_newer">Файл «%1$s» содержит Fostiva %2$s, которая не новее твоей версии (%3$s).</string>
+    <string name="update_result_wrong_signature">Файл «%1$s» подписан не тем же разработчиком, что и твоя Fostiva, поэтому Android откажется устанавливать его поверх текущей версии. Скачай его заново с официального сайта.</string>
+    <string name="update_result_unreadable">Не удалось прочитать файл «%1$s». Возможно, он загружен не полностью или это не файл приложения: скачай его заново.</string>
+    <string name="update_picker_error">На этом телефоне не найден выбор файлов.</string>
+    <string name="update_open_files_error">Не удалось открыть твои файлы.</string>
+    <!-- Préférences › Application › Mises à jour -->
+    <string name="settings_update_title">Обновления</string>
+    <string name="settings_update_summary">Версия %1$s · Выбери скачанный файл обновления, чтобы проверить его</string>
+</resources>

@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Bibliothèque audio (chinois simplifié) : onglets, recherche, tri, menus, sélection, détails album/artiste/genre,
+    historique, informations, éditeur de métadonnées, suppression de fichiers. Règles : voir strings_common.xml.
+-->
+<resources>
+
+    <!-- ── Écran Audio ─────────────────────────────────────────────────── -->
+    <string name="audio_tab_tracks">歌曲</string>
+    <string name="audio_tab_artists">艺术家</string>
+    <string name="audio_tab_albums">专辑</string>
+    <string name="audio_tab_genres">流派</string>
+    <string name="audio_search_tracks">搜索歌曲…</string>
+    <string name="audio_search_artists">搜索艺术家…</string>
+    <string name="audio_search_albums">搜索专辑…</string>
+    <string name="audio_search_genres">搜索流派…</string>
+    <string name="audio_search_default">搜索…</string>
+    <string name="audio_search_cd">搜索</string>
+    <string name="audio_search_clear_cd">清除搜索</string>
+    <string name="audio_sort_button_cd">排序</string>
+    <string name="audio_history_button_cd">历史记录</string>
+    <string name="audio_discovering_library">正在发现你的音乐库…</string>
+    <string name="audio_play_whole_list">播放整个列表</string>
+
+    <!-- ── Détails album / artiste / genre ─────────────────────────────── -->
+    <string name="audio_album_play">播放专辑</string>
+    <string name="audio_artist_play">播放该艺术家的歌曲</string>
+    <string name="audio_play_all">全部播放</string>
+    <string name="audio_shuffle_all">随机播放</string>
+    <string name="audio_shuffle_short">随机播放</string>
+    <string name="audio_album_title_cd">专辑</string>
+    <string name="audio_artist_title_cd">艺术家</string>
+    <string name="audio_play_item_cd">播放%1$s</string>
+    <string name="audio_play_genre_cd">播放流派%1$s</string>
+    <string name="audio_more_options_for_cd">%1$s 的更多选项</string>
+    <string name="audio_more_options_for_genre_cd">流派%1$s的更多选项</string>
+    <string name="audio_artist_summary">%1$s · %2$s</string>
+    <string name="audio_genre_see_all_more">查看全部 · 还有 %1$d 项</string>
+    <string name="audio_genre_expand_cd">展开</string>
+    <string name="audio_genre_collapse_cd">收起</string>
+    <string name="audio_total_duration">%1$s · %2$s</string>
+
+    <!-- ── Tri ─────────────────────────────────────────────────────────── -->
+    <string name="sort_title">排序</string>
+    <string name="sort_title_for_tab">排序 · %1$s</string>
+    <string name="sort_playlist_order">播放列表顺序</string>
+    <string name="sort_key_filename">字母顺序 · 文件名</string>
+    <string name="sort_key_artist">字母顺序 · 艺术家</string>
+    <string name="sort_key_album">字母顺序 · 专辑</string>
+    <string name="sort_key_genre">字母顺序 · 流派</string>
+    <string name="sort_key_recent">最近 · 修改日期</string>
+    <string name="sort_key_duration">时长</string>
+    <string name="sort_key_total_duration">总时长</string>
+    <string name="sort_key_playlist_order_desc">降序 · 从最后一首到第一首</string>
+    <string name="sort_key_playlist_order_asc">升序 · 原始顺序</string>
+    <string name="sort_dir_alpha_desc">降序 · Z → A</string>
+    <string name="sort_dir_alpha_asc">升序 · A → Z</string>
+    <string name="sort_dir_recent_desc">降序 · 最新的在前</string>
+    <string name="sort_dir_recent_asc">升序 · 最早的在前</string>
+    <string name="sort_dir_duration_desc">降序 · 最长的在前</string>
+    <string name="sort_dir_duration_asc">升序 · 最短的在前</string>
+    <string name="sort_key_title">按字母 · 标题</string>
+    <string name="sort_key_added">添加日期</string>
+    <string name="sort_key_year">年份</string>
+    <string name="sort_key_size">文件大小</string>
+    <string name="sort_key_quality">音质（比特率）</string>
+    <string name="sort_key_count">曲目数量</string>
+    <string name="sort_dir_year_desc">降序 · 最新年份优先</string>
+    <string name="sort_dir_year_asc">升序 · 最早年份优先</string>
+    <string name="sort_dir_size_desc">降序 · 最大优先</string>
+    <string name="sort_dir_size_asc">升序 · 最小优先</string>
+    <string name="sort_dir_quality_desc">降序 · 音质最高优先</string>
+    <string name="sort_dir_quality_asc">升序 · 音质最低优先</string>
+    <string name="sort_dir_count_desc">降序 · 曲目最多优先</string>
+    <string name="sort_dir_count_asc">升序 · 曲目最少优先</string>
+    <string name="sort_summary">%1$s — %2$s</string>
+
+    <!-- ── Sélection multiple ──────────────────────────────────────────── -->
+    <string name="selection_cancel_cd">取消选择</string>
+    <string name="selection_actions_cd">对所选项的操作</string>
+    <string name="selection_selected_cd">已选择</string>
+
+    <!-- ── Menu d'une piste (⋮) ────────────────────────────────────────── -->
+    <string name="song_menu_title">菜单 · %1$s</string>
+    <string name="song_menu_add_to_queue">添加到播放队列</string>
+    <string name="song_menu_add_to_playlist">添加到播放列表</string>
+    <string name="song_menu_remove_from_playlist">从播放列表中移除</string>
+    <string name="song_menu_add_favorite">添加到收藏</string>
+    <string name="song_menu_remove_favorite">从收藏中移除</string>
+    <string name="song_menu_view_artist">查看艺术家</string>
+    <string name="song_menu_view_album">查看专辑</string>
+    <string name="song_menu_full_info">完整信息</string>
+    <string name="song_menu_edit_metadata">编辑元数据</string>
+    <string name="song_menu_share">分享</string>
+    <string name="song_menu_share_fostiva">通过 Fostiva 分享</string>
+    <string name="song_menu_delete">从我的手机中删除</string>
+    <string name="song_menu_delete_count">从我的手机中删除（%1$d）</string>
+
+    <!-- ── Menu d'actions de groupe (sélection, album, artiste…) ───────── -->
+    <string name="group_menu_title_count">%1$d 首歌曲</string>
+    <string name="group_menu_no_genre">无流派</string>
+    <string name="group_menu_stat_tracks">歌曲</string>
+    <string name="group_menu_stat_duration">总时长</string>
+    <string name="group_menu_stat_size">总大小</string>
+    <string name="group_menu_stat_artists">艺术家</string>
+    <string name="group_menu_stat_albums">专辑</string>
+    <string name="group_menu_stat_genres">流派</string>
+    <string name="group_menu_stat_years">年份</string>
+    <string name="group_menu_stat_formats">格式</string>
+    <string name="group_menu_stat_favorites">收藏</string>
+    <string name="group_menu_stat_different">%1$d 种不同</string>
+    <string name="group_menu_years_range">%1$d – %2$d</string>
+    <string name="group_menu_favorites_ratio">%1$d / %2$d</string>
+    <string name="group_menu_tracks_and_duration">%1$s · %2$s</string>
+
+    <!-- ── Historique ──────────────────────────────────────────────────── -->
+    <string name="history_title">最近播放</string>
+    <string name="history_empty">最近没有播放过歌曲。</string>
+
+    <!-- ── Informations d'une piste ────────────────────────────────────── -->
+    <string name="song_info_title">标题</string>
+    <string name="song_info_artist">艺术家</string>
+    <string name="song_info_album_artist">专辑艺术家</string>
+    <string name="song_info_album">专辑</string>
+    <string name="song_info_genre">流派</string>
+    <string name="song_info_year">年份</string>
+    <string name="song_info_duration">时长</string>
+    <string name="song_info_format">格式</string>
+    <string name="song_info_bitrate">比特率</string>
+    <string name="song_info_bitrate_value">%1$d kbps</string>
+    <string name="song_info_sample_rate">采样率</string>
+    <string name="song_info_sample_rate_value">%1$d Hz</string>
+    <string name="song_info_size">大小</string>
+    <string name="song_info_path">路径</string>
+    <string name="song_info_favorite">收藏</string>
+
+    <!-- ── Éditeur de métadonnées ──────────────────────────────────────── -->
+    <string name="meta_editor_title">编辑元数据</string>
+    <string name="meta_editor_selected_count">已选择 %1$d 首歌曲</string>
+    <string name="meta_editor_save">保存</string>
+    <string name="meta_editor_close_cd">关闭</string>
+    <string name="meta_editor_err_title_empty">标题不能为空</string>
+    <string name="meta_editor_err_year">年份无效（1000–2999）</string>
+    <string name="meta_editor_err_number">数字无效</string>
+    <string name="meta_editor_err_filename">文件名无效</string>
+    <string name="meta_editor_unreadable_image">无法读取图片</string>
+    <string name="meta_editor_section_cover">专辑封面</string>
+    <string name="meta_editor_cover_kept_one">已保留当前封面</string>
+    <string name="meta_editor_cover_kept_many">已保留当前封面</string>
+    <string name="meta_editor_cover_new">新封面（随文件一起保存）</string>
+    <string name="meta_editor_cover_removed">封面将被移除</string>
+    <string name="meta_editor_cover_gallery">相册</string>
+    <string name="meta_editor_cover_remove">移除</string>
+    <string name="meta_editor_cover_undo">撤销更改</string>
+    <string name="meta_editor_section_info">信息</string>
+    <string name="meta_editor_unavailable_multi">多选时不可用</string>
+    <string name="meta_editor_field_title">标题</string>
+    <string name="meta_editor_field_artist">艺术家</string>
+    <string name="meta_editor_field_album_artist">专辑艺术家</string>
+    <string name="meta_editor_field_album">专辑</string>
+    <string name="meta_editor_field_genre">流派</string>
+    <string name="meta_editor_field_year">年份</string>
+    <string name="meta_editor_field_disc">光盘编号</string>
+    <string name="meta_editor_field_track">曲目编号</string>
+    <string name="meta_editor_field_composer">作曲家</string>
+    <string name="meta_editor_field_comment">备注</string>
+    <string name="meta_editor_reading_file">正在读取文件…</string>
+    <string name="meta_editor_multiple_values">多个值</string>
+    <string name="meta_editor_section_file">文件</string>
+    <string name="meta_editor_field_filename">文件名</string>
+    <string name="meta_editor_filename_follows_title">跟随标题（开头相同）</string>
+    <string name="meta_editor_filename_free">自由命名</string>
+    <string name="meta_editor_section_folder">文件夹</string>
+    <string name="meta_editor_current_folder">当前：%1$s</string>
+    <string name="meta_editor_folder_keep">不移动</string>
+    <string name="meta_editor_folder_choose">选择</string>
+    <string name="meta_editor_folder_artist_album">艺术家 / 专辑</string>
+    <string name="meta_editor_subfolders">子文件夹（可选）</string>
+    <string name="meta_editor_destination">目标位置：%1$s</string>
+    <string name="meta_editor_artist_album_hint">每首歌曲将移至 Music/&lt;艺术家&gt;/&lt;专辑&gt;/（根据编辑后的值）。</string>
+    <string name="meta_editor_move_restriction">Android 仅允许移动到：%1$s</string>
+    <string name="meta_editor_discard_title">放弃更改？</string>
+    <string name="meta_editor_discard_text">未保存的更改将会丢失。</string>
+    <string name="meta_editor_discard_confirm">放弃</string>
+    <string name="meta_editor_discard_keep">继续编辑</string>
+
+    <!-- Déroulement de l'enregistrement -->
+    <string name="meta_edit_failed_title">无法编辑</string>
+    <string name="meta_edit_progress_title">正在编辑…</string>
+    <string name="meta_edit_progress_count">%1$d / %2$d</string>
+    <string name="meta_edit_saving">正在保存…</string>
+    <string name="meta_edit_done_title">编辑已保存</string>
+    <string name="meta_edit_done_with_problems_title">编辑已完成，但出现了问题</string>
+    <string name="meta_edit_done_count">已编辑 %1$d 首歌曲。</string>
+    <string name="meta_edit_deferred">正在播放（或即将播放）：歌曲播放完毕后，将自动应用编辑：</string>
+    <string name="meta_edit_problems">问题：</string>
+
+    <!-- ── Suppression de fichiers ─────────────────────────────────────── -->
+    <string name="delete_confirm_title">删除确认</string>
+    <string name="delete_confirm_one">删除这首歌曲？</string>
+    <string name="delete_confirm_many">删除 %1$d 首歌曲？</string>
+    <string name="delete_confirm_text_one">音频文件将从你的手机中永久删除。此操作无法撤销。</string>
+    <string name="delete_confirm_text_many">这些音频文件将从你的手机中永久删除。此操作无法撤销。</string>
+    <string name="delete_confirm_and_others">以及另外 %1$d 项…</string>
+    <string name="delete_confirm_android_asks">Android 会再向你请求最后一次权限。</string>
+    <string name="delete_failed_title">无法删除</string>
+    <string name="delete_progress_title">正在删除…</string>
+    <string name="delete_done_with_problems_title">删除已完成，但出现了问题</string>
+    <string name="delete_done_count">已删除 %1$d 首歌曲。</string>
+    <string name="delete_problems">问题：</string>
+
+    <string name="song_menu_remove_from_queue">从播放队列中移除</string>
+    <string name="song_menu_remove_from_search_history">从搜索历史中移除</string>
+</resources>

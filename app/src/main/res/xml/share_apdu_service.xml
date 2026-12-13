@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — service d'émulation NFC (tag NDEF Type 4) utilisé par le partage de musique.
+     Les deux AID de l'application NDEF NFC Forum : v2.0 (…0101, essayé en premier par les lecteurs) et v1.0 (…0100,
+     essayé par certains lecteurs en repli). Catégorie « other » : aucune appli de paiement par défaut requise. -->
+<host-apdu-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/share_nfc_service_description"
+    android:requireDeviceUnlock="false">
+    <aid-group
+        android:category="other"
+        android:description="@string/share_nfc_aid_description">
+        <aid-filter android:name="D2760000850101" />
+        <aid-filter android:name="D2760000850100" />
+    </aid-group>
+</host-apdu-service>

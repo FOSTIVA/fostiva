@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Préférences › Aide et diagnostic (e-mail au support avec les journaux des 3 derniers jours) -->
+    <string name="settings_page_diagnostic">帮助与诊断</string>
+    <string name="settings_diagnostic_summary">联系支持并附上日志</string>
+    <string name="diag_intro">遇到问题了？Fostiva 会准备一封发给 %1$s 的邮件，附上最近 3 天的日志，并留出位置让你说明问题。不会自动发送任何内容：由你检查邮件并亲自发送。</string>
+    <string name="diag_attach_title">将附带的内容</string>
+    <string name="diag_attach_body">最近 3 天的日志文件（记录应用行为的文本日志）。其中可能提到歌曲标题和文件名。邮件中还包含 Fostiva 和 Android 的版本、你的手机型号和应用语言。不含账号、联系人或音乐文件。</string>
+    <string name="diag_action_send">联系支持</string>
+    <string name="diag_preparing">正在准备…</string>
+    <string name="diag_logs_title">你的日志</string>
+    <string name="diag_logs_row_label">日志文件（最近 3 天）</string>
+    <string name="diag_logs_row_value">%1$d · %2$s</string>
+    <string name="diag_clear_row">删除已保存的日志</string>
+    <string name="diag_clear_action">删除</string>
+    <string name="diag_clear_hint">超过 7 天的日志会自动删除。当前会话的日志会保留。</string>
+    <string name="diag_clear_confirm_title">删除已保存的日志？</string>
+    <string name="diag_clear_confirm_body">之前会话的日志将被清除，之后将无法再附在发给支持的邮件中。</string>
+    <string name="diag_clear_done">日志已删除。</string>
+    <string name="diag_no_mail_app">未找到邮件应用。你可以用任何邮箱服务写信给 %1$s。</string>
+    <string name="diag_prepare_error">无法准备报告。你仍然可以写信给 %1$s。</string>
+    <string name="diag_mail_subject">Fostiva %1$s — 求助</string>
+    <string name="diag_mail_intro">你好，\n\n我在使用 Fostiva 时需要帮助。\n\n发生了什么？（请在下方写明：你做了什么、你期望什么、你看到了什么。）\n\n</string>
+    <string name="diag_mail_tech">技术信息（自动添加，请保留）：\nFostiva %1$s · Android %2$s（API %3$d）· %4$s · 语言 %5$s</string>
+    <string name="diag_mail_chooser">通过以下方式发送…</string>
+</resources>

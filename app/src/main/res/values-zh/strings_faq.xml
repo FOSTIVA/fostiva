@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — FAQ (chinois simplifié). Règles générales : voir strings_common.xml.
+    Page : Préférences › FAQ. Liste, ordre et priorités : ui/settings/faq/FaqContent.kt.
+-->
+<resources>
+
+    <!-- ── Interface de la page ─────────────────────────────────────────── -->
+    <string name="settings_faq_search_hint">搜索问题…</string>
+    <string name="settings_faq_no_result_title">没有找到相关问题</string>
+    <string name="settings_faq_no_result_text">试试其他关键词，或清除搜索以查看所有问题。</string>
+
+    <!-- ── Questions / réponses (une paire par identifiant, dans l'ordre du catalogue) ── -->
+    <string name="faq_offline_q">Fostiva 需要联网吗？</string>
+    <string name="faq_offline_a">不需要。Fostiva 播放的是存放在你手机里的音乐文件，所以即使没有网络，你也能随时随地收听。DJ 同样完全在你的手机上运行：不会通过互联网发送任何内容。只有当你自己选择在浏览器中打开链接时，才会用到网络连接。</string>
+
+    <string name="faq_library_missing_q">我的有些歌曲没有显示，怎么办？</string>
+    <string name="faq_library_missing_a">先确认 Fostiva 有权访问你的音频文件（偏好设置 › 权限 › 访问音频文件）。然后打开 偏好设置 › 音乐库，点按“立即扫描”。如果歌曲仍然缺失，请检查它所在的文件夹是否在“排除的文件夹”中，以及它是否短于“最短时长”。</string>
+
+    <string name="faq_exclude_folders_q">怎样让播客或录音不出现在音乐库里？</string>
+    <string name="faq_exclude_folders_a">打开 偏好设置 › 音乐库 › “排除的文件夹”，选择你不想要的文件夹（播客、语音录音、游戏音效等）。它们里面的歌曲会在下次扫描后从音乐库中消失，你随时可以把文件夹重新加回来。你还可以设置“最短时长”，跳过铃声和很短的片段。</string>
+
+    <string name="faq_dj_q">什么是 DJ？为什么还不能用？</string>
+    <string name="faq_dj_a">DJ 会直接在你的手机上分析你的歌曲，然后挑选接下来播放的内容。当音乐库中有足够多的歌曲分析完成后，它会自动启用；进度可在 偏好设置 › DJ 中查看。准备好后，点按“随机播放”按钮即可使用。</string>
+
+    <string name="faq_transitions_q">怎样改变歌曲之间的衔接方式？</string>
+    <string name="faq_transitions_a">打开 偏好设置 › 歌曲之间的过渡。你可以选择无过渡、经典淡入淡出（当前歌曲渐弱，然后下一首渐强），或 F-Mix——一种 DJ 风格的混音，可在 DJ 模式下使用。在网络扬声器上播放时，F-Mix 不适用。</string>
+
+    <string name="faq_equalizer_q">在哪里调节低音和高音？</string>
+    <string name="faq_equalizer_a">均衡器就在偏好设置的最上方，位于“播放”部分。选择一个预设，或自己调整每个频段；这些设置适用于你的所有音乐，包括 DJ。</string>
+
+    <string name="faq_background_stop_q">为什么屏幕关闭后音乐会停止，或播放控制消失？</string>
+    <string name="faq_background_stop_a">有些手机为了省电会关闭后台应用。请在 偏好设置 › 权限 中允许“通知”（用来显示播放控制），并打开“忽略电池优化”，这样系统就不会中断你的音乐。</string>
+
+    <string name="faq_playlists_transfer_q">我可以把播放列表转移到另一部手机或分享出去吗？</string>
+    <string name="faq_playlists_transfer_a">可以。在“播放列表”页面，点按某个列表上的“导出 / 分享…”。完整包（.zip）包含音乐，因此即使对方没有这些歌曲也能使用；更轻量的列表（M3U8、XSPF、PLS）不含音乐。要导入列表，请使用“导入播放列表”。</string>
+
+    <string name="faq_cast_q">怎样在 Sonos 或 DLNA 扬声器上播放音乐？</string>
+    <string name="faq_cast_a">让手机连接到与扬声器相同的 Wi-Fi 网络，然后打开“音频输出”面板，在“Wi-Fi 扬声器”列表中选择你的扬声器（没有出现时点按“刷新”）。如果什么都没显示，请检查是否已在 偏好设置 › 权限 中授予“附近的设备”权限。</string>
+
+    <string name="faq_share_q">怎样和朋友分享音乐？</string>
+    <string name="faq_share_a">打开“分享音乐”，选择要发送的内容，让朋友用手机相机扫描二维码，或者把两部手机靠近（NFC）。无需联网。你甚至可以把 Fostiva 应用本身发送给还没有安装的朋友。</string>
+
+</resources>

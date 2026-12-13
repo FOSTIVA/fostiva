@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Configuration de sécurité réseau v3
+    ════════════════════════════════════════════════════════════════════
+    CORRECTION CRITIQUE :
+
+    L'ancienne version utilisait <domain> avec des adresses IP numériques
+    (192.168.1.0, 10.0.0.0, etc.). Android IGNORE silencieusement les IPs
+    numériques dans les balises <domain> — seuls les noms d'hôte sont
+    acceptés (ex: "sonos.local", "myserver.lan").
+
+    Résultat : base-config cleartextTrafficPermitted="false" s'appliquait
+    à TOUT le trafic, y compris les Sonos sur 192.168.x.x →
+    SocketTimeoutException sur toutes les requêtes HTTP port 1400.
+
+    SOLUTION : base-config cleartextTrafficPermitted="true"
+    ════════════════════════════════════════════════════════════════════
+    Source : developer.android.com/training/articles/security-config
+    "The domain element's value is a hostname. Wildcards are not supported.
+     IP addresses are not supported."
+
+    Le trafic Internet (Sonos Cloud API, Retrofit) utilise déjà HTTPS
+    de toute façon — cette config n'affaiblit pas la sécurité globale.
+    ════════════════════════════════════════════════════════════════════
+-->
+<network-security-config>
+
+    <!--
+        Autoriser HTTP cleartext globalement.
+        Obligatoire pour :
+          - Commandes SOAP Sonos UPnP (http://ip:1400/...)
+          - NanoHTTPD local (http://phoneIP:8080/stream)
+          - Lecture device_description.xml, /status/info, ZoneGroupTopology
+    -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+
+</network-security-config>

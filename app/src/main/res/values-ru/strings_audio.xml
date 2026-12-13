@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Bibliothèque audio (russe) : onglets, recherche, tri, menus, sélection, détails album/artiste/genre,
+    historique, informations, éditeur de métadonnées, suppression de fichiers. Règles : voir strings_common.xml.
+-->
+<resources>
+
+    <!-- ── Écran Audio ─────────────────────────────────────────────────── -->
+    <string name="audio_tab_tracks">Треки</string>
+    <string name="audio_tab_artists">Исполнители</string>
+    <string name="audio_tab_albums">Альбомы</string>
+    <string name="audio_tab_genres">Жанры</string>
+    <string name="audio_search_tracks">Найти трек…</string>
+    <string name="audio_search_artists">Найти исполнителя…</string>
+    <string name="audio_search_albums">Найти альбом…</string>
+    <string name="audio_search_genres">Найти жанр…</string>
+    <string name="audio_search_default">Поиск…</string>
+    <string name="audio_search_cd">Поиск</string>
+    <string name="audio_search_clear_cd">Очистить поиск</string>
+    <string name="audio_sort_button_cd">Сортировка</string>
+    <string name="audio_history_button_cd">История</string>
+    <string name="audio_discovering_library">Изучаем твою библиотеку…</string>
+    <string name="audio_play_whole_list">Воспроизвести весь список</string>
+
+    <!-- ── Détails album / artiste / genre ─────────────────────────────── -->
+    <string name="audio_album_play">Воспроизвести альбом</string>
+    <string name="audio_artist_play">Воспроизвести треки исполнителя</string>
+    <string name="audio_play_all">Играть всё</string>
+    <string name="audio_shuffle_all">Вперемешку</string>
+    <string name="audio_shuffle_short">Вперемешку</string>
+    <string name="audio_album_title_cd">Альбом</string>
+    <string name="audio_artist_title_cd">Исполнитель</string>
+    <string name="audio_play_item_cd">Воспроизвести: %1$s</string>
+    <string name="audio_play_genre_cd">Воспроизвести жанр %1$s</string>
+    <string name="audio_more_options_for_cd">Другие действия для «%1$s»</string>
+    <string name="audio_more_options_for_genre_cd">Другие действия для жанра %1$s</string>
+    <string name="audio_artist_summary">%1$s · %2$s</string>
+    <string name="audio_genre_see_all_more">Показать все · ещё %1$d</string>
+    <string name="audio_genre_expand_cd">Развернуть</string>
+    <string name="audio_genre_collapse_cd">Свернуть</string>
+    <string name="audio_total_duration">%1$s · %2$s</string>
+
+    <!-- ── Tri ─────────────────────────────────────────────────────────── -->
+    <string name="sort_title">Сортировка</string>
+    <string name="sort_title_for_tab">Сортировка · %1$s</string>
+    <string name="sort_playlist_order">Порядок плейлиста</string>
+    <string name="sort_key_filename">По алфавиту · имя файла</string>
+    <string name="sort_key_artist">По алфавиту · исполнитель</string>
+    <string name="sort_key_album">По алфавиту · альбом</string>
+    <string name="sort_key_genre">По алфавиту · жанр</string>
+    <string name="sort_key_recent">По новизне · дата изменения</string>
+    <string name="sort_key_duration">Длительность</string>
+    <string name="sort_key_total_duration">Общая длительность</string>
+    <string name="sort_key_playlist_order_desc">По убыванию · с последнего к первому</string>
+    <string name="sort_key_playlist_order_asc">По возрастанию · исходный порядок</string>
+    <string name="sort_dir_alpha_desc">По убыванию · Я → А</string>
+    <string name="sort_dir_alpha_asc">По возрастанию · А → Я</string>
+    <string name="sort_dir_recent_desc">По убыванию · сначала новые</string>
+    <string name="sort_dir_recent_asc">По возрастанию · сначала старые</string>
+    <string name="sort_dir_duration_desc">По убыванию · сначала самые длинные</string>
+    <string name="sort_dir_duration_asc">По возрастанию · сначала самые короткие</string>
+    <string name="sort_key_title">По алфавиту · название</string>
+    <string name="sort_key_added">Дата добавления</string>
+    <string name="sort_key_year">Год</string>
+    <string name="sort_key_size">Размер файла</string>
+    <string name="sort_key_quality">Качество звука (битрейт)</string>
+    <string name="sort_key_count">Количество треков</string>
+    <string name="sort_dir_year_desc">По убыванию · сначала самый новый год</string>
+    <string name="sort_dir_year_asc">По возрастанию · сначала самый старый год</string>
+    <string name="sort_dir_size_desc">По убыванию · сначала самые большие</string>
+    <string name="sort_dir_size_asc">По возрастанию · сначала самые маленькие</string>
+    <string name="sort_dir_quality_desc">По убыванию · сначала лучшее качество</string>
+    <string name="sort_dir_quality_asc">По возрастанию · сначала худшее качество</string>
+    <string name="sort_dir_count_desc">По убыванию · сначала больше всего треков</string>
+    <string name="sort_dir_count_asc">По возрастанию · сначала меньше всего треков</string>
+    <string name="sort_summary">%1$s — %2$s</string>
+
+    <!-- ── Sélection multiple ──────────────────────────────────────────── -->
+    <string name="selection_cancel_cd">Отменить выбор</string>
+    <string name="selection_actions_cd">Действия с выбранным</string>
+    <string name="selection_selected_cd">Выбрано</string>
+
+    <!-- ── Menu d'une piste (⋮) ────────────────────────────────────────── -->
+    <string name="song_menu_title">Меню · %1$s</string>
+    <string name="song_menu_add_to_queue">Добавить в очередь</string>
+    <string name="song_menu_add_to_playlist">Добавить в плейлист</string>
+    <string name="song_menu_remove_from_playlist">Убрать из плейлиста</string>
+    <string name="song_menu_add_favorite">Добавить в избранное</string>
+    <string name="song_menu_remove_favorite">Убрать из избранного</string>
+    <string name="song_menu_view_artist">Открыть исполнителя</string>
+    <string name="song_menu_view_album">Открыть альбом</string>
+    <string name="song_menu_full_info">Полная информация</string>
+    <string name="song_menu_edit_metadata">Изменить метаданные</string>
+    <string name="song_menu_share">Поделиться</string>
+    <string name="song_menu_share_fostiva">Поделиться через Fostiva</string>
+    <string name="song_menu_delete">Удалить с телефона</string>
+    <string name="song_menu_delete_count">Удалить с телефона (%1$d)</string>
+
+    <!-- ── Menu d'actions de groupe (sélection, album, artiste…) ───────── -->
+    <string name="group_menu_title_count">Треков: %1$d</string>
+    <string name="group_menu_no_genre">Без жанра</string>
+    <string name="group_menu_stat_tracks">Треки</string>
+    <string name="group_menu_stat_duration">Общая длительность</string>
+    <string name="group_menu_stat_size">Общий размер</string>
+    <string name="group_menu_stat_artists">Исполнители</string>
+    <string name="group_menu_stat_albums">Альбомы</string>
+    <string name="group_menu_stat_genres">Жанры</string>
+    <string name="group_menu_stat_years">Годы</string>
+    <string name="group_menu_stat_formats">Форматы</string>
+    <string name="group_menu_stat_favorites">Избранное</string>
+    <string name="group_menu_stat_different">Разных: %1$d</string>
+    <string name="group_menu_years_range">%1$d – %2$d</string>
+    <string name="group_menu_favorites_ratio">%1$d / %2$d</string>
+    <string name="group_menu_tracks_and_duration">%1$s · %2$s</string>
+
+    <!-- ── Historique ──────────────────────────────────────────────────── -->
+    <string name="history_title">Недавно прослушанные</string>
+    <string name="history_empty">Недавно не было прослушано ни одного трека.</string>
+
+    <!-- ── Informations d'une piste ────────────────────────────────────── -->
+    <string name="song_info_title">Название</string>
+    <string name="song_info_artist">Исполнитель</string>
+    <string name="song_info_album_artist">Исполнитель альбома</string>
+    <string name="song_info_album">Альбом</string>
+    <string name="song_info_genre">Жанр</string>
+    <string name="song_info_year">Год</string>
+    <string name="song_info_duration">Длительность</string>
+    <string name="song_info_format">Формат</string>
+    <string name="song_info_bitrate">Битрейт</string>
+    <string name="song_info_bitrate_value">%1$d кбит/с</string>
+    <string name="song_info_sample_rate">Частота дискретизации</string>
+    <string name="song_info_sample_rate_value">%1$d Гц</string>
+    <string name="song_info_size">Размер</string>
+    <string name="song_info_path">Путь</string>
+    <string name="song_info_favorite">Избранное</string>
+
+    <!-- ── Éditeur de métadonnées ──────────────────────────────────────── -->
+    <string name="meta_editor_title">Изменить метаданные</string>
+    <string name="meta_editor_selected_count">Выбрано треков: %1$d</string>
+    <string name="meta_editor_save">Сохранить</string>
+    <string name="meta_editor_close_cd">Закрыть</string>
+    <string name="meta_editor_err_title_empty">Название не может быть пустым</string>
+    <string name="meta_editor_err_year">Недопустимый год (1000–2999)</string>
+    <string name="meta_editor_err_number">Недопустимое число</string>
+    <string name="meta_editor_err_filename">Недопустимое имя файла</string>
+    <string name="meta_editor_unreadable_image">Не удаётся прочитать изображение</string>
+    <string name="meta_editor_section_cover">Обложка</string>
+    <string name="meta_editor_cover_kept_one">Текущая обложка сохранена</string>
+    <string name="meta_editor_cover_kept_many">Текущие обложки сохранены</string>
+    <string name="meta_editor_cover_new">Новая обложка (сохраняется вместе с файлом)</string>
+    <string name="meta_editor_cover_removed">Обложка будет удалена</string>
+    <string name="meta_editor_cover_gallery">Галерея</string>
+    <string name="meta_editor_cover_remove">Убрать</string>
+    <string name="meta_editor_cover_undo">Отменить изменение</string>
+    <string name="meta_editor_section_info">Информация</string>
+    <string name="meta_editor_unavailable_multi">Недоступно для нескольких треков</string>
+    <string name="meta_editor_field_title">Название</string>
+    <string name="meta_editor_field_artist">Исполнитель</string>
+    <string name="meta_editor_field_album_artist">Исполнитель альбома</string>
+    <string name="meta_editor_field_album">Альбом</string>
+    <string name="meta_editor_field_genre">Жанр</string>
+    <string name="meta_editor_field_year">Год</string>
+    <string name="meta_editor_field_disc">№ диска</string>
+    <string name="meta_editor_field_track">№ трека</string>
+    <string name="meta_editor_field_composer">Композитор</string>
+    <string name="meta_editor_field_comment">Комментарий</string>
+    <string name="meta_editor_reading_file">Чтение файла…</string>
+    <string name="meta_editor_multiple_values">Несколько значений</string>
+    <string name="meta_editor_section_file">Файл</string>
+    <string name="meta_editor_field_filename">Имя файла</string>
+    <string name="meta_editor_filename_follows_title">Следует за названием (в начале совпадает)</string>
+    <string name="meta_editor_filename_free">Своё имя</string>
+    <string name="meta_editor_section_folder">Папка</string>
+    <string name="meta_editor_current_folder">Сейчас: %1$s</string>
+    <string name="meta_editor_folder_keep">Не перемещать</string>
+    <string name="meta_editor_folder_choose">Выбрать</string>
+    <string name="meta_editor_folder_artist_album">Исполнитель / Альбом</string>
+    <string name="meta_editor_subfolders">Вложенные папки (необязательно)</string>
+    <string name="meta_editor_destination">Назначение: %1$s</string>
+    <string name="meta_editor_artist_album_hint">Каждый трек будет перемещён в Music/&lt;исполнитель&gt;/&lt;альбом&gt;/ (по его значениям после редактирования).</string>
+    <string name="meta_editor_move_restriction">Android разрешает перемещение только в: %1$s</string>
+    <string name="meta_editor_discard_title">Отменить изменения?</string>
+    <string name="meta_editor_discard_text">Несохранённые изменения будут потеряны.</string>
+    <string name="meta_editor_discard_confirm">Отменить</string>
+    <string name="meta_editor_discard_keep">Продолжить редактирование</string>
+
+    <!-- Déroulement de l'enregistrement -->
+    <string name="meta_edit_failed_title">Не удалось изменить</string>
+    <string name="meta_edit_progress_title">Идёт редактирование…</string>
+    <string name="meta_edit_progress_count">%1$d / %2$d</string>
+    <string name="meta_edit_saving">Сохранение…</string>
+    <string name="meta_edit_done_title">Изменения сохранены</string>
+    <string name="meta_edit_done_with_problems_title">Редактирование завершено с ошибками</string>
+    <string name="meta_edit_done_count">Изменено треков: %1$d.</string>
+    <string name="meta_edit_deferred">Воспроизводится сейчас (или вот-вот начнёт): изменение применится автоматически, как только трек доиграет:</string>
+    <string name="meta_edit_problems">Ошибки:</string>
+
+    <!-- ── Suppression de fichiers ─────────────────────────────────────── -->
+    <string name="delete_confirm_title">Подтверждение удаления</string>
+    <string name="delete_confirm_one">Удалить этот трек?</string>
+    <string name="delete_confirm_many">Удалить треки (%1$d)?</string>
+    <string name="delete_confirm_text_one">Аудиофайл будет навсегда удалён с твоего телефона. Это действие нельзя отменить.</string>
+    <string name="delete_confirm_text_many">Аудиофайлы будут навсегда удалены с твоего телефона. Это действие нельзя отменить.</string>
+    <string name="delete_confirm_and_others">и ещё %1$d…</string>
+    <string name="delete_confirm_android_asks">Android запросит у тебя ещё одно, последнее разрешение.</string>
+    <string name="delete_failed_title">Не удалось удалить</string>
+    <string name="delete_progress_title">Удаление…</string>
+    <string name="delete_done_with_problems_title">Удаление завершено с ошибками</string>
+    <string name="delete_done_count">Удалено треков: %1$d.</string>
+    <string name="delete_problems">Ошибки:</string>
+
+    <string name="song_menu_remove_from_queue">Убрать из очереди</string>
+    <string name="song_menu_remove_from_search_history">Убрать из истории поиска</string>
+</resources>

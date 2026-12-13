@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bannière de rappel de mise à jour (hors ligne, sans croix, trois boutons) -->
+    <string name="update_banner_title">Zeit, nach Updates zu schauen?</string>
+    <string name="update_banner_body">Fostiva %1$s wurde zuletzt am %2$s aktualisiert oder geprüft. Möglicherweise gibt es eine neuere Version.</string>
+    <string name="update_action_see_latest">Neueste Version ansehen</string>
+    <string name="update_action_up_to_date">Ich bin aktuell</string>
+    <string name="update_action_later">Später</string>
+    <string name="update_browser_hint">Dies öffnet deinen Browser. Fostiva selbst geht nie online.</string>
+    <string name="update_browser_error">Auf diesem Telefon wurde kein Webbrowser gefunden.</string>
+    <!-- Vérification d'un fichier de mise à jour choisi par l'utilisateur (sans autorisation spéciale) -->
+    <string name="update_found_title">Eine neue Version ist bereit</string>
+    <string name="update_found_body">„%1$s“ enthält Fostiva %2$s (du hast %3$s). Sie ist vom selben Entwickler signiert, daher akzeptiert Android sie als Update. Deine Musik, Playlists und Einstellungen bleiben erhalten.</string>
+    <string name="update_found_hint">Öffne deine Dateien, tippe auf diese Datei und bestätige dann die Installation in Android.</string>
+    <string name="update_found_action_open_files">Meine Dateien öffnen</string>
+    <string name="update_result_title_problem">Diese Datei kann nicht verwendet werden</string>
+    <string name="update_result_not_fostiva">„%1$s“ ist nicht Fostiva: Sie gehört zu einer anderen App.</string>
+    <string name="update_result_not_newer">„%1$s“ enthält Fostiva %2$s, das nicht neuer ist als deine Version (%3$s).</string>
+    <string name="update_result_wrong_signature">„%1$s“ wurde nicht vom selben Entwickler signiert wie dein Fostiva, deshalb würde Android die Installation über deine aktuelle Version verweigern. Lade die Datei erneut von der offiziellen Website herunter.</string>
+    <string name="update_result_unreadable">„%1$s“ konnte nicht gelesen werden. Möglicherweise ist sie unvollständig oder keine App-Datei: Lade sie erneut herunter.</string>
+    <string name="update_picker_error">Auf diesem Telefon wurde keine Dateiauswahl gefunden.</string>
+    <string name="update_open_files_error">Deine Dateien konnten nicht geöffnet werden.</string>
+    <!-- Préférences › Application › Mises à jour -->
+    <string name="settings_update_title">Updates</string>
+    <string name="settings_update_summary">Version %1$s · Eine heruntergeladene Update-Datei zur Prüfung auswählen</string>
+</resources>

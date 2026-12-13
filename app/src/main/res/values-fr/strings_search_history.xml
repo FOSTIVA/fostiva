@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Historique de recherche de la page Audio (liste + réglages Préférences › Apparence › Page Audio) (values-fr). Règles : voir strings_common.xml.
+-->
+<resources>
+    <string name="search_history_empty_title">Aucune recherche récente</string>
+    <string name="search_history_empty_hint">Les chansons, artistes, albums et genres auxquels vos recherches mènent apparaîtront ici.</string>
+    <string name="search_history_genre_subtitle">Genre · %1$s</string>
+    <string name="search_history_toast_added">Ajouté à la file d’attente</string>
+    <string name="settings_appearance_search_history">Historique de recherche</string>
+    <string name="settings_appearance_search_history_desc">Affiche vos 30 dernières recherches réussies quand la barre de recherche est vide. Une recherche compte dès qu’elle mène à lire une chanson ou un genre, à l’ajouter à la file d’attente, ou à ouvrir un artiste ou un album. Tout reste sur cet appareil.</string>
+    <string name="settings_appearance_search_history_clear">Effacer l’historique de recherche</string>
+    <string name="settings_appearance_search_history_clear_title">Effacer l’historique de recherche ?</string>
+    <string name="settings_appearance_search_history_clear_body">Les recherches récentes affichées dans la page Audio seront supprimées. Votre musique n’est pas touchée.</string>
+    <string name="settings_appearance_search_history_clear_confirm">Effacer</string>
+    <string name="settings_toast_search_history_cleared">Historique de recherche effacé</string>
+    <string name="search_history_remove_cd">Retirer %1$s de l’historique de recherche</string>
+</resources>

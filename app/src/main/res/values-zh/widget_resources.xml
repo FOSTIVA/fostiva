@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — (fichier volontairement vide)
+    Les couleurs du widget (widget_red, widget_surface, widget_scrim) sont désormais centralisées dans
+    res/values/colors.xml, avec toutes les autres couleurs XML. Ce fichier peut être SUPPRIMÉ du projet.
+-->
+<resources />

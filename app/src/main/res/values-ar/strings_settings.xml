@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Préférences (arabe). Voir les règles en tête de strings_common.xml.
+    Pages : principale · Bibliothèque · DJ IA · Personnalisation · Transitions · Apparence · Autorisations ·
+    Tutoriels · FAQ · Confidentialité · Égaliseur. (La page Langue est dans strings_common.xml.)
+-->
+<resources>
+
+    <!-- ── Page principale ─────────────────────────────────────────────── -->
+    <string name="settings_title">التفضيلات</string>
+    <string name="settings_section_playback">التشغيل</string>
+    <string name="settings_section_music_ai">الموسيقى &amp; الذكاء</string>
+    <string name="settings_section_app">التطبيق</string>
+    <string name="settings_section_help">المساعدة</string>
+    <string name="settings_section_about">حول</string>
+
+    <!-- Titres des sous-pages (aussi utilisés comme titre de la ligne dans la page principale) -->
+    <string name="settings_page_library">المكتبة</string>
+    <string name="settings_page_dj_ai">الدي جي</string>
+    <string name="settings_page_personalization">التخصيص &amp; الإحصاءات</string>
+    <string name="settings_page_transitions">الانتقالات بين الأغاني</string>
+    <string name="settings_page_appearance">المظهر</string>
+    <string name="settings_page_language">اللغة</string>
+    <string name="settings_page_permissions">الأذونات</string>
+    <string name="settings_page_tutorials">الدروس التعليمية</string>
+    <string name="settings_page_faq">الأسئلة الشائعة</string>
+    <string name="settings_page_privacy">الخصوصية</string>
+
+    <!-- Résumés affichés sous chaque ligne de la page principale -->
+    <string name="settings_library_summary_auto_scan">فحص عند بدء التشغيل</string>
+    <string name="settings_library_summary_manual_scan">فحص يدوي</string>
+    <plurals name="settings_library_summary_excluded">
+        <item quantity="zero">%1$d مجلد مستبعد</item>
+        <item quantity="one">مجلد واحد مستبعد</item>
+        <item quantity="two">مجلدان مستبعدان</item>
+        <item quantity="few">%1$d مجلدات مستبعدة</item>
+        <item quantity="many">%1$d مجلدًا مستبعدًا</item>
+        <item quantity="other">%1$d مجلد مستبعد</item>
+    </plurals>
+    <string name="settings_dj_ai_summary">طريقة العمل وتحليل المكتبة والتشخيص</string>
+    <string name="settings_personalization_summary">إعادة ضبط تخصيص الدي جي</string>
+    <string name="settings_appearance_summary">السمة: %1$s · %2$s</string>
+    <string name="settings_appearance_summary_wallpaper">السمة: %1$s · خلفية مخصصة · %2$s</string>
+    <string name="settings_permissions_all_granted">تم منح جميع الأذونات</string>
+    <plurals name="settings_permissions_missing">
+        <item quantity="zero">%1$d إذن للمنح</item>
+        <item quantity="one">إذن واحد للمنح</item>
+        <item quantity="two">إذنان للمنح</item>
+        <item quantity="few">%1$d أذونات للمنح</item>
+        <item quantity="many">%1$d إذنًا للمنح</item>
+        <item quantity="other">%1$d إذن للمنح</item>
+    </plurals>
+    <string name="settings_tutorials_summary">إعادة تشغيل المقدمات والأدلة</string>
+    <string name="settings_faq_summary">الأسئلة الشائعة</string>
+    <string name="settings_privacy_summary">بيان الخصوصية</string>
+
+    <!-- À propos -->
+    <string name="settings_about_version">الإصدار</string>
+    <string name="settings_about_audio_engine">محرك الصوت</string>
+    <string name="settings_about_developer">المطوّر</string>
+    <string name="settings_about_contact">التواصل</string>
+    <string name="settings_about_no_email">لم يتم العثور على تطبيق بريد إلكتروني.</string>
+
+    <!-- ── Égaliseur ───────────────────────────────────────────────────── -->
+    <string name="settings_eq_title">المعادل الصوتي</string>
+    <string name="settings_eq_desc">اضبط الجهير والوسط والحاد بدقة. يُطبَّق على كل التشغيل، بما في ذلك الدي جي.</string>
+    <string name="settings_eq_preset">إعداد مسبق</string>
+    <string name="settings_eq_band">النطاق %1$d</string>
+
+    <!-- ── Bibliothèque ────────────────────────────────────────────────── -->
+    <string name="settings_library_section_scan">فحص</string>
+    <string name="settings_library_tracks_in_library">الأغاني في المكتبة</string>
+    <string name="settings_library_tracks_missing">الأغاني المفقودة</string>
+    <string name="settings_library_last_scan">آخر فحص</string>
+    <string name="settings_library_scan_on_start">الفحص عند بدء التشغيل</string>
+    <string name="settings_library_scan_on_start_desc">يبحث عن أغانٍ جديدة في كل مرة يُفتح فيها Fostiva. عند إيقافه، يمكنك الفحص يدويًا.</string>
+    <string name="settings_library_changes_pending">ستُطبَّق تغييراتك (المجلدات المستبعدة والحد الأدنى للمدة) عند الفحص التالي.</string>
+    <string name="settings_library_scan_now">فحص الآن</string>
+    <string name="settings_library_scanning">جارٍ الفحص…</string>
+    <string name="settings_library_min_duration">الحد الأدنى للمدة</string>
+    <string name="settings_library_min_duration_none">بدون حد أدنى للمدة</string>
+    <string name="settings_library_min_duration_value">تجاهل الأغاني الأقصر من %1$s ثانية</string>
+    <string name="settings_library_min_duration_desc">يتخطى نغمات الرنين وأصوات الإشعارات والمقاطع القصيرة جدًا. يُطبَّق عند الفحص التالي.</string>
+    <string name="settings_library_excluded_folders">المجلدات المستبعدة</string>
+    <string name="settings_library_excluded_folders_desc">يستكشف Fostiva كامل مساحة التخزين في جهازك. استبعد هنا المجلدات التي لا تريد أغانيها في مكتبتك (البودكاست والتسجيلات وأصوات الألعاب…).</string>
+    <string name="settings_library_no_excluded_folder">لا توجد مجلدات مستبعدة</string>
+    <string name="settings_library_exclude_folder">استبعاد مجلد</string>
+    <string name="settings_library_restore_folder">إعادة هذا المجلد إلى المكتبة</string>
+    <string name="settings_library_section_deletion">حذف الملفات</string>
+    <string name="settings_library_confirm_delete">التأكيد قبل الحذف</string>
+    <string name="settings_library_confirm_delete_desc">يعرض صفحة تأكيد من Fostiva قبل حذف الأغاني من هاتفك.</string>
+    <string name="settings_library_confirm_delete_note">يطلب Android دائمًا إذنه الخاص لحذف أي ملف، حتى لو كان هذا التأكيد متوقفًا.</string>
+    <string name="settings_library_section_formats">الصيغ المدعومة</string>
+    <string name="settings_library_formats_desc">يشغّلها محرك الصوت في Fostiva مباشرة، بدون تحويل.</string>
+    <string name="settings_library_formats_music">الموسيقى</string>
+    <string name="settings_library_formats_playlists">قوائم التشغيل — الاستيراد والتصدير</string>
+    <string name="settings_library_format_fostiva_pack" translatable="false">Fostiva ZIP pack</string>
+    <string name="settings_library_offline_note" formatted="false">يعمل بدون إنترنت بنسبة 100%: لا حاجة إلى اتصال لتشغيل موسيقاك.</string>
+
+    <!-- ── DJ IA ───────────────────────────────────────────────────────── -->
+    <!-- ── À propos du DJ (encadré repliable de la page DJ) ─────────────── -->
+    <string name="settings_dj_about_title">كيف يعمل الدي جي؟</string>
+    <string name="settings_dj_about_local_title">كل شيء يبقى على هاتفك</string>
+    <string name="settings_dj_about_local">يستمع الدي جي إلى أغانيك ويختار التالية مباشرةً على هاتفك. لا يُرسَل أي شيء عبر الإنترنت.</string>
+    <string name="settings_dj_about_models_title">نماذج ذكاء اصطناعي مفتوحة من الجامعات</string>
+    <string name="settings_dj_about_models">لوصف كل أغنية (الأجواء والإيقاع والأسلوب والآلات)، يعتمد الدي جي على نماذج ذكاء اصطناعي مفتوحة وصغيرة (شبكات عصبية) طوّرها باحثون جامعيون وليس شركات: مجموعة تكنولوجيا الموسيقى (Music Technology Group) في جامعة بومبيو فابرا ببرشلونة. جرى تدريبها مرة واحدة فقط، ثم تُستخدم كما هي على هاتفك. وهي أخف بكثير من نماذج الذكاء الاصطناعي التوليدية الكبيرة، لذا فبصمتها البيئية متواضعة.</string>
+    <string name="settings_dj_about_decisions_title">نظام قرار من تصميم Fostiva</string>
+    <string name="settings_dj_about_decisions">أما الاختيارات نفسها فتأتي من نظام توصية رياضي صمّمته Fostiva خصيصًا لـ Fostiva: يقارن بين الأغاني، ويتبع أجواء جلستك، ويتجنب التكرار، ويتعلّم تدريجيًا مما تستمع إليه أو تتخطاه. لا يولّد أي موسيقى أو نصوص.</string>
+    <string name="settings_dj_section_analysis">تحليل المكتبة</string>
+    <string name="settings_dj_status_ready">جاهز — متاح من زر التشغيل العشوائي</string>
+    <string name="settings_dj_status_analyzing">التحليل قيد التنفيذ…</string>
+    <string name="settings_dj_status_waiting_library">في انتظار المكتبة</string>
+    <string name="settings_dj_status_paused">متوقف مؤقتًا (سيُستأنف في الخلفية)</string>
+    <string name="settings_dj_progress">تم تحليل %1$d / %2$d أغنية</string>
+    <string name="settings_dj_progress_indexed"> — تمت فهرسة %1$d</string>
+    <string name="settings_dj_threshold">يعمل الدي جي بمجرد تحليل %1$d أغنية (70%% من المكتبة أو 4000 أغنية): ما دون ذلك ستكون اختياراته ضعيفة الجودة.</string>
+    <string name="settings_dj_section_tasks">مهام الخلفية</string>
+    <string name="settings_dj_task_ai_analysis">تحليل بالذكاء الاصطناعي</string>
+    <string name="settings_dj_task_tempo_key">الإيقاع والمقام</string>
+    <string name="settings_dj_force_analysis">فرض التحليل الآن</string>
+    <string name="settings_dj_status_suspended">تم الإيقاف بعد مشكلة تقنية — اضغط «فرض التحليل الآن» للمحاولة مجددًا</string>
+    <string name="settings_dj_progress_skipped"> — تم تخطي %1$d</string>
+    <string name="settings_dj_section_charging">التحليل أثناء الشحن</string>
+    <string name="settings_dj_charging_title">التحليل أثناء الشحن</string>
+    <string name="settings_dj_charging_desc">متابعة تحليل مكتبتك أثناء شحن الهاتف حتى لو كان Fostiva مغلقًا (مثلًا أثناء الليل). لا يظهر شيء على الشاشة ولا تُستهلك البطارية عند فصل الشاحن.</string>
+    <string name="settings_dj_section_diagnostics">التشخيص</string>
+    <string name="settings_dj_logs_path">السجلات المفصلة: %1$s</string>
+    <string name="settings_dj_worker_unknown">غير معروف (لم تتم ملاحظته بعد)</string>
+    <string name="settings_dj_worker_never_scheduled">لم تتم جدولتها أبدًا — لا توجد مهمة مسجلة لدى النظام</string>
+    <string name="settings_dj_worker_enqueued">في انتظار أن ينفذها النظام</string>
+    <string name="settings_dj_worker_running">قيد التنفيذ</string>
+    <string name="settings_dj_worker_succeeded">انتهى آخر تشغيل بنجاح</string>
+    <string name="settings_dj_worker_failed">فشل آخر تشغيل — راجع السجلات المفصلة</string>
+    <string name="settings_dj_worker_blocked">محجوبة، في انتظار مهمة أخرى</string>
+    <string name="settings_dj_worker_cancelled">أُلغيت</string>
+
+    <!-- ── Personnalisation et statistiques ────────────────────────────── -->
+    <string name="settings_personalization_title">تخصيص الدي جي</string>
+    <string name="settings_personalization_desc">يتكيّف الدي جي مع ما تستمع إليه بمرور الوقت. يمكنك البدء من جديد إذا احتجت.</string>
+    <string name="settings_personalization_reset">إعادة ضبط التخصيص</string>
+    <string name="settings_personalization_stats_title">الإحصاءات</string>
+    <string name="settings_personalization_stats_desc">ستظهر هنا إعدادات إحصاءات الاستماع الخاصة بك.</string>
+    <string name="settings_personalization_reset_confirm_title">إعادة ضبط التخصيص؟</string>
+    <string name="settings_personalization_reset_confirm_text">سينسى الدي جي ما تعلّمه عن ذوقك. لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="settings_personalization_reset_done">تمت إعادة ضبط التخصيص.</string>
+
+    <!-- ── Transitions entre les morceaux ──────────────────────────────── -->
+    <string name="settings_transitions_mode">وضع الانتقال</string>
+    <string name="settings_transitions_off_desc">تُشغَّل كل أغنية حتى نهايتها، بدون تلاشٍ.</string>
+    <string name="settings_transitions_classic_desc">تتلاشى الأغنية تدريجيًا ثم تبدأ التالية بتصاعد تدريجي. بسيط وخفيف وموثوق.</string>
+    <string name="settings_transitions_fmix_desc">مزج بأسلوب الدي جي في وضع الدي جي: إيقاعات متطابقة وتبديل الجهير ومخارج بالمرشّح أو الصدى. وفي كل الحالات الأخرى تلاشٍ كلاسيكي. لا يؤثر عند البث إلى مكبر صوت في الشبكة.</string>
+    <string name="settings_transitions_fmix_unavailable">F-Mix غير متاح: %1$s</string>
+    <string name="settings_transitions_fmix_retry">اضغط على “F-Mix” للمحاولة مرة أخرى.</string>
+    <string name="settings_transitions_intensity">شدة F-Mix</string>
+    <string name="settings_transitions_gentle_desc">مزجات قصيرة وحذرة: تمديد طفيف للإيقاع، وتلاشٍ قصير عند أي شك.</string>
+    <string name="settings_transitions_normal_desc">مزجات من 4 إلى 16 ضربة: تبديل الجهير، مخرج بالمرشّح أو الصدى، قطع عند نهاية الجملة الموسيقية.</string>
+    <string name="settings_transitions_bold_desc">مزجات طويلة (حتى 32 ضربة) مع تداخل ممتد و“إبقاء الجهير” عند تطابق المقامات.</string>
+
+    <!-- ── Apparence ───────────────────────────────────────────────────── -->
+    <string name="settings_appearance_theme">السمة</string>
+    <string name="settings_appearance_theme_desc">اختر مظهر Fostiva: فاتح أو داكن أو مطابق لجهازك.</string>
+
+    <!-- Couleurs : palette Fostiva (défaut) ou couleurs du téléphone (Material You) -->
+    <string name="settings_appearance_colors">الألوان</string>
+    <string name="settings_appearance_colors_desc">يستخدم Fostiva ألوانه الخاصة في كل مكان. يمكنك بدلاً من ذلك ترك ألوان خلفية هاتفك تتحكم بالمظهر.</string>
+    <string name="settings_appearance_system_colors">استخدام ألوان النظام</string>
+    <string name="settings_appearance_system_colors_desc">تتكيّف الألوان مع خلفية هاتفك (Material You). عند الإيقاف: ألوان Fostiva الخاصة.</string>
+    <string name="settings_appearance_system_colors_unsupported">متاح على Android 12 والإصدارات الأحدث. يتم استخدام ألوان Fostiva الخاصة على هذا الجهاز.</string>
+    <string name="settings_appearance_wallpaper">خلفية مخصصة</string>
+    <string name="settings_appearance_wallpaper_desc">صورة من هاتفك خلف صفحات الصوت وقوائم التشغيل والتفضيلات. وبدون صورة يحتفظ Fostiva بخلفيته المعتادة.</string>
+    <string name="settings_appearance_wallpaper_choose">اختيار صورة</string>
+    <string name="settings_appearance_wallpaper_change">تغيير الصورة</string>
+    <string name="settings_appearance_wallpaper_remove">إزالة</string>
+    <string name="settings_appearance_veil">طبقة وضوح القراءة: %1$d%%</string>
+    <string name="settings_appearance_veil_desc">كلما كانت الطبقة أقوى كان النص أسهل قراءة. تكون فاتحة في السمة الفاتحة وداكنة في السمة الداكنة.</string>
+    <string name="settings_appearance_player_background">خلفية المشغّل والودجت</string>
+    <string name="settings_appearance_player_background_desc">اختر ما يظهر خلف الأغنية الحالية. تبقى خلفيتك المخصصة ظاهرة في الصفحات الأخرى مهما اخترت هنا.</string>
+    <string name="settings_appearance_no_wallpaper_note">لم يتم اختيار خلفية مخصصة: تظهر الخلفية الأساسية بدلًا منها.</string>
+    <string name="settings_appearance_preview">معاينة مع الطبقة</string>
+    <string name="settings_appearance_no_image">بدون صورة — الخلفية الأساسية</string>
+
+    <!-- ── Autorisations ───────────────────────────────────────────────── -->
+    <string name="settings_permissions_required">الأذونات المطلوبة</string>
+    <string name="settings_permissions_audio_title">الوصول إلى الملفات الصوتية</string>
+    <string name="settings_permissions_audio_desc">مطلوب لقراءة مكتبة الموسيقى على جهازك.</string>
+    <string name="settings_permissions_audio_label">الملفات الصوتية</string>
+    <string name="settings_permissions_optional">الأذونات الاختيارية</string>
+    <string name="settings_permissions_notifications_title">الإشعارات</string>
+    <string name="settings_permissions_notifications_desc">يعرض أزرار التحكم في التشغيل في شريط الحالة.</string>
+    <string name="settings_permissions_nearby_title">الأجهزة القريبة</string>
+    <string name="settings_permissions_nearby_title_legacy">الموقع</string>
+    <string name="settings_permissions_nearby_desc">يكتشف مكبرات صوت Sonos وDLNA في شبكتك المحلية.</string>
+    <string name="settings_permissions_nearby_label">الأجهزة القريبة / الشبكة</string>
+    <string name="settings_permissions_battery_title">تجاهل تحسين البطارية</string>
+    <string name="settings_permissions_battery_desc">موصى به: يمنع النظام من مقاطعة الموسيقى أو التحليل في الخلفية.</string>
+    <string name="settings_permissions_battery_label">الاستثناء من تحسين البطارية</string>
+    <string name="settings_permissions_system_section">إعدادات النظام</string>
+    <string name="settings_permissions_system_desc">إذا لم يعد Android يعرض نافذة الإذن (بعد رفضها عدة مرات)، فامنحه من إعدادات التطبيق.</string>
+    <string name="settings_permissions_system_label">فتح إعدادات النظام الخاصة بالتطبيق</string>
+    <string name="settings_permissions_open_settings">فتح إعدادات التطبيق</string>
+    <string name="settings_permissions_granted">ممنوح</string>
+
+    <!-- ── Tutoriels ───────────────────────────────────────────────────── -->
+    <string name="settings_tutorials_library_title">مكتبة الدروس</string>
+    <string name="settings_tutorials_library_desc">أعد تشغيل أي درس في أي وقت. ستُضاف دروس جديدة هنا مع تطور التطبيق.</string>
+    <string name="settings_tutorials_replay">إعادة التشغيل</string>
+
+    <!-- ── FAQ & Confidentialité ───────────────────────────────────────── -->
+    <string name="settings_faq_coming_soon">ستظهر هنا إجابات الأسئلة الشائعة.</string>
+    <string name="settings_faq_title">الأسئلة الشائعة</string>
+    <string name="settings_faq_fold">طي</string>
+    <string name="settings_faq_unfold">فرد</string>
+    <string name="settings_privacy_coming_soon">سيظهر هنا بيان الخصوصية الخاص بـ Fostiva.</string>
+
+    <!-- ── Messages brefs (toasts) des Préférences ─────────────────────── -->
+    <string name="settings_toast_permission_needed_for_analysis">اسمح بالوصول إلى الملفات الصوتية (التفضيلات › الأذونات) لتحليل المكتبة.</string>
+    <string name="settings_toast_folder_unidentified">تعذّر التعرف على هذا المجلد.</string>
+    <string name="settings_toast_analysis_failed">فشل التحليل: %1$s</string>
+
+    <!-- Ajouts : flou du fond, glissé vers la file, mise à jour depuis Téléchargements -->
+    <string name="settings_appearance_blur">تمويه الخلفية: %1$d%%</string>
+    <string name="settings_appearance_blur_desc">يموّه صورتك خلف الصفحات. عند الحد الأدنى تبقى واضحة.</string>
+    <string name="settings_appearance_blur_unsupported">يتطلب التمويه Android 12 أو أحدث، لذلك هو معطّل على هذا الهاتف. تبقى صورتك واضحة.</string>
+    <string name="settings_appearance_spotlights">الأضواء الكاشفة</string>
+    <string name="settings_appearance_spotlights_desc">أشعة ضوئية تجتاح الخلفية عندما لا تحتوي الأغنية على غلاف. متوقفة افتراضيًا لأن هذه الحركة قد تكون مزعجة لبعض الأشخاص.</string>
+</resources>

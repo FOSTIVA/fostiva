@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Partage hors ligne par navigateur « Sans Fostiva » (Ελληνικά) : choix du mode, QR codes des titres, page web servie au récepteur. Règles : voir strings_common.xml. -->
+<resources>
+
+    <string name="share_hub_receive_text_v2">Το άλλο άτομο ξεκινά την κοινοποίηση. Αν έχετε και οι δύο το Fostiva, σάρωσε τον κωδικό του με την κάμερα του τηλεφώνου σου ή φέρτε τα δύο τηλέφωνα κοντά (NFC): το Fostiva ανοίγει μόνο του. Αν δεν έχεις το Fostiva, μπορεί να επιλέξει «Χωρίς Fostiva»: σαρώνεις απλώς δύο κωδικούς και κατεβάζεις από το πρόγραμμα περιήγησής σου.</string>
+    <string name="share_mode_title">Πώς θα τα λάβει το άλλο άτομο;</string>
+    <string name="share_mode_fostiva_title">Με Fostiva και στα δύο τηλέφωνα</string>
+    <string name="share_mode_fostiva_desc">Ο πιο απλός και πλήρης τρόπος: τα αρχεία ελέγχονται και κρυπτογραφούνται, και στέλνονται και οι αναλύσεις.</string>
+    <string name="share_mode_web_title">Χωρίς Fostiva / χωρίς Διαδίκτυο</string>
+    <string name="share_mode_web_desc">Το άλλο άτομο χρειάζεται μόνο κάμερα και πρόγραμμα περιήγησης. Δεν χρειάζεται εφαρμογή ούτε Διαδίκτυο.</string>
+    <string name="share_mode_web_notice">Σε αυτή τη λειτουργία, τα τραγούδια στέλνονται ως απλά αρχεία: χωρίς κρυπτογράφηση πέρα από τον κωδικό του προσωρινού Wi-Fi, χωρίς αναλύσεις και χωρίς έλεγχο διπλοτύπων. Μόνο όσοι συνδεθούν σε αυτό το προσωρινό Wi-Fi (που εμφανίζεται στους κωδικούς) μπορούν να τα κατεβάσουν.</string>
+    <string name="share_web_qr_title">Κοινοποίηση τραγουδιών</string>
+    <string name="share_web_qr_step2_title">2. Κατέβασμα τραγουδιών</string>
+    <string name="share_web_qr_step2_desc">Μόλις συνδεθεί στο Wi-Fi, ο φίλος σου σαρώνει αυτόν τον δεύτερο κωδικό: το πρόγραμμα περιήγησής του ανοίγει τη λίστα τραγουδιών για κατέβασμα.</string>
+    <string name="share_web_qr_downloaded">Λήφθηκαν: %1$s</string>
+    <string name="share_web_page_title">Τραγούδια κοινοποιημένα με το Fostiva</string>
+    <string name="share_web_page_intro">%1$s · %2$s, έτοιμα για κατέβασμα. Πάτα ένα τραγούδι ή κατέβασέ τα όλα μαζί.</string>
+    <string name="share_web_page_download">Λήψη</string>
+    <string name="share_web_page_download_all">Λήψη όλων (ZIP)</string>
+    <string name="share_web_page_zip_hint">Το αρχείο ZIP δεν δείχνει γραμμή προόδου: κράτα αυτή τη σελίδα ανοιχτή μέχρι να τελειώσει η λήψη.</string>
+    <string name="share_web_page_footer">Κοινοποιήθηκε από τηλέφωνο με Fostiva. Αυτή η σελίδα λειτουργεί χωρίς Διαδίκτυο.</string>
+
+</resources>

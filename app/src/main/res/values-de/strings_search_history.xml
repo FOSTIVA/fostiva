@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Historique de recherche de la page Audio (liste + réglages Préférences › Apparence › Page Audio) (values-de). Règles : voir strings_common.xml.
+-->
+<resources>
+    <string name="search_history_empty_title">Keine letzten Suchen</string>
+    <string name="search_history_empty_hint">Titel, Interpreten, Alben und Genres, zu denen Ihre Suchen geführt haben, erscheinen hier.</string>
+    <string name="search_history_genre_subtitle">Genre · %1$s</string>
+    <string name="search_history_toast_added">Zur Warteschlange hinzugefügt</string>
+    <string name="settings_appearance_search_history">Suchverlauf</string>
+    <string name="settings_appearance_search_history_desc">Zeigt Ihre letzten 30 erfolgreichen Suchen, wenn die Suchleiste leer ist. Eine Suche zählt, sobald sie dazu führt, einen Titel oder ein Genre abzuspielen, zur Warteschlange hinzuzufügen oder einen Interpreten oder ein Album zu öffnen. Alles bleibt auf diesem Gerät.</string>
+    <string name="settings_appearance_search_history_clear">Suchverlauf löschen</string>
+    <string name="settings_appearance_search_history_clear_title">Suchverlauf löschen?</string>
+    <string name="settings_appearance_search_history_clear_body">Die zuletzt gesuchten Einträge auf der Audioseite werden entfernt. Ihre Musik bleibt unberührt.</string>
+    <string name="settings_appearance_search_history_clear_confirm">Löschen</string>
+    <string name="settings_toast_search_history_cleared">Suchverlauf gelöscht</string>
+    <string name="search_history_remove_cd">%1$s aus dem Suchverlauf entfernen</string>
+</resources>

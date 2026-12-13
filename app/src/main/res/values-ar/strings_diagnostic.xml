@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Préférences › Aide et diagnostic (e-mail au support avec les journaux des 3 derniers jours) -->
+    <string name="settings_page_diagnostic">المساعدة والتشخيص</string>
+    <string name="settings_diagnostic_summary">راسل الدعم مع إرفاق سجلاتك</string>
+    <string name="diag_intro">هناك شيء لا يعمل؟ يجهّز Fostiva رسالة بريد إلى %1$s مع سجلاتك من آخر 3 أيام مرفقة، ومساحة لتشرح فيها المشكلة. لا يُرسل أي شيء تلقائيًا: أنت تقرأ الرسالة وترسلها بنفسك.</string>
+    <string name="diag_attach_title">ما الذي سيُرفق</string>
+    <string name="diag_attach_body">ملفات السجل لآخر 3 أيام (سجل نصي لما فعله التطبيق). قد تذكر عناوين أغانٍ وأسماء ملفات. تتضمن الرسالة أيضًا إصدارَي Fostiva وAndroid وطراز هاتفك ولغة التطبيق. لا حساب ولا جهات اتصال ولا ملفات موسيقى.</string>
+    <string name="diag_action_send">راسل الدعم</string>
+    <string name="diag_preparing">جارٍ التحضير…</string>
+    <string name="diag_logs_title">سجلاتك</string>
+    <string name="diag_logs_row_label">ملفات السجل (آخر 3 أيام)</string>
+    <string name="diag_logs_row_value">%1$d · %2$s</string>
+    <string name="diag_clear_row">حذف السجلات المحفوظة</string>
+    <string name="diag_clear_action">حذف</string>
+    <string name="diag_clear_hint">تُحذف السجلات الأقدم من 7 أيام تلقائيًا. يُحتفظ بسجل الجلسة الحالية.</string>
+    <string name="diag_clear_confirm_title">حذف السجلات المحفوظة؟</string>
+    <string name="diag_clear_confirm_body">ستُمحى سجلات الجلسات السابقة ولن يمكن إرفاقها برسالة إلى الدعم بعد ذلك.</string>
+    <string name="diag_clear_done">تم حذف السجلات.</string>
+    <string name="diag_no_mail_app">لم يتم العثور على تطبيق بريد إلكتروني. يمكنك مراسلة %1$s من أي خدمة بريد.</string>
+    <string name="diag_prepare_error">تعذّر تجهيز التقرير. لا يزال بإمكانك مراسلة %1$s.</string>
+    <string name="diag_mail_subject">Fostiva %1$s — طلب مساعدة</string>
+    <string name="diag_mail_intro">مرحبًا،\n\nأحتاج إلى مساعدة بخصوص Fostiva.\n\nماذا حدث؟ (اكتب أدناه: ما فعلته، وما توقعته، وما رأيته.)\n\n</string>
+    <string name="diag_mail_tech">معلومات تقنية (أُضيفت تلقائيًا، يرجى إبقاؤها):\nFostiva %1$s · Android %2$s (API %3$d) · %4$s · اللغة %5$s</string>
+    <string name="diag_mail_chooser">إرسال عبر…</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Outils externes : lien facultatif vers un site tiers (fichier supprimable avec la fonction, voir ExternalTools.kt) (values-es). Règles : voir strings_common.xml.
+-->
+<resources>
+    <string name="settings_page_external_tools">Herramientas externas</string>
+    <string name="settings_section_external_tools">Herramientas externas</string>
+    <string name="settings_external_tools_summary">Enlace opcional a un sitio web de terceros</string>
+    <string name="settings_external_tools_intro">Un acceso directo opcional a un sitio web independiente. Está desactivado de forma predeterminada.</string>
+    <string name="settings_external_tools_toggle">Mostrar el enlace</string>
+    <string name="settings_external_tools_toggle_desc">Al activarlo se te pedirá confirmación antes. Puedes desactivarlo en cualquier momento.</string>
+    <string name="settings_external_tools_open">Abrir el sitio web</string>
+    <string name="settings_external_tools_open_desc">Se abre en tu navegador. Fostiva no envía nada a este sitio.</string>
+    <string name="settings_external_tools_no_browser">No hay ningún navegador disponible para abrir este enlace.</string>
+    <string name="settings_external_tools_notes_title">Por favor, lee esto</string>
+    <string name="settings_external_tools_note_independent">Fostiva no aloja, proporciona, gestiona, recomienda ni respalda este servicio de terceros, y no está afiliada a él ni a ninguna plataforma. El botón solo abre su sitio web en tu navegador.</string>
+    <string name="settings_external_tools_note_terms">El servicio es independiente. Tiene sus propias condiciones de uso y su propia política de privacidad, que Fostiva no controla.</string>
+    <string name="settings_external_tools_note_responsibility">Eres responsable de cumplir la ley de derechos de autor y las condiciones de las plataformas que uses. Copia únicamente contenido que tengas derecho a copiar: el tuyo, de dominio público, con una licencia que lo permita o con el permiso del titular de los derechos. Fostiva no fomenta la copia de contenido protegido.</string>
+    <string name="settings_external_tools_note_nodata">Fostiva no envía nada a este sitio web: ni dirección, ni contenido del portapapeles, ni identificador.</string>
+    <string name="settings_external_tools_note_removal">Este enlace puede eliminarse en cualquier momento y sin previo aviso.</string>
+    <string name="settings_external_tools_consent_title">Antes de continuar</string>
+    <string name="settings_external_tools_consent_check">He leído estas notas y entiendo que soy responsable de lo que hago en este sitio web.</string>
+    <string name="settings_external_tools_consent_confirm">Activar</string>
+</resources>

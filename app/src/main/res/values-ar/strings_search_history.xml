@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Historique de recherche de la page Audio (liste + réglages Préférences › Apparence › Page Audio) (values-ar). Règles : voir strings_common.xml.
+-->
+<resources>
+    <string name="search_history_empty_title">لا توجد عمليات بحث حديثة</string>
+    <string name="search_history_empty_hint">ستظهر هنا الأغاني والفنانون والألبومات والأنواع التي وصلت إليها عبر البحث.</string>
+    <string name="search_history_genre_subtitle">النوع · %1$s</string>
+    <string name="search_history_toast_added">أُضيف إلى قائمة الانتظار</string>
+    <string name="settings_appearance_search_history">سجل البحث</string>
+    <string name="settings_appearance_search_history_desc">يعرض آخر 30 عملية بحث ناجحة عندما يكون شريط البحث فارغًا. تُحتسب عملية البحث عندما تؤدي إلى تشغيل أغنية أو نوع، أو إضافتها إلى قائمة الانتظار، أو فتح فنان أو ألبوم. يبقى كل شيء على هذا الجهاز.</string>
+    <string name="settings_appearance_search_history_clear">مسح سجل البحث</string>
+    <string name="settings_appearance_search_history_clear_title">مسح سجل البحث؟</string>
+    <string name="settings_appearance_search_history_clear_body">ستتم إزالة عمليات البحث الأخيرة المعروضة في صفحة الصوت. موسيقاك لا تتأثر.</string>
+    <string name="settings_appearance_search_history_clear_confirm">مسح</string>
+    <string name="settings_toast_search_history_cleared">تم مسح سجل البحث</string>
+    <string name="search_history_remove_cd">إزالة %1$s من سجل البحث</string>
+</resources>

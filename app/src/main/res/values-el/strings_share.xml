@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Partage de musique entre deux téléphones (grec) : hub, émetteur, récepteur, étapes, erreurs. Règles : voir strings_common.xml. -->
+<resources>
+
+    <!-- Services NFC (déclarés dans les XML de services) -->
+    <string name="share_nfc_service_description">Κοινή χρήση μουσικής Fostiva μέσω επαφής NFC</string>
+    <string name="share_nfc_aid_description">Διακριτικό κοινής χρήσης Fostiva (ετικέτα NDEF)</string>
+
+    <!-- ── Hub : que veux-tu partager ? ────────────────────────────────── -->
+    <string name="share_hub_title">Κοινή χρήση μουσικής</string>
+    <string name="share_hub_intro">Επίλεξε τι θέλεις να στείλεις. Ο άλλος χρειάζεται μόνο να σαρώσει έναν κωδικό ή να φέρει κοντά το κινητό του.</string>
+    <string name="share_hub_selection">Επιλογή</string>
+    <string name="share_hub_selection_summary">%1$s · %2$s</string>
+    <string name="share_hub_what_to_share">Τι θέλεις να μοιραστείς;</string>
+    <string name="share_hub_option_song">Το τραγούδι που παίζει</string>
+    <string name="share_hub_option_app">Η εφαρμογή Fostiva</string>
+    <string name="share_hub_option_app_desc">Στείλε το πρόγραμμα εγκατάστασης σε έναν φίλο, ακόμη και χωρίς Internet</string>
+    <string name="share_hub_receive_title">Θέλεις να λάβεις μουσική;</string>
+    <string name="share_hub_receive_text">Ο άλλος ξεκινά την κοινή χρήση. Σάρωσε τον κωδικό του με την κάμερα του κινητού σου ή φέρτε τα δύο κινητά κοντά (NFC): το Fostiva ανοίγει μόνο του. Αν δεν έχεις ακόμη το Fostiva, θα μεταφερθείς στο fostiva.com (σάρωσε ξανά τον κωδικό μετά την εγκατάσταση).</string>
+    <plurals name="share_count_tracks">
+        <item quantity="one">%1$d κομμάτι</item>
+        <item quantity="other">%1$d κομμάτια</item>
+    </plurals>
+
+    <!-- ── Sélection multiple (onglet Titres) ──────────────────────────── -->
+    <string name="selection_select_all_cd">Επιλογή όλων</string>
+
+    <!-- ── Description de la sélection ─────────────────────────────────── -->
+    <string name="share_scope_title_playlist">Λίστα αναπαραγωγής «%1$s»</string>
+    <string name="share_scope_title_tracks">%1$d κομμάτια</string>
+    <string name="share_scope_title_one_track">«%1$s»</string>
+    <string name="share_scope_title_songs">Κοινή χρήση: «%1$s»</string>
+    <string name="share_android_version_required">Η κοινή χρήση του Fostiva απαιτεί Android 10 ή νεότερο.</string>
+
+    <!-- ── Partager l'application (hors ligne) ────────────────────────── -->
+    <string name="share_app_title">Κοινοποίηση του Fostiva</string>
+    <string name="share_app_intro">Στείλε το πρόγραμμα εγκατάστασης του Fostiva σε έναν φίλο. Δεν χρειάζεται σύνδεση στο Internet.</string>
+    <string name="share_app_via_apps">Με άλλη εφαρμογή</string>
+    <string name="share_app_via_apps_desc">Quick Share, Bluetooth, μηνύματα…</string>
+    <string name="share_app_via_wifi">Χωρίς καμία εφαρμογή: Wi-Fi + κωδικοί QR</string>
+    <string name="share_app_via_wifi_desc">Ο φίλος σου χρειάζεται μόνο την κάμερα και ένα πρόγραμμα περιήγησης</string>
+    <string name="share_app_install_title">Εγκατάσταση στο άλλο κινητό</string>
+    <string name="share_app_install_text">Μόλις ληφθεί το αρχείο (φάκελος Λήψεις), ο φίλος σου το ανοίγει για να εγκαταστήσει το Fostiva. Το Android θα του ζητήσει να επιτρέψει την «Εγκατάσταση άγνωστων εφαρμογών» στην εφαρμογή από την οποία το ανοίγει (Αρχεία, Chrome…).</string>
+    <string name="share_app_chooser_title">Αποστολή του Fostiva με…</string>
+    <string name="share_app_unavailable">Αυτή η έκδοση του Fostiva δεν μπορεί να κοινοποιηθεί ως αρχείο.</string>
+    <string name="share_app_error_no_ip">Δεν βρέθηκε η διεύθυνση του hotspot Wi-Fi. Δοκίμασε ξανά.</string>
+    <string name="share_app_expired">Ο χρόνος κοινοποίησης έληξε. Ξεκίνα ξανά για νέους κωδικούς.</string>
+    <string name="share_app_qr_title">Κοινοποίηση του Fostiva</string>
+    <string name="share_app_qr_preparing">Προετοιμασία της σύνδεσης Wi-Fi…</string>
+    <string name="share_app_qr_step1_title">1. Σύνδεση στο Wi-Fi</string>
+    <string name="share_app_qr_step1_desc">Ο φίλος σου σαρώνει αυτόν τον κωδικό με την κάμερα του κινητού του και αποδέχεται τη σύνδεση στο δίκτυο «%1$s».</string>
+    <string name="share_app_qr_step2_title">2. Λήψη του Fostiva</string>
+    <string name="share_app_qr_step2_desc">Μόλις συνδεθεί στο Wi-Fi, ο φίλος σου σαρώνει αυτόν τον δεύτερο κωδικό: το πρόγραμμα περιήγησής του κατεβάζει το πρόγραμμα εγκατάστασης του Fostiva.</string>
+    <string name="share_app_qr_next">Επόμενο: κωδικός λήψης</string>
+    <string name="share_app_qr_previous">Πίσω στον κωδικό Wi-Fi</string>
+    <string name="share_app_qr_downloading">Λήψη σε εξέλιξη…</string>
+    <string name="share_app_qr_downloaded">Η λήψη ολοκληρώθηκε · %1$d κινητό(ά)</string>
+    <string name="share_app_qr_manual_address">Διεύθυνση: %1$s</string>
+    <string name="share_app_qr_keep_open">Κράτα το Fostiva ανοιχτό και την οθόνη αναμμένη όσο ο φίλος σου κατεβάζει. Η ειδοποίηση του Android «χωρίς Internet» είναι φυσιολογική.</string>
+    <string name="share_app_qr_retry">Δοκίμασε ξανά</string>
+    <string name="share_app_qr_stop">Διακοπή κοινοποίησης</string>
+
+    <!-- ── Émetteur ────────────────────────────────────────────────────── -->
+    <string name="share_emitter_title">Κοινή χρήση σε εξέλιξη</string>
+    <string name="share_emitter_keep_open">Κράτα το Fostiva ανοιχτό και τα δύο κινητά κοντά το ένα στο άλλο μέχρι να τελειώσει η κοινή χρήση.</string>
+    <string name="share_emitter_cancel">Ακύρωση της κοινής χρήσης</string>
+    <string name="share_emitter_sending_to">Αποστολή σε %1$s</string>
+    <string name="share_emitter_scan_this_code">Ζήτα να σαρωθεί αυτός ο κωδικός</string>
+    <string name="share_emitter_or_nfc">Ή φέρτε τα δύο κινητά κοντά (NFC)</string>
+    <string name="share_emitter_nfc_unavailable">Το NFC δεν είναι διαθέσιμο</string>
+    <string name="share_emitter_nfc_how">Πλάτη με πλάτη, με τις οθόνες αναμμένες και ξεκλείδωτες, χωρίς κίνηση για 1 με 2 δευτερόλεπτα. Αν δεν γίνει τίποτα, χρησιμοποίησε τον κωδικό QR.</string>
+    <string name="share_emitter_nfc_disabled">Το NFC είναι απενεργοποιημένο σε αυτό το κινητό.</string>
+    <string name="share_emitter_nfc_cannot_emit">Αυτό το κινητό δεν μπορεί να στείλει μέσω NFC: χρησιμοποίησε τον κωδικό QR.</string>
+    <string name="share_emitter_nfc_missing">Αυτό το κινητό δεν έχει NFC: χρησιμοποίησε τον κωδικό QR.</string>
+    <string name="share_emitter_nfc_enable">Ενεργοποίηση NFC</string>
+    <string name="share_emitter_play_store_note">Αν το άλλο κινητό δεν έχει ακόμη το Fostiva, θα μεταφερθεί στο fostiva.com. Μετά την εγκατάσταση, θα πρέπει να σαρώσει ξανά τον κωδικό.</string>
+    <string name="share_emitter_wifi_link">Σύνδεση Wi-Fi: %1$s</string>
+    <string name="share_emitter_5ghz_tip">Συμβουλή: αυτό το κινητό είναι συνδεδεμένο σε Wi-Fi 5 GHz (%1$d MHz). Ορισμένα κινητά δεν θα δουν το hotspot. Αν δεν το βρίσκουν: απενεργοποίησε το Wi-Fi αυτού του κινητού (κράτα το 4G/5G) και ξεκίνα ξανά την κοινή χρήση ή επίλεξε «Wi-Fi Direct».</string>
+    <string name="share_qr_cd">Κωδικός QR κοινής χρήσης Fostiva</string>
+
+    <!-- ── Récepteur ───────────────────────────────────────────────────── -->
+    <string name="share_receiver_title">Λήψη</string>
+    <string name="share_receiver_screen_title">Λήψη μουσικής</string>
+    <string name="share_receiver_offer">Ένα κινητό σού προσφέρει μουσική</string>
+    <string name="share_receiver_receiving_from">Λήψη από %1$s</string>
+    <string name="share_receiver_wifi_prompt">Το Android μπορεί να σε ρωτήσει αν επιτρέπεις τη σύνδεση στο Wi-Fi του άλλου κινητού: αποδέξου. Μπορεί να πάρει έως και 30 δευτερόλεπτα.</string>
+    <string name="share_receiver_keep_open">Κράτα το Fostiva ανοιχτό και τα δύο κινητά κοντά το ένα στο άλλο μέχρι να τελειώσει η κοινή χρήση.</string>
+
+    <!-- ── Hôte : confirmations ────────────────────────────────────────── -->
+    <string name="share_host_declined">Η κοινή χρήση απορρίφθηκε.</string>
+    <string name="share_host_cancel_title">Ακύρωση της κοινής χρήσης;</string>
+    <string name="share_host_cancel_text">Η μεταφορά που βρίσκεται σε εξέλιξη θα διακοπεί. Τα κομμάτια που έχουν ήδη ληφθεί παραμένουν στη βιβλιοθήκη.</string>
+    <string name="share_host_cancelled">Η κοινή χρήση ακυρώθηκε.</string>
+
+    <!-- ── Carte d'acceptation ─────────────────────────────────────────── -->
+    <string name="share_offer_title">Ο/Η %1$s σού προσφέρει μουσική</string>
+    <string name="share_offer_summary">%1$d κομμάτι(α) · %2$s</string>
+    <string name="share_offer_duplicates">%1$d ήδη στο κινητό σου (πανομοιότυπο αρχείο): παραλείφθηκε</string>
+    <string name="share_offer_similar">%1$d ήδη στη βιβλιοθήκη σου ως άλλο αρχείο</string>
+    <string name="share_offer_similar_hint">Ίδιος τίτλος, ίδιος καλλιτέχνης και ίδια διάρκεια. Τσεκαρισμένα: παραλείπονται.</string>
+    <string name="share_offer_to_receive">Προς λήψη: %1$d κομμάτι(α) · %2$s</string>
+    <string name="share_offer_not_enough_space">Ανεπαρκής αποθηκευτικός χώρος (διαθέσιμα %1$s).</string>
+    <string name="share_offer_added_to_library">Τα κομμάτια θα προστεθούν στη βιβλιοθήκη σου (φάκελος Music/Fostiva/Received). Τα αγαπημένα και οι λίστες αναπαραγωγής σου δεν αλλάζουν.</string>
+    <string name="share_offer_nothing_new">Τίποτα νέο: ολοκλήρωση</string>
+    <string name="share_offer_receive">Λήψη (%1$d)</string>
+
+    <!-- ── Connexion manuelle au Wi-Fi ─────────────────────────────────── -->
+    <string name="share_manual_join_mode_lan">Λειτουργία «Ίδιο Wi-Fi»</string>
+    <string name="share_manual_join_title">Δεν συνδέεται; Σύνδεση στο Wi-Fi χειροκίνητα</string>
+    <string name="share_manual_join_header">Χειροκίνητη σύνδεση (αν η σάρωση δεν λειτουργεί)</string>
+    <string name="share_manual_join_explain">Και τα δύο κινητά πρέπει να είναι συνδεδεμένα στο ίδιο Wi-Fi (ή το ένα στο hotspot που έχει ενεργοποιηθεί στο άλλο).</string>
+    <string name="share_manual_join_network">Δίκτυο: %1$s</string>
+    <string name="share_manual_join_password">Κωδικός πρόσβασης: %1$s</string>
+    <string name="share_manual_join_steps">Άνοιξε τις ρυθμίσεις Wi-Fi, επίλεξε αυτό το δίκτυο και γύρνα στο Fostiva: η σύνδεση θα γίνει από μόνη της.</string>
+    <string name="share_manual_join_open_settings">Άνοιγμα ρυθμίσεων Wi-Fi</string>
+
+    <!-- ── Prérequis ───────────────────────────────────────────────────── -->
+    <string name="share_prereq_title">Πριν ξεκινήσεις</string>
+    <string name="share_prereq_permissions">Επίτρεψε την τοποθεσία και τις συσκευές κοντά: το Android τις απαιτεί για να βρει και να συνδεθεί στο Wi-Fi του άλλου κινητού (το Fostiva δεν σε εντοπίζει ποτέ).</string>
+    <string name="share_prereq_wifi_on">Ενεργοποίησε το Wi-Fi αυτού του κινητού.</string>
+    <string name="share_prereq_location_on">Ενεργοποίησε την τοποθεσία αυτού του κινητού: το Android τη χρησιμοποιεί για σάρωση Wi-Fi, ακόμη κι αν το Fostiva δεν σε εντοπίζει.</string>
+    <string name="share_prereq_open_app_settings">Άνοιγμα ρυθμίσεων εφαρμογής</string>
+
+    <!-- ── Progression et résultat ─────────────────────────────────────── -->
+    <string name="share_progress_title">Μεταφορά σε εξέλιξη…</string>
+    <string name="share_progress_tracks">%1$d / %2$d κομμάτια</string>
+    <string name="share_progress_percent">%1$d%%</string>
+    <string name="share_progress_bytes">%1$s / %2$s  %3$s</string>
+    <string name="share_progress_failed">Απέτυχαν %1$d κομμάτι(α)</string>
+    <string name="share_result_technical_detail">Τεχνικές λεπτομέρειες (και στο αρχείο καταγραφής):\n%1$s</string>
+    <string name="share_result_done">Τέλος</string>
+    <string name="share_summary_line">%1$d κομμάτι(α) %2$s — %3$d MB σε %4$d δ</string>
+
+    <!-- ── Étapes ──────────────────────────────────────────────────────── -->
+    <string name="share_step_emitter_preparing">Προετοιμασία των αρχείων</string>
+    <string name="share_step_emitter_link_ready">Η σύνδεση Wi-Fi είναι έτοιμη</string>
+    <string name="share_step_emitter_peer_connecting">Σύνδεση του άλλου κινητού</string>
+    <string name="share_step_secure_exchange">Ασφαλής ανταλλαγή</string>
+    <string name="share_step_emitter_peer_reply">Απάντηση του άλλου κινητού</string>
+    <string name="share_step_receiver_wifi">Σύνδεση Wi-Fi</string>
+    <string name="share_step_receiver_connecting">Σύνδεση με το κινητό</string>
+    <string name="share_step_receiver_adding">Προσθήκη στη βιβλιοθήκη</string>
+
+    <!-- ── États (écran + notification) ────────────────────────────────── -->
+    <string name="share_stage_preparing">Προετοιμασία…</string>
+    <string name="share_stage_waiting_peer">Αναμονή για το άλλο κινητό</string>
+    <string name="share_stage_token_received">Ελήφθη κωδικός κοινής χρήσης</string>
+    <string name="share_stage_joining_link">Σύνδεση στο Wi-Fi…</string>
+    <string name="share_stage_connecting">Σύνδεση με το άλλο κινητό…</string>
+    <string name="share_stage_handshake">Ασφαλής ανταλλαγή…</string>
+    <string name="share_stage_awaiting_accept_emitter">Αναμονή για την απάντηση του/της %1$s</string>
+    <string name="share_stage_awaiting_accept_receiver">Αποδοχή της λήψης;</string>
+    <string name="share_peer_default_name">το άλλο κινητό</string>
+    <string name="share_stage_transferring">Μεταφορά %1$d/%2$d</string>
+    <string name="share_stage_finalizing">Προσθήκη στη βιβλιοθήκη…</string>
+    <string name="share_stage_done">Η κοινή χρήση ολοκληρώθηκε</string>
+    <string name="share_stage_failed">Η κοινή χρήση απέτυχε</string>
+    <string name="share_stage_cancelled">Η κοινή χρήση ακυρώθηκε</string>
+    <string name="share_stage_preparing_files">Προετοιμασία των αρχείων (%1$d/%2$d)…</string>
+    <string name="share_stage_preparing_list">Προετοιμασία της λίστας…</string>
+    <string name="share_stage_waiting_reply">Αναμονή για την απάντηση του/της %1$s…</string>
+    <string name="share_stage_receiver_wifi">Σύνδεση στο Wi-Fi του άλλου κινητού…</string>
+    <string name="share_stage_same_network">Και τα δύο κινητά είναι στο ίδιο δίκτυο: άμεση σύνδεση…</string>
+    <string name="share_stage_receiving_list">Λήψη της λίστας…</string>
+    <string name="share_stage_dedup">Αναζήτηση διπλότυπων (%1$d/%2$d)…</string>
+    <string name="share_stage_indexing">Ευρετηρίαση των ληφθέντων αρχείων…</string>
+    <string name="share_stage_updating_library">Ενημέρωση της βιβλιοθήκης…</string>
+    <string name="share_stage_adding_analyses">Προσθήκη των αναλύσεων (%1$d/%2$d)…</string>
+
+    <!-- ── Transports (type de lien) ───────────────────────────────────── -->
+    <string name="share_transport_hotspot">Τοπικό hotspot</string>
+    <string name="share_transport_wifi_direct" translatable="false">Wi-Fi Direct</string>
+    <string name="share_transport_lan">Ίδιο Wi-Fi</string>
+
+    <!-- ── Erreurs affichées à l'utilisateur ───────────────────────────── -->
+    <string name="share_error_peer_silent">Το άλλο κινητό δεν ανταποκρίνεται πια.</string>
+    <string name="share_error_connection_lost">Η σύνδεση με το άλλο κινητό διακόπηκε.</string>
+    <string name="share_error_communication">Σφάλμα επικοινωνίας με το άλλο κινητό.</string>
+    <string name="share_error_permission_missing">Λείπει άδεια (συσκευές κοντά / τοποθεσία).</string>
+    <string name="share_error_unexpected">Μη αναμενόμενο σφάλμα κατά την κοινή χρήση.</string>
+    <string name="share_error_unexpected_exchange">Μη αναμενόμενη ανταλλαγή με το άλλο κινητό.</string>
+    <string name="share_error_incompatible_version">Το άλλο κινητό χρησιμοποιεί μη συμβατή έκδοση του Fostiva.</string>
+    <string name="share_error_token_expired">Αυτός ο κωδικός κοινής χρήσης δεν ισχύει πια. Ζήτα από το άλλο κινητό να δημιουργήσει νέο.</string>
+    <string name="share_error_no_wifi">Αυτό το κινητό δεν είναι συνδεδεμένο σε κανένα Wi-Fi. Σύνδεσέ το στο ίδιο Wi-Fi με το άλλο κινητό ή ενεργοποίησε το hotspot Wi-Fi σου.</string>
+    <string name="share_error_same_wifi_required">Και τα δύο κινητά πρέπει να είναι στο ίδιο Wi-Fi.</string>
+    <string name="share_error_wifi_not_found">Δεν βρίσκεται το Wi-Fi του άλλου κινητού ή η σύνδεση δεν έγινε αποδεκτή. Φέρε τα κινητά πιο κοντά και αποδέξου το παράθυρο διαλόγου του Android. Αν εξακολουθεί να αποτυγχάνει, ζήτα από τον άλλο να επιλέξει «Wi-Fi Direct» και σάρωσε τον νέο κωδικό του.</string>
+    <string name="share_error_wifi_refused">Απέρριψες τη σύνδεση στο Wi-Fi του άλλου κινητού.</string>
+    <string name="share_error_auto_join_failed">Η αυτόματη σύνδεση απέτυχε. Συνδέσου στο Wi-Fi παρακάτω από τις ρυθμίσεις και γύρνα στο Fostiva: η σύνδεση θα γίνει από μόνη της.</string>
+    <string name="share_error_join_same_wifi">Σύνδεσε αυτό το κινητό στο ίδιο Wi-Fi με το άλλο κινητό και γύρνα στο Fostiva.</string>
+    <string name="share_error_unreachable_same_wifi">Δεν είναι δυνατή η επικοινωνία με το άλλο κινητό. Έλεγξε ότι βρίσκεται στο ίδιο Wi-Fi (ή ότι συνδέθηκες στο Wi-Fi που εμφανίζεται) και δοκίμασε ξανά.</string>
+    <string name="share_error_unreachable_closer">Δεν είναι δυνατή η επικοινωνία με το άλλο κινητό. Φέρε τα κινητά πιο κοντά και δοκίμασε ξανά.</string>
+    <string name="share_error_max_service_time">Συμπληρώθηκε ο μέγιστος χρόνος λειτουργίας της υπηρεσίας.</string>
+    <string name="share_error_cancelled_from_notification">Η κοινή χρήση ακυρώθηκε από την ειδοποίηση.</string>
+
+    <!-- ── Notification de partage ─────────────────────────────────────── -->
+    <string name="share_notification_channel_name">Κοινή χρήση μουσικής</string>
+    <string name="share_notification_channel_desc">Πρόοδος της κοινής χρήσης μουσικής μεταξύ κινητών</string>
+    <string name="share_notification_title_default">Κοινή χρήση Fostiva</string>
+    <string name="share_notification_progress">%1$d%% · %2$s · κράτα το Fostiva ανοιχτό</string>
+    <string name="share_notification_keep_foreground">Κράτα το Fostiva στο προσκήνιο</string>
+
+</resources>

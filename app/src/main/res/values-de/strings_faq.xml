@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — FAQ (allemand). Règles générales : voir strings_common.xml.
+    Page : Préférences › FAQ. Liste, ordre et priorités : ui/settings/faq/FaqContent.kt.
+-->
+<resources>
+
+    <!-- ── Interface de la page ─────────────────────────────────────────── -->
+    <string name="settings_faq_search_hint">Eine Frage suchen…</string>
+    <string name="settings_faq_no_result_title">Keine Frage gefunden</string>
+    <string name="settings_faq_no_result_text">Versuche andere Wörter oder lösche die Suche, um alle Fragen zu sehen.</string>
+
+    <!-- ── Questions / réponses (une paire par identifiant, dans l'ordre du catalogue) ── -->
+    <string name="faq_offline_q">Braucht Fostiva eine Internetverbindung?</string>
+    <string name="faq_offline_a">Nein. Fostiva spielt die Musikdateien ab, die auf deinem Handy gespeichert sind – du kannst also überall hören, auch ohne Netz. Auch der DJ arbeitet komplett auf deinem Handy: Es wird nichts über das Internet gesendet. Eine Verbindung wird nur genutzt, wenn du selbst einen Link in deinem Browser öffnest.</string>
+
+    <string name="faq_library_missing_q">Einige meiner Titel werden nicht angezeigt. Was kann ich tun?</string>
+    <string name="faq_library_missing_a">Prüfe zuerst, ob Fostiva auf deine Audiodateien zugreifen darf (Einstellungen › Berechtigungen › Zugriff auf Audiodateien). Öffne dann Einstellungen › Mediathek und tippe auf „Jetzt scannen“. Fehlt ein Titel weiterhin, prüfe, ob sein Ordner unter „Ausgeschlossene Ordner“ steht und ob er kürzer als die „Mindestlänge“ ist.</string>
+
+    <string name="faq_exclude_folders_q">Wie halte ich Podcasts oder Aufnahmen aus meiner Mediathek heraus?</string>
+    <string name="faq_exclude_folders_a">Gehe zu Einstellungen › Mediathek › „Ausgeschlossene Ordner“ und wähle die Ordner, die du nicht möchtest (Podcasts, Sprachaufnahmen, Spielsounds …). Ihre Titel verschwinden beim nächsten Scan aus deiner Mediathek, und du kannst einen Ordner jederzeit wieder zurückholen. Mit einer „Mindestlänge“ kannst du außerdem Klingeltöne und sehr kurze Clips überspringen.</string>
+
+    <string name="faq_dj_q">Was ist der DJ und warum ist er noch nicht verfügbar?</string>
+    <string name="faq_dj_a">Der DJ wählt aus, was als Nächstes spielt, indem er deine Titel direkt auf deinem Handy analysiert. Er schaltet sich ein, sobald ein ausreichender Teil deiner Mediathek analysiert ist; den Fortschritt siehst du unter Einstellungen › DJ. Ist er bereit, tippe auf die Zufall-Taste, um ihn zu nutzen.</string>
+
+    <string name="faq_transitions_q">Wie ändere ich, wie die Titel ineinander übergehen?</string>
+    <string name="faq_transitions_a">Öffne Einstellungen › Übergänge zwischen Titeln. Du kannst keinen Übergang wählen, eine klassische Überblendung (der Titel wird leiser, danach wird der nächste lauter) oder F-Mix, eine Mischung im DJ-Stil, die im DJ-Modus verfügbar ist. F-Mix gilt nicht, wenn du auf einem Netzwerk-Lautsprecher wiedergibst.</string>
+
+    <string name="faq_equalizer_q">Wo stelle ich Bässe und Höhen ein?</string>
+    <string name="faq_equalizer_a">Der Equalizer steht ganz oben in den Einstellungen, im Abschnitt Wiedergabe. Wähle eine Voreinstellung oder passe jedes Band selbst an; die Einstellungen gelten für deine ganze Musik, auch für den DJ.</string>
+
+    <string name="faq_background_stop_q">Warum stoppt die Musik oder verschwinden die Steuerelemente, wenn der Bildschirm aus ist?</string>
+    <string name="faq_background_stop_a">Manche Handys beenden Apps im Hintergrund, um Akku zu sparen. Erlaube unter Einstellungen › Berechtigungen die Benachrichtigungen (damit die Wiedergabesteuerung erscheint) und aktiviere „Akku-Optimierung ignorieren“, damit das System deine Musik nicht unterbricht.</string>
+
+    <string name="faq_playlists_transfer_q">Kann ich eine Playlist auf ein anderes Handy übertragen oder teilen?</string>
+    <string name="faq_playlists_transfer_a">Ja. Tippe auf der Seite Playlists bei einer Playlist auf „Exportieren / teilen…“. Ein vollständiges Paket (.zip) enthält die Musik und funktioniert deshalb auch für jemanden, der die Titel nicht hat; die leichteren Listen (M3U8, XSPF, PLS) enthalten keine Musik. Zum Hinzufügen nutze „Playlist importieren“.</string>
+
+    <string name="faq_cast_q">Wie spiele ich meine Musik auf einem Sonos- oder DLNA-Lautsprecher ab?</string>
+    <string name="faq_cast_a">Verbinde dein Handy mit demselben WLAN wie den Lautsprecher, öffne das Fenster Audioausgang und wähle deinen Lautsprecher in der Liste „WLAN-Lautsprecher“ (tippe auf Aktualisieren, falls er fehlt). Wird nichts angezeigt, prüfe, ob die Berechtigung „Geräte in der Nähe“ unter Einstellungen › Berechtigungen erteilt ist.</string>
+
+    <string name="faq_share_q">Wie teile ich Musik mit einem Freund?</string>
+    <string name="faq_share_a">Öffne „Musik teilen“, wähle, was du senden möchtest, und lass deinen Freund den Code mit der Handykamera scannen oder halte die beiden Handys aneinander (NFC). Eine Internetverbindung ist nicht nötig. Du kannst sogar die Fostiva-App selbst an einen Freund senden, der sie noch nicht hat.</string>
+
+</resources>

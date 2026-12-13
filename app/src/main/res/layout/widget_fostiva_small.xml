@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Layout INITIAL et layout de SECOURS du widget
+    ─────────────────────────────────────────────────────────────────────
+    Utilisé à deux endroits (voir widget_provider_info.xml et FostivaWidgetContent) :
+      1. android:initialLayout : affiché par le launcher AVANT le premier rendu Glance, c'est-à-dire
+         juste après un redémarrage du téléphone, une mise à jour de l'app ou l'ajout du widget ;
+      2. errorUiLayout de FostivaWidgetContent : affiché si la composition Glance échoue.
+
+    CORRECTION « Impossible de charger le widget » (cause racine) :
+    l'ancienne version utilisait des ImageButton avec android:background="?attr/selectableItem
+    BackgroundBorderless" et des icônes (ic_skip_previous, ic_play…) portant
+    android:tint="?attr/colorOnSurface". Ce layout est inflé par le LAUNCHER (processus tiers) via
+    RemoteViews : il ne connaît pas le thème de Fostiva, ne peut pas résoudre ces attributs de
+    thème, et abandonne l'affichage du widget entier. Ce layout ne contient donc volontairement :
+      • AUCUN attribut de thème (?attr/…), AUCUN style de l'app ;
+      • uniquement des vues simples (LinearLayout, FrameLayout, ImageView, TextView) autorisées
+        par RemoteViews, et des drawables sans attribut de thème.
+    Il est statique (aucune vue n'est modifiée par le code).
+
+    ÉVOLUTION : aligné sur le petit widget Glance (logo Fostiva blanc sans pastille rouge, espacement de 8 dp) pour que
+    l'affichage initial ne « saute » pas vers le rendu final.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:padding="@dimen/widget_padding"
+    android:background="@drawable/widget_background">
+
+    <!-- Logo Fostiva complet, SANS pastille (comme le widget rendu par Glance : voir FostivaWidgetContent.SmallInfo) -->
+    <ImageView
+        android:layout_width="66dp"
+        android:layout_height="31dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_fostiva_logo"
+        android:contentDescription="@string/widget_label" />
+
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="8dp"
+        android:text="@string/widget_no_track"
+        android:textSize="@dimen/text_base"
+        android:textColor="#FFFFFFFF"
+        android:fontFamily="sans-serif-medium"
+        android:maxLines="1"
+        android:ellipsize="end" />
+
+</LinearLayout>

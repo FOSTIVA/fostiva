@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Textes complémentaires (chinois simplifié) : clés ajoutées pendant la migration du code.
+    À traduire comme les autres fichiers (voir les règles en tête de strings_common.xml). Ce fichier grossit
+    au fil des lots ; toute nouvelle clé y est ajoutée, jamais dans les 9 fichiers déjà envoyés en traduction.
+-->
+<resources>
+
+    <string name="sleep_timer_wheel_songs_label">首待播</string>
+    <plurals name="sleep_timer_running_songs_label">
+        <item quantity="other">首待播</item>
+    </plurals>
+    <string name="sort_tab_playlist">播放列表</string>
+    <string name="sort_order_descending">降序</string>
+    <string name="sort_order_ascending">升序</string>
+    <string name="time_yesterday">昨天</string>
+    <string name="cast_volume_cd">音量</string>
+    <string name="cast_editor_speakers">扬声器</string>
+    <string name="share_error_invalid_connection">连接无效。</string>
+    <string name="share_error_connection_refused">连接被拒绝。</string>
+    <string name="share_error_token_invalid">分享码无效。</string>
+    <string name="share_error_peer_cancelled">对方手机取消了分享。</string>
+    <string name="share_error_secure_exchange_invalid">安全交换无效（代码错误或连接被篡改）。</string>
+    <string name="share_error_not_a_token">此链接不是 Fostiva 分享码。</string>
+    <string name="share_error_token_incomplete">分享码不完整。</string>
+    <string name="share_error_token_other_version">此代码来自另一个版本的 Fostiva。请更新应用。</string>
+    <string name="share_error_wifi_direct_unavailable">Wi-Fi Direct 不可用。</string>
+    <string name="share_error_wifi_direct_connect_failed">无法通过 Wi-Fi Direct 连接。</string>
+    <string name="share_error_wifi_direct_connect_refused">Wi-Fi Direct 连接被拒绝。</string>
+    <string name="share_error_wifi_direct_not_on_phone">此手机上无法使用 Wi-Fi Direct。</string>
+    <string name="share_error_wifi_direct_cannot_start">Wi-Fi Direct 无法启动。</string>
+    <string name="share_error_wifi_direct_group_failed">无法创建 Wi-Fi Direct 分组。</string>
+    <string name="share_error_wifi_direct_group_named">此手机无法创建 Wi-Fi Direct 分组（%1$s）。</string>
+    <string name="share_error_hotspot_named">此手机无法创建 Wi-Fi 热点（%1$s）。</string>
+    <string name="share_error_hotspot_failed">无法创建 Wi-Fi 热点。</string>
+    <string name="share_error_hotspot_no_credentials">Wi-Fi 热点未提供其凭据。</string>
+    <string name="share_error_wifi_connect_failed">无法启动 Wi-Fi 连接。</string>
+    <string name="share_error_link_timeout">%1$s 连接启动时间过长。</string>
+    <string name="share_error_no_link">无法创建任何 Wi-Fi 连接。</string>
+    <string name="share_error_cannot_create_file">无法创建接收到的文件。</string>
+    <string name="share_error_cannot_write_file">无法写入接收到的文件。</string>
+    <string name="share_error_no_track_to_share">没有可分享的歌曲（找不到文件）。</string>
+    <string name="share_error_code_expired">代码已过期。请重新开始分享以生成新的代码。</string>
+    <string name="share_error_peer_declined">%1$s 拒绝了分享。</string>
+    <string name="share_error_you_declined">你拒绝了分享。</string>
+    <string name="share_error_connection_impossible">无法连接。</string>
+    <string name="share_error_unreachable">无法联系对方手机。</string>
+    <string name="share_error_not_enough_space">存储空间不足，无法接收这些歌曲。</string>
+    <string name="share_error_exchange_interrupted">交换已中断。</string>
+    <string name="share_cancelled_default">分享已取消。</string>
+    <string name="share_cancelled_declined">分享已被拒绝。</string>
+    <string name="share_step_transfer">传输</string>
+    <string name="share_step_acceptance">接受</string>
+    <string name="share_summary_verb_sent">已发送</string>
+    <string name="share_summary_verb_received">已接收</string>
+    <string name="share_summary_main">%1$d 首歌曲%2$s — %3$s MB，用时 %4$d 秒</string>
+    <string name="share_summary_skipped">%1$d 首已存在</string>
+    <string name="share_summary_failed">%1$d 首失败</string>
+    <string name="share_summary_features">已导入 %1$d 项分析</string>
+    <string name="share_summary_playlist">已创建播放列表“%1$s”</string>
+    <string name="share_offer_added_to_library_dir">歌曲将添加到你的音乐库（文件夹 %1$s）。你的收藏和播放列表不会改变。</string>
+    <string name="share_offer_decline">拒绝</string>
+    <string name="share_transport_auto">自动</string>
+    <string name="share_prereq_allow">允许</string>
+    <string name="share_prereq_turn_on">开启</string>
+    <string name="share_manual_sender_steps">在对方手机上：Wi-Fi 设置 → 此网络，然后扫描二维码打开 Fostiva。</string>
+    <string name="share_emitter_pair_title_done">分享</string>
+    <string name="share_emitter_scan_subtitle">用对方手机的相机</string>
+    <string name="share_picker_search">搜索</string>
+    <string name="share_picker_letter_symbols"># （数字和符号）</string>
+    <string name="share_hub_notice_empty">此选择中没有歌曲。</string>
+    <string name="playlist_import_text_dir">Fostiva 即将读取“%1$s”。如果它是一个包，其中的歌曲将被复制到 %2$s。</string>
+    <string name="playlist_import_confirm">导入</string>
+    <string name="share_chooser_tracks">分享 %1$d 首歌曲</string>
+    <string name="stat_period_today">今天</string>
+    <string name="stat_period_week">最近 7 天</string>
+    <string name="stat_period_month">最近 30 天</string>
+    <string name="stat_period_year">最近 12 个月</string>
+    <string name="stat_period_lifetime">自你开始使用 Fostiva 以来</string>
+    <string name="stat_coverage_title_since">自你开始使用 Fostiva 以来</string>
+    <string name="stat_coverage_title_year">你的音乐年度回顾</string>
+    <string name="stat_coverage_first_day">你的第一天音乐</string>
+    <string name="stat_coverage_body">%1$s。可信度：%2$s。</string>
+    <string name="stat_confidence_emerging">初现</string>
+    <string name="stat_confidence_preliminary">初步</string>
+    <string name="stat_confidence_reliable">可靠</string>
+    <string name="stat_confidence_solid">稳固</string>
+    <string name="stat_confidence_annual">年度</string>
+    <string name="stat_top_artist_first">你播放最多的艺术家</string>
+    <string name="stat_top_artist_ranked">你的第 %1$d 位艺术家</string>
+    <string name="stat_top_artist_share">第 %1$d 位艺术家 %2$s：%3$s</string>
+    <string name="stat_top_song_first">你重复播放最多的歌曲</string>
+    <string name="stat_top_song_ranked">你的第 %1$d 首歌曲</string>
+    <string name="stat_top_song_share">第 %1$d 首歌曲 %2$s：%3$s</string>
+    <string name="stat_top_song_minutes_body">你花费时间最多的歌曲 %1$s — %2$s。</string>
+    <string name="stat_title_dash_value">%1$s — %2$s</string>
+    <string name="stat_top_genre_first">你播放最多的流派</string>
+    <string name="stat_top_genre_ranked">你的第 %1$d 个流派</string>
+    <string name="stat_top_genre_share">第 %1$d 个流派 %2$s：%3$s</string>
+    <string name="stat_habits_title">%1$d%% 的歌曲完整听完</string>
+    <string name="stat_habits_body_completer">你倾向于听到最后。</string>
+    <string name="stat_habits_body_explorer">你喜欢探索：%1$d%% 的歌曲被你跳过。</string>
+    <string name="stat_habits_share">%1$d%% 的歌曲播放到结尾 %2$s</string>
+    <string name="stat_hour_title">你最喜欢的时段：%1$s</string>
+    <string name="stat_hour_label">%1$d:00</string>
+    <string name="stat_hour_body">这是一天中你听音乐最多的时段 %1$s。</string>
+    <string name="stat_hour_share">总是在 %1$s 前后听歌</string>
+    <string name="stat_most_replayed_share">你的执念歌曲：%1$s</string>
+    <string name="stat_longest_session_body">中间没有超过 20 分钟的间隔 — 不一定是 100%% 连续听完的音乐。</string>
+    <string name="stat_longest_session_share">我最长的一次听歌：%1$s</string>
+    <string name="stat_discovery_share">当下的发现：%1$s</string>
+    <string name="stat_comeback_share">回到 %1$s</string>
+    <string name="stat_dormant_title">占你音乐库的 %1$d%%</string>
+    <string name="stat_dormant_share">我的音乐库中有 %1$d%% 从未播放过</string>
+    <string name="stat_contrast_body">在你的音乐库中：%1$s（%2$d%%）。在你的收听中：%3$s（%4$d%%）。</string>
+    <string name="stat_contrast_artist_label">占比最高的艺术家与播放最多的艺术家</string>
+    <string name="stat_contrast_genre_label">占比最高的流派与播放最多的流派</string>
+    <string name="stat_favorites_title">%1$d/%2$d 首收藏</string>
+    <string name="stat_favorites_body">播放 %1$s。</string>
+    <string name="stat_favorites_share">我的 %1$d 首收藏已播放 %2$s</string>
+    <string name="stat_chart_ring_completed">完整听完</string>
+    <string name="stat_chart_ring_favorites">已播放的收藏</string>
+    <string name="stat_chart_ring_never">从未播放</string>
+    <string name="stat_chart_dual_library">在你的音乐库中</string>
+    <string name="stat_chart_dual_listened">在你的收听中</string>
+    <string name="stats_tab_story">故事</string>
+    <string name="stats_tab_dashboard">仪表盘</string>
+    <string name="stats_share_chooser">分享你的统计</string>
+    <plurals name="stat_coverage_active_days">
+        <item quantity="other">%1$d 个活跃收听日</item>
+    </plurals>
+    <plurals name="stat_total_body">
+        <item quantity="other">音乐 %2$s，共播放 %1$d 次。</item>
+    </plurals>
+    <plurals name="stat_top_artist_body">
+        <item quantity="other">%2$s %3$s — 播放 %1$d 次。</item>
+    </plurals>
+    <plurals name="stat_top_song_body">
+        <item quantity="other">%2$s %3$s — 播放 %1$d 次。</item>
+    </plurals>
+    <plurals name="stat_top_genre_body">
+        <item quantity="other">%2$s %3$s — 播放 %1$d 次。</item>
+    </plurals>
+    <plurals name="stat_diversity_title">
+        <item quantity="other">%1$d 位不同的艺术家</item>
+    </plurals>
+    <plurals name="stat_diversity_body">
+        <item quantity="other">%1$d 首不同的歌曲 %2$s 播放过。</item>
+    </plurals>
+    <plurals name="stat_diversity_share">
+        <item quantity="other">%1$d 位艺术家 %2$s 被探索</item>
+    </plurals>
+    <plurals name="stat_most_replayed_body">
+        <item quantity="other">自开始以来你重复播放最多的歌曲 — 立即重播 %1$d 次。</item>
+    </plurals>
+    <plurals name="stat_discovery_body">
+        <item quantity="other">你拥有这首歌曲已 %1$d 天… 却刚刚开始听它。</item>
+    </plurals>
+    <plurals name="stat_comeback_body">
+        <item quantity="other">你已有 %1$d 天没听它了… 然后你回来了。</item>
+    </plurals>
+    <plurals name="stat_dormant_body">
+        <item quantity="other">自你开始使用 Fostiva 以来，有 %1$d 首歌曲从未播放过。</item>
+    </plurals>
+    <string name="widget_no_playback">没有正在播放的内容</string>
+    <string name="auto_root_recent_subtitle">最近播放的 30 首歌曲</string>
+    <string name="auto_root_playlists_subtitle">你的播放列表</string>
+    <string name="auto_root_artists_subtitle">按艺术家浏览</string>
+    <string name="auto_root_albums_subtitle">按专辑浏览</string>
+    <string name="dj_progress_preparing">正在准备 DJ</string>
+    <string name="dj_progress_finalizing">分析完成，正在收尾</string>
+    <string name="dj_progress_running">DJ：正在分析（%1$d/%2$d 首歌曲）</string>
+    <string name="notification_channel_playback_name">Fostiva 播放</string>
+    <string name="notification_channel_playback_desc">Fostiva 音频播放控制</string>
+    <string name="notification_channel_shuffle_name">智能随机播放</string>
+    <string name="notification_channel_shuffle_desc">Fostiva 智能随机播放通知</string>
+    <string name="eq_preset_flat">平坦</string>
+    <string name="eq_preset_bass_boost">低音增强</string>
+    <string name="eq_preset_treble">高音</string>
+    <string name="eq_preset_vocal">人声</string>
+    <string name="eq_preset_classical">古典</string>
+    <string name="eq_preset_custom">自定义</string>
+    <string name="cast_err_no_ip">“%1$s”没有 IP 地址。
+请刷新列表。</string>
+    <string name="cast_err_coordinator_no_ip">协调者“%1$s”没有 IP 地址。</string>
+    <string name="cast_err_no_target">没有有效的目标</string>
+    <string name="cast_err_no_phone_ip">找不到手机的 Wi-Fi IP 地址</string>
+    <string name="cast_err_speaker_failed">“%1$s”：%2$s</string>
+    <string name="cast_err_speaker_unreachable">“%1$s”不再响应。
+播放将继续在手机上进行。</string>
+    <string name="cast_err_speaker_taken">“%1$s”正被其他人使用（%2$s）。
+播放将继续在手机上进行。</string>
+    <string name="cast_err_speaker_stopped">“%1$s”已被其他人停止。
+播放将继续在手机上进行。</string>
+    <string name="cast_err_not_started">“%1$s”没有开始播放。
+请检查扬声器是否处于电视/线路输入模式。</string>
+    <string name="cast_err_not_playing">“%1$s”没有播放该流（状态 %2$s）。
+%3$s</string>
+    <string name="cast_err_never_contacted">扬声器从未联系过手机（没有收到任何请求）：防火墙、Wi-Fi 隔离或访客网络，或者公布的 IP 有误（%1$s）。</string>
+    <string name="cast_err_contacted_not_playing">扬声器联系过手机（%1$d 个请求），但没有播放该流（状态 %2$s）：格式或标头被拒绝？</string>
+    <string name="cast_err_linein_switch">“%1$s”无法切换到“%2$s”的线路输入。
+请检查 Port 是否在线，以及它的线路输入在 Sonos 应用中是否可用。</string>
+    <string name="cast_err_linein_not_started">“%1$s”没有启动线路输入。</string>
+    <string name="cast_err_linein_silent">“%1$s”的线路输入没有播放（状态 %2$s）。
+请检查线缆以及接在 Port 上的音源。</string>
+    <string name="cast_err_linein_failed">线路输入：%1$s</string>
+    <string name="cast_err_linein_no_reply">“%1$s”不再响应。</string>
+    <string name="cast_err_linein_taken">“%1$s”正被其他人使用（%2$s）。
+线路输入不再播放。</string>
+    <string name="cast_foreign_none">不再有音源</string>
+    <string name="cast_foreign_other_group">已加入另一个分组</string>
+    <string name="cast_foreign_queue">Sonos 队列</string>
+    <string name="cast_foreign_line_in">线路输入</string>
+    <string name="cast_foreign_tv">电视</string>
+    <string name="cast_foreign_spotify">Spotify</string>
+    <string name="cast_foreign_streaming">流媒体服务 / 广播</string>
+    <string name="cast_foreign_other">其他音源</string>
+    <string name="cast_upnp_error">UPnP 错误 %1$d（HTTP %2$d）：%3$s</string>
+    <string name="cast_upnp_401">未知操作</string>
+    <string name="cast_upnp_402">参数无效</string>
+    <string name="cast_upnp_501">该操作在扬声器上失败</string>
+    <string name="cast_upnp_701">当前状态下无法转换（例如扬声器是分组成员，或音源被锁定）</string>
+    <string name="cast_upnp_702">没有内容</string>
+    <string name="cast_upnp_703">播放错误</string>
+    <string name="cast_upnp_704">不支持的格式</string>
+    <string name="cast_upnp_705">传输已锁定</string>
+    <string name="cast_upnp_710">不支持的定位模式</string>
+    <string name="cast_upnp_711">非法的定位目标</string>
+    <string name="cast_upnp_712">不支持的播放模式</string>
+    <string name="cast_upnp_714">扬声器拒绝了该 MIME 类型</string>
+    <string name="cast_upnp_715">内容正忙</string>
+    <string name="cast_upnp_716">找不到资源（扬声器无法获取该 URL）</string>
+    <string name="cast_upnp_718">无效的 InstanceID</string>
+    <string name="cast_upnp_0">响应中缺少 UPnP 代码</string>
+    <string name="cast_upnp_other">此处未列出的 UPnP 代码</string>
+    <string name="cast_net_timeout">超时（扬声器没有响应）</string>
+    <string name="cast_net_refused">连接被拒绝（扬声器已关闭、IP 已更改或网络不同）</string>
+    <string name="cast_net_unknown_host">找不到扬声器地址</string>
+    <string name="cast_vm_volume_error">音量：%1$s</string>
+    <string name="cast_vm_group_volume_error">分组音量：“%1$s”没有响应。</string>
+    <string name="cast_vm_unknown_error">未知错误</string>
+    <string name="cast_vm_failure">%1$s：%2$s 失败。请检查它是否已开启。</string>
+    <string name="cast_vm_one_speaker">一个扬声器</string>
+    <string name="cast_vm_group_pending">已请求创建分组，但尚未出现：请点按“刷新”。</string>
+    <string name="cast_vm_not_a_port">“%1$s”不是 Port。</string>
+    <string name="cast_vm_busy_creating">正在创建分组…</string>
+    <string name="cast_vm_busy_updating">正在更新分组…</string>
+    <string name="cast_vm_busy_dissolving">正在解散分组…</string>
+    <string name="cast_vm_busy_line_in">正在准备线路输入…</string>
+    <string name="cast_vm_what_create">创建分组</string>
+    <string name="cast_vm_what_update">更新分组</string>
+    <string name="cast_vm_what_dissolve">解散分组</string>
+    <string name="cast_vm_what_line_in">线路输入</string>
+    <string name="cast_group_select_two">请至少选择 2 个扬声器。</string>
+    <string name="cast_group_port_no_reply">Port“%1$s”没有响应：无法准备线路输入。</string>
+    <string name="cast_wifi_connect_hint">连接到你的 Sonos 扬声器所在的 Wi-Fi 网络</string>
+    <string name="delete_blocker_android11">删除音频文件需要 Android 11 或更高版本。你可以通过手机的文件管理器删除这些文件。</string>
+    <string name="delete_event_cancelled">删除已取消</string>
+    <string name="delete_event_one">歌曲已删除</string>
+    <string name="delete_failure_still_exists">“%1$s”：文件仍然存在</string>
+    <string name="delete_failure_refused">“%1$s”：系统拒绝了删除</string>
+    <string name="delete_failure_unexpected">意外错误：%1$s</string>
+    <string name="meta_fail_no_valid_track">没有有效的歌曲。</string>
+    <string name="meta_fail_permission_denied">权限被拒绝：没有修改任何文件。</string>
+    <string name="meta_fail_format">无法编辑“%1$s”格式</string>
+    <string name="meta_fail_artwork_missing">找不到封面图片</string>
+    <string name="meta_fail_space">可用空间不足，无法创建工作副本</string>
+    <string name="meta_fail_verify">写入后的验证失败：部分字段未保存</string>
+    <string name="meta_fail_interrupted_restored">写入被中断 — 已恢复原始文件</string>
+    <string name="meta_fail_interrupted_not_restored">写入被中断，且无法恢复</string>
+    <string name="meta_fail_tags_but">标签已保存，但%1$s</string>
+    <string name="meta_fail_move_refused">Android 拒绝了该更改</string>
+    <string name="meta_fail_path_unreadable">更改后新路径无法读取</string>
+    <string name="meta_fail_folder_refused">Android 拒绝了该文件夹 — 允许的文件夹：%1$s</string>
+    <string name="meta_fail_access_denied">访问被拒绝</string>
+    <string name="meta_fail_moved_db">文件已移动，但音乐库未更新</string>
+    <string name="meta_fail_not_in_library">在音乐库中找不到</string>
+    <string name="meta_failure_item">“%1$s”：%2$s</string>
+    <string name="meta_event_saved">元数据已保存</string>
+    <string name="meta_event_applied">已应用编辑：“%1$s”</string>
+    <string name="meta_event_deferred_failed">“%1$s”的延迟编辑失败：%2$s</string>
+    <string name="meta_blocker_android11">你的手机不支持此功能：编辑元数据需要 Android 11 或更高版本（当前版本：Android %1$s）。</string>
+    <string name="meta_blocker_missing">在手机上找不到此文件。</string>
+    <string name="meta_blocker_formats">无法编辑 %1$s 文件的元数据。可编辑的格式：%2$s。</string>
+    <string name="meta_note_format_ignored">已忽略 %1$d 个文件 — 格式无法编辑（%2$s）</string>
+    <string name="meta_note_missing_ignored">有 %1$d 个文件未找到，已忽略</string>
+    <plurals name="delete_event_many">
+        <item quantity="other">已删除 %1$d 首歌曲</item>
+    </plurals>
+    <plurals name="meta_event_many">
+        <item quantity="other">已编辑 %1$d 首歌曲</item>
+    </plurals>
+    <string name="port_err_not_a_pack">此压缩包不是 Fostiva 播放列表包。</string>
+    <string name="port_err_pack_newer">此包由更新版本的 Fostiva 创建。请更新应用。</string>
+    <string name="port_err_no_space">空间不足：约需 %1$s MB，剩余 %2$s MB。</string>
+    <string name="port_err_nothing_readable">无法读取此播放列表中的任何歌曲。</string>
+    <string name="port_err_nothing_exportable">此播放列表不包含可导出的歌曲。</string>
+    <string name="port_err_no_recognized">此文件不包含任何可识别的歌曲。</string>
+    <string name="port_err_no_audio_in_folder">此文件夹中没有音频文件。</string>
+    <string name="port_err_cannot_open">无法打开所选文件。</string>
+    <string name="port_err_too_big">此文件太大，不可能是播放列表。</string>
+    <string name="port_err_manifest_unreadable">此包的清单无法读取。</string>
+    <string name="port_err_manifest_empty">此包的清单中不包含任何歌曲。</string>
+    <string name="port_err_too_many">此包包含的歌曲过多。</string>
+    <string name="port_err_cannot_write_target">无法写入所选位置。</string>
+    <string name="port_err_cache_space">空间不足，无法准备该包（%1$s MB）。请改用“保存”。</string>
+    <string name="port_progress_reading_playlist">正在读取播放列表</string>
+    <string name="port_progress_searching_device">正在此设备上查找歌曲</string>
+    <string name="port_progress_reading_pack">正在读取包</string>
+    <string name="port_progress_checking_present">正在查找已存在的歌曲</string>
+    <string name="port_progress_copying">正在复制歌曲</string>
+    <string name="port_progress_exploring">正在浏览文件夹</string>
+    <string name="port_progress_recognizing">正在识别文件</string>
+    <string name="port_progress_exploring_count">正在浏览文件夹（%1$d 个音频文件）</string>
+    <string name="port_progress_hashing">正在计算校验和</string>
+    <string name="port_progress_adding">正在添加歌曲</string>
+    <string name="port_progress_finalizing">正在收尾</string>
+    <string name="port_progress_preparing">正在准备…</string>
+    <string name="port_existing_ask_title">此播放列表已存在</string>
+    <string name="port_existing_ask_message">你已经有一个名为“%1$s”的播放列表。歌曲数——你的：%2$d · 导入的：%3$d · 新增：%4$d。你想怎么做？</string>
+    <string name="port_existing_ask_add">添加新歌曲</string>
+    <string name="port_existing_ask_replace">替换其内容</string>
+    <string name="port_import_update_add_done">“%1$s”已更新——新增：%2$d · 已存在：%3$d · 文件中共：%4$d。</string>
+    <string name="port_import_update_replace_done">“%1$s”已替换——现有：%2$d · 新增：%3$d · 移除：%4$d。</string>
+    <string name="port_favorites_ask_title">添加到收藏？</string>
+    <string name="port_favorites_ask_message">播放列表“%1$s”看起来像你的收藏。要把其中的歌曲添加到收藏，而不是新建播放列表吗？</string>
+    <string name="port_favorites_ask_add">添加到收藏</string>
+    <string name="port_favorites_ask_create">新建播放列表</string>
+    <string name="port_import_favorites_done">收藏已更新——新增：%1$d · 已存在：%2$d · 文件中共：%3$d。</string>
+    <string name="port_fail_item">%1$s — %2$s</string>
+    <string name="port_fail_copy_android10">Android 10 之前无法复制</string>
+    <string name="port_fail_not_in_library">已复制，但在音乐库中找不到（请运行扫描）</string>
+    <string name="port_fail_not_in_archive">压缩包中缺失</string>
+    <string name="port_fail_cannot_create">无法创建文件</string>
+    <string name="port_fail_corrupt">文件已损坏（校验和不同）</string>
+    <string name="port_missing_not_in_library">%1$s — 不在 Fostiva 音乐库中</string>
+    <string name="port_title_export">导出“%1$s”</string>
+    <string name="port_title_preparing">正在准备“%1$s”</string>
+    <string name="port_title_import">导入播放列表</string>
+    <string name="port_title_folder">从文件夹创建播放列表</string>
+    <string name="port_export_done_title">导出完成</string>
+    <string name="port_what_pack">包</string>
+    <string name="port_what_list">%1$s列表</string>
+    <string name="port_verb_saved">已保存</string>
+    <string name="port_verb_ready">已就绪</string>
+    <string name="port_share_impossible_title">无法分享</string>
+    <string name="port_share_impossible">没有应用可以接收此文件：%1$s</string>
+    <string name="port_failed_generic">失败：%1$s</string>
+    <string name="port_hint_list">这些歌曲都不在此设备上。请向发送播放列表给你的人索取完整包（.zip）。</string>
+    <string name="port_hint_folder">此文件夹中的文件都不在 Fostiva 音乐库中。请检查该文件夹在设置中没有被排除，然后重新运行扫描。</string>
+    <string name="port_hint_pack">无法添加此包中的任何歌曲。</string>
+    <string name="port_import_none">没有创建播放列表。%1$s</string>
+    <string name="port_import_main_pack">“%1$s”：播放列表中 %3$d 首歌曲里有 %2$d 首（已复制 %4$d 首，设备上已有 %5$d 首）。</string>
+    <string name="port_import_main_other">“%1$s”：播放列表中 %3$d 首歌曲里有 %2$d 首。</string>
+    <string name="port_import_missing_list">
+
+有 %1$d 首歌曲不在此设备上，无法添加。要接收它们，请向发送播放列表给你的人索取完整包（.zip）。</string>
+    <string name="port_import_missing_other">
+
+有 %1$d 个文件不在 Fostiva 音乐库中，未被添加。</string>
+    <string name="dj_ready_almost">DJ 即将就绪：已分析足够多的歌曲，正在完成索引（%1$d/%2$d）— 期间使用随机播放</string>
+    <string name="dj_unavailable">DJ 暂时不可用：已分析 %1$d/%2$d 首歌曲（%3$d%%）。分析 %4$d 首歌曲（音乐库的 70%% 或 4000 首）后即会开启 — 期间使用随机播放</string>
+    <plurals name="port_export_message_pack">
+        <item quantity="other">%2$s %3$s：%1$d 首歌曲 — %4$s MB。</item>
+    </plurals>
+    <plurals name="port_export_message_list">
+        <item quantity="other">%2$s %3$s：%1$d 首歌曲。</item>
+    </plurals>
+    <plurals name="port_export_unreadable">
+        <item quantity="other">有 %1$d 首无法读取的歌曲未被包含。</item>
+    </plurals>
+    <plurals name="port_more_lines">
+        <item quantity="other">… 还有 %1$d 项</item>
+    </plurals>
+    <string name="stat_total_share">%1$s 的音乐 %2$s</string>
+    <string name="cast_volume_group_label">分组</string>
+
+    <string name="auto_root_library">音乐库</string>
+    <string name="auto_root_library_subtitle">流派、最近播放和所有曲目</string>
+    <string name="auto_library_genres">流派</string>
+    <string name="auto_library_genres_subtitle">按流派浏览</string>
+    <string name="auto_library_tracks">所有曲目</string>
+    <string name="auto_library_tracks_subtitle">手机上的全部内容</string>
+    <string name="auto_play_all">全部播放</string>
+    <string name="auto_unknown_album">未知专辑</string>
+    <string name="auto_action_mode_linear">模式：顺序播放</string>
+    <string name="auto_action_mode_dj">模式：AI DJ</string>
+    <string name="auto_action_mode_shuffle">模式：随机播放</string>
+    <string name="auto_action_repeat_off">重复：关闭</string>
+    <string name="auto_action_repeat_all">重复：全部</string>
+    <string name="auto_action_repeat_one">重复：一次</string>
+    <string name="auto_action_favorite_add">添加到收藏</string>
+    <string name="auto_action_favorite_remove">从收藏中移除</string>
+</resources>

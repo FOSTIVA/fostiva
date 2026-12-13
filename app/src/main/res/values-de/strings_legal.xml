@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Préférences › Crédits et licences, écran de démarrage -->
+    <string name="settings_page_credits">Danksagungen und Lizenzen</string>
+    <string name="settings_credits_summary">Wer Fostiva gemacht hat, KI-Modelle, freie Software</string>
+    <string name="settings_section_legal">Rechtliche Informationen</string>
+    <string name="splash_license_line">Quellcode unter der %1$s-Lizenz</string>
+    <string name="splash_badge_description">Mitwirkende: %1$s</string>
+    <string name="splash_logo_description">Fostiva-Logo</string>
+    <string name="credits_intro">Fostiva %1$s. Danke an alle, deren Arbeit diese App möglich macht.</string>
+    <string name="credits_section_app">Die App</string>
+    <string name="credits_code_title">Quellcode von Fostiva</string>
+    <string name="credits_code_body">Der Quellcode von Fostiva wird unter der %1$s-Lizenz veröffentlicht: Du darfst ihn nach deren Bedingungen nutzen, untersuchen, weitergeben und verbessern. Die KI-Modelle, das Logo und die unten aufgeführte freie Software haben eigene Lizenzen.</string>
+    <string name="credits_link_gpl">Lizenz lesen</string>
+    <string name="credits_role_development">Entwicklung</string>
+    <string name="credits_role_logo">Logo</string>
+    <string name="credits_section_ai">Künstliche Intelligenz</string>
+    <string name="credits_section_ai_intro">Der KI-DJ analysiert deine Musik auf deinem Telefon mit vortrainierten Modellen.</string>
+    <string name="credits_mtg_title">Essentia-Modelle — MTG-UPF</string>
+    <string name="credits_mtg_body">Verwendete Modelle:</string>
+    <string name="credits_link_essentia">Seite der Essentia-Modelle</string>
+    <string name="credits_mtg_license_line">Lizenz: %1$s</string>
+    <string name="credits_mtg_modified">Die Modelle wurden in das TFLite-Format konvertiert (ONNX unverändert wie veröffentlicht); keine weiteren Änderungen.</string>
+    <string name="credits_mtg_not_gpl">Diese Dateien fallen nicht unter die GPL-v3-Lizenz des Codes.</string>
+    <string name="credits_mtg_noncommercial">Nur für nicht kommerzielle Nutzung.</string>
+    <string name="credits_mtg_no_endorsement">Fostiva ist ein unabhängiges Projekt: Es wird weder vom MTG noch von der Universitat Pompeu Fabra unterstützt oder gutgeheißen.</string>
+    <string name="credits_refs_title">Wissenschaftliche Quellen</string>
+    <string name="credits_refs_body">Die Autoren von Essentia bitten darum, diese Arbeiten zu zitieren, wenn ihre Modelle verwendet werden:</string>
+    <string name="credits_section_libs">Freie Software</string>
+    <string name="credits_section_libs_intro">Fostiva ist mit diesen freien Komponenten gebaut. Danke an ihre Autoren.</string>
+    <string name="credits_section_external">Externer Link</string>
+    <string name="credits_external_title">Link zum Herunterladen von Songs (Notube)</string>
+    <string name="credits_external_body">Die Download-Schaltfläche auf der Wiedergabeseite öffnet in deinem Browser eine YouTube-Download-Website eines Drittanbieters (Notube). Sie gehört nicht zu Fostiva und wird von Fostiva nicht kontrolliert. Ihre Nutzungsbedingungen werden vor der ersten Nutzung angezeigt: Du verpflichtest dich, sie rechtmäßig und nur für Dateien zu nutzen, die du auch auf anderem rechtmäßigem Weg hättest erhalten können.</string>
+    <string name="credits_footer">Für weitere Informationen schreib an %1$s.</string>
+    <string name="credits_browser_error">Auf diesem Telefon wurde kein Webbrowser gefunden.</string>
+
+    <!-- Conditions d'utilisation du lien de téléchargement (Notube) -->
+    <string name="notube_terms_heading">Nutzungsbedingungen dieses Links</string>
+    <string name="notube_terms_s1_t">1. Was dieser Link ist</string>
+    <string name="notube_terms_s1_b">Diese Schaltfläche öffnet in deinem Webbrowser eine Website eines Drittanbieters namens Notube. Sie ist ein YouTube-Downloader. Diese Website wird weder von Fostiva noch von ihren Entwicklern erstellt, betrieben, kontrolliert oder gebilligt. Fostiva hostet, kopiert oder lädt keine Inhalte herunter, greift nicht darauf zu und prüft nicht, was du herunterlädst.</string>
+    <string name="notube_terms_s2_t">2. Deine Verpflichtungen</string>
+    <string name="notube_terms_s2_b">Wenn du diesen Link über Fostiva nutzt, verpflichtest du dich, ihn vollständig rechtmäßig zu verwenden, und zwar nur für Dateien, die du auch auf andere Weise vollständig rechtmäßig hättest erhalten können: deine eigenen Inhalte, gemeinfreie Werke, Inhalte unter einer freien Lizenz (etwa Creative Commons), die das Kopieren erlaubt, oder Inhalte, deren Herunterladen dir der Rechteinhaber gestattet hat. Du verpflichtest dich außerdem, das Urheberrecht, die Nutzungsbedingungen der betroffenen Websites (einschließlich YouTube) und die für dich geltenden Gesetze zu beachten.</string>
+    <string name="notube_terms_s3_t">3. Keine Aufforderung</string>
+    <string name="notube_terms_s3_b">Fostiva fordert dich nicht dazu auf, geschützte Inhalte zu kopieren. Das Herunterladen von Inhalten ohne Erlaubnis der Rechteinhaber kann in deinem Land rechtswidrig sein und dich zivil- oder strafrechtlichen Sanktionen aussetzen.</string>
+    <string name="notube_terms_s4_t">4. Deine Verantwortung</string>
+    <string name="notube_terms_s4_b">Du allein bist für die Nutzung dieses Links und für das, was du herunterlädst, verantwortlich. Soweit gesetzlich zulässig, können Fostiva und seine Entwickler nicht für die von dir heruntergeladenen Inhalte, für deren Nutzung oder für Schäden oder Verluste im Zusammenhang mit der Drittanbieter-Website (Werbung, schädliche Seiten, Datenerhebung, Nichtverfügbarkeit …) haftbar gemacht werden. Nichts in diesem Hinweis nimmt dir die Rechte, die dir das Gesetz als Verbraucher gewährt.</string>
+    <string name="notube_terms_s5_t">5. Eine Drittanbieter-Website</string>
+    <string name="notube_terms_s5_b">Diese Website hat eigene Bedingungen, eine eigene Datenschutzerklärung, Cookies und Werbung, die Fostiva nicht kontrolliert. Sie kann sich jederzeit ändern oder verschwinden. Sei vorsichtig: Es können Werbeseiten aufgehen. Ignoriere sie, geh zurück und installiere nie etwas, wozu du aufgefordert wirst. Fostiva erhält keinerlei Informationen von ihr.</string>
+    <string name="notube_terms_s6_t">6. Nachweis deiner Zustimmung</string>
+    <string name="notube_terms_s6_b">Wenn du das Kästchen ankreuzt, speichert Fostiva ausschließlich auf deinem Telefon, ohne es irgendwohin zu senden, Datum und Uhrzeit deiner Zustimmung, die Version dieses Textes und die Version der App. Der einzige Zweck ist, festzuhalten, dass du informiert wurdest und diese Verpflichtungen eingegangen bist.</string>
+    <string name="notube_terms_s7_t">7. Wenn du nicht einverstanden bist</string>
+    <string name="notube_terms_s7_b">Kreuze das Kästchen nicht an und mach nicht weiter. Fostiva funktioniert einwandfrei ohne diesen Link.</string>
+    <string name="notube_terms_checkbox">Ich habe diese Bedingungen gelesen und akzeptiere sie. Ich verpflichte mich, diesen Link nur rechtmäßig und nur für Dateien zu nutzen, die ich auch auf andere Weise rechtmäßig hätte erhalten können.</string>
+    <string name="notube_terms_accepted_on">Du hast diese Bedingungen am %1$s akzeptiert.</string>
+    <string name="notube_terms_reminder">Du hast die Nutzungsbedingungen dieses Links am %1$s akzeptiert: nur rechtmäßige Nutzung, für Dateien, die du auch auf andere Weise rechtmäßig hättest erhalten können.</string>
+    <string name="notube_terms_read">Bedingungen lesen</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Historique de recherche de la page Audio (liste + réglages Préférences › Apparence › Page Audio) (values-ru). Règles : voir strings_common.xml.
+-->
+<resources>
+    <string name="search_history_empty_title">Нет недавних поисков</string>
+    <string name="search_history_empty_hint">Здесь появятся треки, исполнители, альбомы и жанры, к которым привели ваши поиски.</string>
+    <string name="search_history_genre_subtitle">Жанр · %1$s</string>
+    <string name="search_history_toast_added">Добавлено в очередь</string>
+    <string name="settings_appearance_search_history">История поиска</string>
+    <string name="settings_appearance_search_history_desc">Показывает ваши последние 30 успешных поисков, когда строка поиска пуста. Поиск засчитывается, если он привёл к воспроизведению трека или жанра, добавлению в очередь или открытию исполнителя или альбома. Всё остаётся на этом устройстве.</string>
+    <string name="settings_appearance_search_history_clear">Очистить историю поиска</string>
+    <string name="settings_appearance_search_history_clear_title">Очистить историю поиска?</string>
+    <string name="settings_appearance_search_history_clear_body">Недавние поиски на странице «Аудио» будут удалены. Ваша музыка не затрагивается.</string>
+    <string name="settings_appearance_search_history_clear_confirm">Очистить</string>
+    <string name="settings_toast_search_history_cleared">История поиска очищена</string>
+    <string name="search_history_remove_cd">Удалить «%1$s» из истории поиска</string>
+</resources>

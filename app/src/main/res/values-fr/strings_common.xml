@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Textes communs (langue de base : ANGLAIS — res/values/)
+    ─────────────────────────────────────────────────────────────────────
+    ORGANISATION : un fichier par DOMAINE (strings_common, strings_audio, strings_player, strings_playlists,
+    strings_settings, strings_cast, strings_share, strings_notifications, strings_stats) et un dossier par LANGUE :
+        res/values/      anglais (base, repli de toutes les langues)
+        res/values-fr/   français        res/values-es/   espagnol     res/values-de/   allemand
+        res/values-el/   grec            res/values-ar/   arabe        res/values-zh/   chinois simplifié
+        res/values-ru/   russe
+    Chaque langue reprend EXACTEMENT les mêmes fichiers et les mêmes clés.
+
+    RÈGLES POUR LES TRADUCTEURS
+      • Ne jamais modifier le `name` d'une clé ni les marqueurs %1$s, %2$d, %1$.1f (ils peuvent être déplacés
+        dans la phrase mais pas supprimés). `%%` = un vrai « % ».
+      • Apostrophe = \' ; « & » s'écrit &amp; ; retour à la ligne = \n ; points de suspension = …
+      • <plurals> : fournir TOUTES les formes de la langue (ru : one/few/many/other ; ar : zero/one/two/few/many/other ;
+        zh : other seulement).
+      • Les clés `translatable="false"` (marque Fostiva, noms de technologies) ne se traduisent pas.
+      • Ne pas traduire les noms propres de formats/technologies (M3U8, XSPF, PLS, NFC, Wi-Fi Direct, Sonos, DLNA…).
+      • Ton : simple, chaleureux, pour tous les âges. Tutoiement (ou équivalent informel) quand la langue le permet.
+
+    CONVENTION DE NOMMAGE : <domaine>_<écran>_<élément>
+      action_*  : verbes génériques    count_*  : pluriels génériques    time_* / size_* : formats
+      toast_*   : messages brefs       error_*  : erreurs affichées       cd_* : descriptions d'accessibilité
+-->
+<resources>
+
+    <!-- ── Marque (jamais traduite) ──────────────────────────────────── -->
+    <string name="app_name" translatable="false">Fostiva</string>
+    <string name="splash_tagline" translatable="false">Powerful. Trustworthy. Friendly.</string>
+
+    <!-- ── Choix de la langue (premier démarrage + Préférences) ───────── -->
+    <string name="language_picker_title">Choisis ta langue</string>
+    <string name="language_picker_subtitle">Fostiva s’affichera dans cette langue. Tu peux la changer à tout moment dans les Préférences.</string>
+    <string name="language_field_label">Langue</string>
+    <string name="language_picker_continue">Continuer</string>
+    <string name="language_settings_section">Langue d’affichage</string>
+    <string name="language_settings_hint">Choisis la langue utilisée dans tout Fostiva : menus, messages, notifications et widget de l’écran d’accueil. Le changement s’applique immédiatement.</string>
+    <string name="language_settings_note">Les titres, artistes, albums et noms de fichiers s’affichent exactement tels qu’ils sont enregistrés dans tes fichiers musicaux.</string>
+
+    <!-- ── Navigation principale ───────────────────────────────────────── -->
+    <string name="nav_audio">Audio</string>
+    <string name="nav_player">Lecteur</string>
+    <string name="nav_playlists">Playlists</string>
+    <string name="nav_settings">Réglages</string>
+
+    <!-- ── Actions génériques ──────────────────────────────────────────── -->
+    <string name="action_back">Retour</string>
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_close">Fermer</string>
+    <string name="action_confirm">Confirmer</string>
+    <string name="action_continue">Continuer</string>
+    <string name="action_save">Enregistrer</string>
+    <string name="action_create">Créer</string>
+    <string name="action_add">Ajouter</string>
+    <string name="action_remove">Retirer</string>
+    <string name="action_delete">Supprimer</string>
+    <string name="action_rename">Renommer</string>
+    <string name="action_share">Partager</string>
+    <string name="action_retry">Réessayer</string>
+    <string name="action_done">Terminé</string>
+    <string name="action_reset">Réinitialiser</string>
+    <string name="action_grant">Autoriser</string>
+    <string name="action_choose">Choisir</string>
+    <string name="action_expand">Développer</string>
+    <string name="action_collapse">Réduire</string>
+    <string name="action_more_options">Plus d’options</string>
+    <string name="action_play">Lecture</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_loading">Chargement…</string>
+    <string name="state_selected">Sélectionné</string>
+    <string name="state_not_selected">Non sélectionné</string>
+    <string name="value_yes">Oui</string>
+    <string name="value_no">Non</string>
+    <string name="value_never">Jamais</string>
+    <string name="value_none">Aucun</string>
+    <string name="coming_soon_title">Bientôt disponible</string>
+
+    <!-- ── Valeurs par défaut quand une information manque ─────────────── -->
+    <string name="unknown_artist">Artiste inconnu</string>
+    <string name="unknown_album">Album inconnu</string>
+    <string name="unknown_genre">Sans genre</string>
+    <string name="favorites_playlist_name">Favoris</string>
+
+    <!-- ── Messages brefs génériques ───────────────────────────────────── -->
+    <string name="toast_added_to_playlist">Ajouté à « %1$s ».</string>
+
+    <!-- ── Pluriels génériques ─────────────────────────────────────────── -->
+    <plurals name="count_tracks">
+        <item quantity="one">%1$d piste</item>
+        <item quantity="other">%1$d pistes</item>
+    </plurals>
+    <plurals name="count_albums">
+        <item quantity="one">%1$d album</item>
+        <item quantity="other">%1$d albums</item>
+    </plurals>
+    <plurals name="count_artists">
+        <item quantity="one">%1$d artiste</item>
+        <item quantity="other">%1$d artistes</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="one">%1$d dossier</item>
+        <item quantity="other">%1$d dossiers</item>
+    </plurals>
+    <plurals name="count_selected_tracks">
+        <item quantity="one">%1$d piste sélectionnée</item>
+        <item quantity="other">%1$d pistes sélectionnées</item>
+    </plurals>
+
+    <!-- ── Formats de durée relative et de taille ──────────────────────── -->
+    <string name="time_just_now">À l’instant</string>
+    <string name="time_minutes_ago">il y a %1$d min</string>
+    <string name="time_hours_ago">il y a %1$d h</string>
+    <string name="time_days_ago">il y a %1$d j</string>
+    <string name="size_bytes">%1$d o</string>
+    <string name="size_kilobytes">%1$.0f Ko</string>
+    <string name="size_megabytes">%1$.1f Mo</string>
+    <string name="size_gigabytes">%1$.2f Go</string>
+    <string name="size_per_second">%1$s/s</string>
+
+    <!-- ── Libellés des réglages à choix (enums) ───────────────────────── -->
+    <string name="theme_system">Système</string>
+    <string name="theme_light">Clair</string>
+    <string name="theme_dark">Sombre</string>
+
+    <string name="mix_mode_off">Sans transitions</string>
+    <string name="mix_mode_classic">Fondu classique</string>
+    <string name="mix_mode_fmix">F-Mix</string>
+    <string name="fmix_intensity_gentle">Doux</string>
+    <string name="fmix_intensity_normal">Normal</string>
+    <string name="fmix_intensity_bold">Audacieux</string>
+
+    <string name="background_mode_dynamic_full">Dynamique complet</string>
+    <string name="background_mode_dynamic_full_desc">Pochette floutée, ou scène lumineuse animée quand il n’y en a pas</string>
+    <string name="background_mode_art_only">Pochette uniquement</string>
+    <string name="background_mode_art_only_desc">Pochette floutée ; sans pochette, ton fond d’écran personnalisé</string>
+    <string name="background_mode_wallpaper_only">Fond d’écran personnalisé</string>
+    <string name="background_mode_wallpaper_only_desc">Toujours ton image, jamais de fond dynamique</string>
+    <string name="background_mode_none">Aucun</string>
+    <string name="background_mode_none_desc">Couleur unie, sans effet</string>
+
+    <!-- Ajouts : flou du fond, glissé vers la file, mise à jour depuis Téléchargements -->
+    <string name="toast_song_added_to_queue">Chanson ajoutée à la file de lecture</string>
+    <!-- Garde-fous : fonction désactivée car le téléphone n'a pas la puissance nécessaire (DeviceCapability, F-Mix) -->
+    <string name="capability_unsupported_message">Votre téléphone n\'a pas la puissance nécessaire pour cette fonctionnalité. Nous l\'avons désactivée car elle risquerait de ralentir votre téléphone et de dégrader son matériel.</string>
+</resources>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Diffusion vers les enceintes (russe) : panneau Cast, groupes Sonos, entrée Aux. Règles : voir strings_common.xml. -->
+<resources>
+
+    <string name="cast_section_network_outputs">Сетевые выходы</string>
+    <string name="cast_audio_output">Аудиовыход</string>
+    <string name="cast_refresh">Обновить</string>
+    <string name="cast_wifi_speakers">Wi-Fi-колонки</string>
+    <string name="cast_searching">Поиск…</string>
+    <string name="cast_no_speaker_found">Колонки не найдены.\nПроверь, что ты в той же сети Wi-Fi,\nи нажми «Обновить».</string>
+    <string name="cast_sonos_groups">Группы Sonos</string>
+    <string name="cast_sonos_ports_line_in">Sonos Ports · Линейный вход</string>
+    <string name="cast_create_group">Создать группу</string>
+    <string name="cast_line_in_title">Линейный вход · %1$s</string>
+    <string name="cast_line_in_explanation">Port «%1$s» становится источником группы: отмеченные колонки присоединяются к нему. Нет отмеченных колонок = Port играет один.</string>
+    <string name="cast_line_in_play">Воспроизвести линейный вход</string>
+    <string name="cast_line_in_playing">Линейный вход воспроизводится</string>
+    <string name="cast_line_in_source_tap">Port · Источник звука (линейный вход) — нажми, чтобы выбрать колонки</string>
+    <string name="cast_line_in_source">Port · Источник звука (линейный вход)</string>
+    <string name="cast_phone">Телефон</string>
+    <string name="cast_active_output">Активный выход</string>
+    <string name="cast_local_playback">Локальное воспроизведение</string>
+    <string name="cast_in_group_hint">Sonos · В группе (если выбрать только его, он выйдет из группы)</string>
+    <string name="cast_port_line_output">Port · линейный выход</string>
+    <string name="cast_group_title">Группа Sonos · колонок: %1$d</string>
+    <string name="cast_group_hide_speakers">Скрыть колонки</string>
+    <string name="cast_group_adjust_speakers">Настроить каждую колонку</string>
+    <string name="cast_group_edit">Изменить группу</string>
+    <string name="cast_group_volume">Громкость группы</string>
+    <string name="cast_coordinator_suffix"> · координатор</string>
+    <string name="cast_in_group_suffix"> · В группе</string>
+    <string name="cast_volume_toast">%1$s · %2$d %%</string>
+
+    <!-- ── Éditeur de groupe ───────────────────────────────────────────── -->
+    <string name="cast_editor_cd">Редактор группы</string>
+    <string name="cast_editor_title_create">Создать группу</string>
+    <string name="cast_editor_title_edit">Изменить группу</string>
+    <string name="cast_editor_button_create">Создать группу</string>
+    <string name="cast_editor_button_update">Обновить</string>
+    <string name="cast_editor_volume">Громкость группы</string>
+    <string name="cast_editor_volume_will_apply">Эта громкость будет применена к группе.</string>
+    <string name="cast_editor_volume_kept">Текущая громкость сохраняется, пока ты не трогаешь ползунок.</string>
+    <string name="cast_editor_dissolve">Распустить группу</string>
+    <string name="cast_editor_coordinator">Координатор группы</string>
+    <string name="cast_editor_will_leave_group">Покинет текущую группу</string>
+    <string name="cast_editor_selected_cd">Выбрано</string>
+
+</resources>

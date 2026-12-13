@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Reprise de la lecture (Préférences) et réglages de la page Audio. Langue : values.
+    Règles des traducteurs : voir strings_common.xml (marqueurs %1$s conservés, apostrophe = ’ ou \', « & » = &amp;).
+-->
+<resources>
+
+    <string name="settings_page_playback_memory">Resume playback</string>
+    <string name="settings_memory_summary">Mode: %1$s · Last track: %2$s</string>
+    <string name="settings_memory_on">On</string>
+    <string name="settings_memory_off">Off</string>
+    <string name="settings_memory_section_mode">Listening mode</string>
+    <string name="settings_memory_mode_title">Remember my listening mode</string>
+    <string name="settings_memory_mode_desc">Linear, Shuffle or DJ comes back when you reopen Fostiva. Repeat is never remembered.</string>
+    <string name="settings_memory_section_song">Last track</string>
+    <string name="settings_memory_song_title">Remember the last track</string>
+    <string name="settings_memory_song_desc">Press ▶ on the widget or on the Now Playing page to pick up the last track exactly where you stopped.</string>
+    <string name="settings_memory_play_rule">If nothing is remembered (or this option is off), ▶ plays a random favourite, or else a random track from your library. A remembered track only influences the DJ once you press ▶, so you can always start a fresh mood.</string>
+    <string name="settings_appearance_audio_page">Audio page</string>
+    <string name="settings_appearance_genres_collapse">Collapse genres automatically</string>
+    <string name="settings_appearance_genres_collapse_desc">Only one genre stays open at a time, and all of them close when you leave the Genres tab.</string>
+    <string name="settings_appearance_remember_sorts">Remember sort order</string>
+    <string name="settings_appearance_remember_sorts_desc">Keep the sort order of each Audio tab the next time you open Fostiva. When off, every tab starts at A → Z.</string>
+    <string name="settings_transitions_fmix_fallback">Your F-Mix choice is kept. Until it works again, the classic fade is used.</string>
+
+</resources>

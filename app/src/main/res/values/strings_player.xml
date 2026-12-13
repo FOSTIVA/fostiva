@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Lecteur (anglais) : page Lecture, mini-lecteur, file, minuteur d'arrêt, Notube. Règles : voir strings_common.xml. -->
+<resources>
+
+    <!-- ── Commandes de lecture ────────────────────────────────────────── -->
+    <string name="player_queue">Queue</string>
+    <string name="player_previous">Previous</string>
+    <string name="player_next">Next</string>
+    <string name="player_play">Play</string>
+    <string name="player_pause">Pause</string>
+    <string name="player_rewind_10">Back 10 seconds</string>
+    <string name="player_forward_10">Forward 10 seconds</string>
+    <string name="player_song_actions">Actions on the current track</string>
+    <string name="player_favorite_add">Add to favorites</string>
+    <string name="player_favorite_remove">Remove from favorites</string>
+    <string name="player_shuffle_off">Shuffle off</string>
+    <string name="player_shuffle_on">Shuffle on</string>
+    <string name="player_ai_dj_on">DJ on</string>
+    <string name="player_ai_dj_analyzing">DJ analyzing…</string>
+    <string name="player_repeat_off">Repeat off</string>
+    <string name="player_repeat_all">Repeat all</string>
+    <string name="player_repeat_one">Repeat once</string>
+    <string name="player_live_badge">LIVE</string>
+    <string name="player_external_input">External input</string>
+
+    <!-- ── Barre du haut ───────────────────────────────────────────────── -->
+    <string name="player_topbar_download">Download songs (opens an external site)</string>
+    <string name="player_topbar_share">Share music with another phone</string>
+    <string name="player_topbar_stats">Statistics</string>
+    <string name="player_topbar_speakers">Speakers</string>
+    <string name="player_topbar_browser_error">Could not open the browser.</string>
+
+    <!-- ── Avertissement avant le téléchargement (site tiers) ──────────── -->
+    <string name="notube_title">Download songs</string>
+    <string name="notube_text_leaving">You are leaving Fostiva: the download goes through a third-party site (Notube), independent of the app.</string>
+    <string name="notube_text_ads">This site sometimes opens ad pages. Ignore them: just go “back”.</string>
+
+    <!-- ── File de lecture ─────────────────────────────────────────────── -->
+    <string name="queue_title">Queue</string>
+    <string name="queue_close_cd">Close</string>
+    <string name="queue_suggested_by_ai_dj">Suggested by the DJ</string>
+    <string name="queue_dj_badge">DJ</string>
+    <string name="queue_remove_cd">Remove from the queue</string>
+    <string name="queue_drag_cd">Hold to move</string>
+
+    <!-- ── Minuteur d'arrêt ────────────────────────────────────────────── -->
+    <string name="sleep_timer_title">Sleep timer</string>
+    <string name="sleep_timer_close_cd">Close</string>
+    <string name="sleep_timer_start">Start the timer</string>
+    <string name="sleep_timer_stop">Stop the timer</string>
+    <string name="sleep_timer_chip_10_min">10 min</string>
+    <string name="sleep_timer_chip_30_min">30 min</string>
+    <string name="sleep_timer_chip_1_hour">1 hour</string>
+    <string name="sleep_timer_remaining_about">About</string>
+    <string name="sleep_timer_remaining">Remaining</string>
+    <string name="sleep_timer_or_songs">or %1$s</string>
+    <plurals name="sleep_timer_songs_to_go">
+        <item quantity="one">%1$d track to go</item>
+        <item quantity="other">%1$d tracks to go</item>
+    </plurals>
+    <string name="sleep_timer_end_current">at the end of the current track</string>
+    <string name="sleep_timer_end_next">at the end of the next track</string>
+    <plurals name="sleep_timer_end_after">
+        <item quantity="one">after %1$d track</item>
+        <item quantity="other">after %1$d tracks</item>
+    </plurals>
+    <string name="sleep_timer_summary_songs">The music will fade out gently %1$s.</string>
+    <string name="sleep_timer_summary_time">The music will fade out gently in %1$s.</string>
+    <string name="sleep_timer_summary_both">The music will fade out gently at whichever comes first: in %1$s or %2$s.</string>
+    <string name="sleep_timer_summary_first_of_two">The music will fade out gently as soon as the first of the two criteria is reached.</string>
+    <string name="sleep_timer_summary_end">The music will fade out gently at the end.</string>
+    <string name="sleep_timer_cd_both">Timer running, about %1$s left or %2$s to go, whichever comes first. Open the timer</string>
+    <string name="sleep_timer_cd_time">Timer running, about %1$s left. Open the timer</string>
+    <string name="sleep_timer_cd_songs">Timer running, %1$s to go. Open the timer</string>
+    <string name="sleep_timer_cd_idle">Sleep timer</string>
+    <string name="sleep_timer_songs_short">%1$d ♪</string>
+
+    <!-- Bouton de téléchargement grisé (outils externes désactivés) et note qui explique comment les activer -->
+    <string name="player_topbar_download_disabled">Download songs (turn on External tools in Settings first)</string>
+    <string name="player_external_tools_required_title">External tools are off</string>
+    <string name="player_external_tools_required_message">This button opens an independent website. To use it, turn on External tools in Settings first. They are off by default.</string>
+    <string name="player_external_tools_required_open">Open settings</string>
+</resources>

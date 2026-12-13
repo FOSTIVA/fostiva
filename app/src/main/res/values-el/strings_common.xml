@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Textes communs (langue de base : ANGLAIS — res/values/)
+    ─────────────────────────────────────────────────────────────────────
+    ORGANISATION : un fichier par DOMAINE (strings_common, strings_audio, strings_player, strings_playlists,
+    strings_settings, strings_cast, strings_share, strings_notifications, strings_stats) et un dossier par LANGUE :
+        res/values/      anglais (base, repli de toutes les langues)
+        res/values-fr/   français        res/values-es/   espagnol     res/values-de/   allemand
+        res/values-el/   grec            res/values-ar/   arabe        res/values-zh/   chinois simplifié
+        res/values-ru/   russe
+    Chaque langue reprend EXACTEMENT les mêmes fichiers et les mêmes clés.
+
+    RÈGLES POUR LES TRADUCTEURS
+      • Ne jamais modifier le `name` d'une clé ni les marqueurs %1$s, %2$d, %1$.1f (ils peuvent être déplacés
+        dans la phrase mais pas supprimés). `%%` = un vrai « % ».
+      • Apostrophe = \' ; « & » s'écrit &amp; ; retour à la ligne = \n ; points de suspension = …
+      • <plurals> : fournir TOUTES les formes de la langue (ru : one/few/many/other ; ar : zero/one/two/few/many/other ;
+        zh : other seulement).
+      • Les clés `translatable="false"` (marque Fostiva, noms de technologies) ne se traduisent pas.
+      • Ne pas traduire les noms propres de formats/technologies (M3U8, XSPF, PLS, NFC, Wi-Fi Direct, Sonos, DLNA…).
+      • Ton : simple, chaleureux, pour tous les âges. Tutoiement (ou équivalent informel) quand la langue le permet.
+
+    CONVENTION DE NOMMAGE : <domaine>_<écran>_<élément>
+      action_*  : verbes génériques    count_*  : pluriels génériques    time_* / size_* : formats
+      toast_*   : messages brefs       error_*  : erreurs affichées       cd_* : descriptions d'accessibilité
+-->
+<resources>
+
+    <!-- ── Marque (jamais traduite) ──────────────────────────────────── -->
+    <string name="app_name" translatable="false">Fostiva</string>
+    <string name="splash_tagline" translatable="false">Powerful. Trustworthy. Friendly.</string>
+
+    <!-- ── Choix de la langue (premier démarrage + Préférences) ───────── -->
+    <string name="language_picker_title">Επίλεξε τη γλώσσα σου</string>
+    <string name="language_picker_subtitle">Το Fostiva θα εμφανίζεται σε αυτήν τη γλώσσα. Μπορείς να την αλλάξεις οποιαδήποτε στιγμή στις Προτιμήσεις.</string>
+    <string name="language_field_label">Γλώσσα</string>
+    <string name="language_picker_continue">Συνέχεια</string>
+    <string name="language_settings_section">Γλώσσα εμφάνισης</string>
+    <string name="language_settings_hint">Επίλεξε τη γλώσσα που χρησιμοποιείται σε όλο το Fostiva: μενού, μηνύματα, ειδοποιήσεις και widget της αρχικής οθόνης. Η αλλαγή εφαρμόζεται αμέσως.</string>
+    <string name="language_settings_note">Οι τίτλοι, οι καλλιτέχνες, τα άλμπουμ και τα ονόματα αρχείων εμφανίζονται ακριβώς όπως είναι αποθηκευμένα στα μουσικά σου αρχεία.</string>
+
+    <!-- ── Navigation principale ───────────────────────────────────────── -->
+    <string name="nav_audio">Ήχος</string>
+    <string name="nav_player">Αναπαραγωγέας</string>
+    <string name="nav_playlists">Λίστες</string>
+    <string name="nav_settings">Ρυθμίσεις</string>
+
+    <!-- ── Actions génériques ──────────────────────────────────────────── -->
+    <string name="action_back">Πίσω</string>
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Άκυρο</string>
+    <string name="action_close">Κλείσιμο</string>
+    <string name="action_confirm">Επιβεβαίωση</string>
+    <string name="action_continue">Συνέχεια</string>
+    <string name="action_save">Αποθήκευση</string>
+    <string name="action_create">Δημιουργία</string>
+    <string name="action_add">Προσθήκη</string>
+    <string name="action_remove">Αφαίρεση</string>
+    <string name="action_delete">Διαγραφή</string>
+    <string name="action_rename">Μετονομασία</string>
+    <string name="action_share">Κοινή χρήση</string>
+    <string name="action_retry">Δοκίμασε ξανά</string>
+    <string name="action_done">Τέλος</string>
+    <string name="action_reset">Επαναφορά</string>
+    <string name="action_grant">Παραχώρηση</string>
+    <string name="action_choose">Επιλογή</string>
+    <string name="action_expand">Ανάπτυξη</string>
+    <string name="action_collapse">Σύμπτυξη</string>
+    <string name="action_more_options">Περισσότερες επιλογές</string>
+    <string name="action_play">Αναπαραγωγή</string>
+    <string name="action_pause">Παύση</string>
+    <string name="action_loading">Φόρτωση…</string>
+    <string name="state_selected">Επιλεγμένο</string>
+    <string name="state_not_selected">Μη επιλεγμένο</string>
+    <string name="value_yes">Ναι</string>
+    <string name="value_no">Όχι</string>
+    <string name="value_never">Ποτέ</string>
+    <string name="value_none">Κανένα</string>
+    <string name="coming_soon_title">Έρχεται σύντομα</string>
+
+    <!-- ── Valeurs par défaut quand une information manque ─────────────── -->
+    <string name="unknown_artist">Άγνωστος καλλιτέχνης</string>
+    <string name="unknown_album">Άγνωστο άλμπουμ</string>
+    <string name="unknown_genre">Χωρίς είδος</string>
+    <string name="favorites_playlist_name">Αγαπημένα</string>
+
+    <!-- ── Messages brefs génériques ───────────────────────────────────── -->
+    <string name="toast_added_to_playlist">Προστέθηκε στη λίστα «%1$s».</string>
+
+    <!-- ── Pluriels génériques ─────────────────────────────────────────── -->
+    <plurals name="count_tracks">
+        <item quantity="one">%1$d κομμάτι</item>
+        <item quantity="other">%1$d κομμάτια</item>
+    </plurals>
+    <plurals name="count_albums">
+        <item quantity="one">%1$d άλμπουμ</item>
+        <item quantity="other">%1$d άλμπουμ</item>
+    </plurals>
+    <plurals name="count_artists">
+        <item quantity="one">%1$d καλλιτέχνης</item>
+        <item quantity="other">%1$d καλλιτέχνες</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="one">%1$d φάκελος</item>
+        <item quantity="other">%1$d φάκελοι</item>
+    </plurals>
+    <plurals name="count_selected_tracks">
+        <item quantity="one">%1$d επιλεγμένο κομμάτι</item>
+        <item quantity="other">%1$d επιλεγμένα κομμάτια</item>
+    </plurals>
+
+    <!-- ── Formats de durée relative et de taille ──────────────────────── -->
+    <string name="time_just_now">Μόλις τώρα</string>
+    <string name="time_minutes_ago">πριν από %1$d λεπ.</string>
+    <string name="time_hours_ago">πριν από %1$d ώρ.</string>
+    <string name="time_days_ago">πριν από %1$d ημ.</string>
+    <string name="size_bytes">%1$d B</string>
+    <string name="size_kilobytes">%1$.0f KB</string>
+    <string name="size_megabytes">%1$.1f MB</string>
+    <string name="size_gigabytes">%1$.2f GB</string>
+    <string name="size_per_second">%1$s/s</string>
+
+    <!-- ── Libellés des réglages à choix (enums) ───────────────────────── -->
+    <string name="theme_system">Σύστημα</string>
+    <string name="theme_light">Φωτεινό</string>
+    <string name="theme_dark">Σκούρο</string>
+
+    <string name="mix_mode_off">Χωρίς μεταβάσεις</string>
+    <string name="mix_mode_classic">Κλασικό σβήσιμο</string>
+    <string name="mix_mode_fmix">F-Mix</string>
+    <string name="fmix_intensity_gentle">Ήπιο</string>
+    <string name="fmix_intensity_normal">Κανονικό</string>
+    <string name="fmix_intensity_bold">Έντονο</string>
+
+    <string name="background_mode_dynamic_full">Πλήρως δυναμικό</string>
+    <string name="background_mode_dynamic_full_desc">Θολό εξώφυλλο ή μια κινούμενη σκηνή φωτός όταν δεν υπάρχει εξώφυλλο</string>
+    <string name="background_mode_art_only">Μόνο εξώφυλλο</string>
+    <string name="background_mode_art_only_desc">Θολό εξώφυλλο· χωρίς εξώφυλλο, η προσαρμοσμένη σου ταπετσαρία</string>
+    <string name="background_mode_wallpaper_only">Προσαρμοσμένη ταπετσαρία</string>
+    <string name="background_mode_wallpaper_only_desc">Πάντα η δική σου εικόνα, ποτέ δυναμικό φόντο</string>
+    <string name="background_mode_none">Κανένα</string>
+    <string name="background_mode_none_desc">Απλό χρώμα, χωρίς εφέ</string>
+
+    <!-- Ajouts : flou du fond, glissé vers la file, mise à jour depuis Téléchargements -->
+    <string name="toast_song_added_to_queue">Το τραγούδι προστέθηκε στην ουρά αναπαραγωγής</string>
+    <!-- Garde-fous : fonction désactivée car le téléphone n'a pas la puissance nécessaire (DeviceCapability, F-Mix) -->
+    <string name="capability_unsupported_message">Το τηλέφωνό σας δεν έχει την απαραίτητη ισχύ για αυτή τη λειτουργία. Την απενεργοποιήσαμε επειδή θα μπορούσε να το επιβραδύνει και να καταπονήσει το υλικό του.</string>
+</resources>

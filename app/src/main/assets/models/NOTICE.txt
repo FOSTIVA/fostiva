@@ -1,0 +1,39 @@
+ESSENTIA MODELS — ATTRIBUTION NOTICE
+====================================
+
+The model files in this folder are pre-trained models from Essentia
+(https://essentia.upf.edu/models.html), created by the Music Technology Group (MTG),
+Universitat Pompeu Fabra, Barcelona.
+
+Licence of the models
+---------------------
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+These files are NOT covered by the GPL v3 licence of the Fostiva source code. They keep their own
+licence: non-commercial use only, with credit to the authors, shared under the same terms.
+
+Models included
+---------------
+  discogs_effnet.tflite            <- discogs-effnet-bs64-1
+  genre_discogs400.tflite          <- genre_discogs400-discogs-effnet-1
+  danceability.tflite              <- danceability-discogs-effnet-1
+  mtg_jamendo_instrument.tflite    <- mtg_jamendo_instrument-discogs-effnet-1
+  mtg_jamendo_moodtheme.tflite     <- mtg_jamendo_moodtheme-discogs-effnet-1
+  msd_musicnn.onnx                 <- msd-musicnn-1 (ONNX, original publication format)
+  *_labels.json                    <- metadata (class labels) of the models above
+
+Changes
+-------
+The .tflite files were converted by the Fostiva developer, for use on a phone, from the original
+TensorFlow frozen models (.pb) to the TFLite format.
+
+References (to be cited when the models are used)
+-------------------------------------------------
+  P. Alonso-Jimenez, X. Serra, D. Bogdanov. "Music Representation Learning Based on Editorial
+  Metadata from Discogs". ISMIR 2022, Bengaluru, India.
+
+  P. Alonso-Jimenez, D. Bogdanov, J. Pons, X. Serra. "TensorFlow Audio Models in Essentia".
+  ICASSP 2020, Barcelona, Spain.
+
+Contact for Fostiva: contact@fostiva.com

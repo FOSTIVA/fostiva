@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Playlists (espagnol) : liste, détail, sélecteur, export / import. Règles : voir strings_common.xml. -->
+<resources>
+
+    <!-- ── Écran Playlists ─────────────────────────────────────────────── -->
+    <string name="playlists_share_cd">Compartir la lista de reproducción</string>
+    <string name="playlists_import">Importar una lista de reproducción</string>
+    <string name="playlists_create_from_folder">Crear desde una carpeta</string>
+    <string name="playlists_new">Nueva lista de reproducción</string>
+    <string name="playlists_error">Error: %1$s</string>
+    <string name="playlists_empty_title">Ninguna lista de reproducción</string>
+    <string name="playlists_empty_text">Crea tu primera lista de reproducción con el botón +.</string>
+    <string name="playlists_copy_name">%1$s (copia)</string>
+    <string name="playlists_dialog_new_title">Nueva lista de reproducción</string>
+    <string name="playlists_dialog_name_label">Nombre de la lista</string>
+    <string name="playlists_dialog_new_name_label">Nombre nuevo</string>
+    <string name="playlists_dialog_copy_name_label">Nombre de la copia</string>
+    <string name="playlists_dialog_create">Crear</string>
+
+    <!-- ── Carte et détail ─────────────────────────────────────────────── -->
+    <string name="playlist_card_export_share">Exportar / compartir…</string>
+    <string name="playlist_card_share_fostiva">Compartir con Fostiva</string>
+    <string name="playlist_card_duplicate">Duplicar</string>
+    <string name="playlist_detail_shuffle">Aleatorio</string>
+    <string name="playlist_detail_summary">%1$s · %2$s</string>
+
+    <!-- ── Sélecteur « Ajouter à une playlist » ────────────────────────── -->
+    <string name="playlist_picker_cd">Selector de listas de reproducción</string>
+    <string name="playlist_picker_title">Añadir a una lista de reproducción</string>
+    <string name="playlist_picker_tracks">%1$d pistas</string>
+    <string name="playlist_picker_new">Nueva lista de reproducción</string>
+    <string name="playlist_picker_add_count">Añadir (%1$d)</string>
+    <string name="playlist_picker_create_and_add">Crear y añadir</string>
+
+    <!-- ── Export ──────────────────────────────────────────────────────── -->
+    <string name="playlist_export_title">Exportar “%1$s”</string>
+    <string name="playlist_export_pack">Paquete completo (.zip)</string>
+    <string name="playlist_export_pack_desc">Lista + música. Perfecto para compartir con alguien que no tiene las pistas.</string>
+    <string name="playlist_export_m3u8">Lista M3U8 (.m3u8)</string>
+    <string name="playlist_export_m3u8_desc">Muy ligera, sin música, con acentos y alfabetos no latinos conservados. Las pistas ya deben estar en el dispositivo que la importe.</string>
+    <string name="playlist_export_xspf">Lista XSPF (.xspf)</string>
+    <string name="playlist_export_xspf_desc">Sin música. XML con título, artista, álbum y duración: para VLC, Strawberry, Clementine…</string>
+    <string name="playlist_export_pls">Lista PLS (.pls)</string>
+    <string name="playlist_export_pls_desc">Sin música. Formato muy extendido (Winamp, reproductores de red).</string>
+    <string name="playlist_export_destination_save">Guardar</string>
+    <string name="playlist_export_destination_share">Compartir</string>
+
+    <!-- ── Import / progression ────────────────────────────────────────── -->
+    <string name="playlist_port_progress">%1$s (%2$d/%3$d)</string>
+    <string name="playlist_port_open">Abrir la lista de reproducción</string>
+    <string name="playlist_import_title">¿Importar una lista de reproducción?</string>
+    <string name="playlist_import_text">Fostiva va a leer “%1$s”. Si es un paquete, sus pistas se copiarán en Music/Fostiva/Received.</string>
+    <string name="playlist_import_unnamed">este archivo</string>
+
+    <!-- Ajouts : réorganisation des playlists par glisser-déposer -->
+    <string name="playlist_reorder_handle_cd">Arrastrar para reordenar</string>
+    <string name="playlist_reorder_needs_order">Para reordenar las canciones, elige la ordenación «%1$s».</string>
+</resources>

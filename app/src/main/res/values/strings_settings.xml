@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Préférences (anglais). Voir les règles en tête de strings_common.xml.
+    Pages : principale · Bibliothèque · DJ IA · Personnalisation · Transitions · Apparence · Autorisations ·
+    Tutoriels · FAQ · Confidentialité · Égaliseur. (La page Langue est dans strings_common.xml.)
+-->
+<resources>
+
+    <!-- ── Page principale ─────────────────────────────────────────────── -->
+    <string name="settings_title">Preferences</string>
+    <string name="settings_section_playback">Playback</string>
+    <string name="settings_section_music_ai">Music &amp; intelligence</string>
+    <string name="settings_section_app">Application</string>
+    <string name="settings_section_help">Help</string>
+    <string name="settings_section_about">About</string>
+
+    <!-- Titres des sous-pages (aussi utilisés comme titre de la ligne dans la page principale) -->
+    <string name="settings_page_library">Library</string>
+    <string name="settings_page_dj_ai">DJ</string>
+    <string name="settings_page_personalization">Personalization &amp; statistics</string>
+    <string name="settings_page_transitions">Transitions between tracks</string>
+    <string name="settings_page_appearance">Appearance</string>
+    <string name="settings_page_language">Language</string>
+    <string name="settings_page_permissions">Permissions</string>
+    <string name="settings_page_tutorials">Tutorials</string>
+    <string name="settings_page_faq">FAQ</string>
+    <string name="settings_page_privacy">Privacy</string>
+
+    <!-- Résumés affichés sous chaque ligne de la page principale -->
+    <string name="settings_library_summary_auto_scan">scan on startup</string>
+    <string name="settings_library_summary_manual_scan">manual scan</string>
+    <plurals name="settings_library_summary_excluded">
+        <item quantity="one">%1$d folder excluded</item>
+        <item quantity="other">%1$d folders excluded</item>
+    </plurals>
+    <string name="settings_dj_ai_summary">How it works, library analysis and diagnostics</string>
+    <string name="settings_personalization_summary">Reset the DJ personalization</string>
+    <string name="settings_appearance_summary">Theme: %1$s · %2$s</string>
+    <string name="settings_appearance_summary_wallpaper">Theme: %1$s · Custom wallpaper · %2$s</string>
+    <string name="settings_permissions_all_granted">All permissions are granted</string>
+    <plurals name="settings_permissions_missing">
+        <item quantity="one">%1$d permission to grant</item>
+        <item quantity="other">%1$d permissions to grant</item>
+    </plurals>
+    <string name="settings_tutorials_summary">Replay introductions and guides</string>
+    <string name="settings_faq_summary">Frequently asked questions</string>
+    <string name="settings_privacy_summary">Privacy statement</string>
+
+    <!-- À propos -->
+    <string name="settings_about_version">Version</string>
+    <string name="settings_about_audio_engine">Audio engine</string>
+    <string name="settings_about_developer">Developer</string>
+    <string name="settings_about_contact">Contact</string>
+    <string name="settings_about_no_email">No email app found.</string>
+
+    <!-- ── Égaliseur ───────────────────────────────────────────────────── -->
+    <string name="settings_eq_title">Equalizer</string>
+    <string name="settings_eq_desc">Fine-tune bass, mids and treble. Applies to all playback, including the DJ.</string>
+    <string name="settings_eq_preset">Preset</string>
+    <string name="settings_eq_band">Band %1$d</string>
+
+    <!-- ── Bibliothèque ────────────────────────────────────────────────── -->
+    <string name="settings_library_section_scan">Scan</string>
+    <string name="settings_library_tracks_in_library">Tracks in the library</string>
+    <string name="settings_library_tracks_missing">Missing tracks</string>
+    <string name="settings_library_last_scan">Last scan</string>
+    <string name="settings_library_scan_on_start">Scan on startup</string>
+    <string name="settings_library_scan_on_start_desc">Looks for new tracks every time Fostiva opens. When turned off, you can still scan by hand.</string>
+    <string name="settings_library_changes_pending">Your changes (excluded folders, minimum length) will be applied at the next scan.</string>
+    <string name="settings_library_scan_now">Scan now</string>
+    <string name="settings_library_scanning">Scanning…</string>
+    <string name="settings_library_min_duration">Minimum length</string>
+    <string name="settings_library_min_duration_none">No minimum length</string>
+    <string name="settings_library_min_duration_value">Ignore tracks shorter than %1$s seconds</string>
+    <string name="settings_library_min_duration_desc">Skips ringtones, notification sounds and very short clips. Applied at the next scan.</string>
+    <string name="settings_library_excluded_folders">Excluded folders</string>
+    <string name="settings_library_excluded_folders_desc">Fostiva explores the whole storage of your device. Exclude here the folders whose tracks you do not want in your library (podcasts, recordings, game sounds…).</string>
+    <string name="settings_library_no_excluded_folder">No excluded folder</string>
+    <string name="settings_library_exclude_folder">Exclude a folder</string>
+    <string name="settings_library_restore_folder">Put this folder back in the library</string>
+    <string name="settings_library_section_deletion">File deletion</string>
+    <string name="settings_library_confirm_delete">Confirm before deleting</string>
+    <string name="settings_library_confirm_delete_desc">Shows a Fostiva confirmation page before deleting tracks from your phone.</string>
+    <string name="settings_library_confirm_delete_note">Android always asks for its own permission to delete a file, even when this confirmation is turned off.</string>
+    <string name="settings_library_section_formats">Supported formats</string>
+    <string name="settings_library_formats_desc">Played directly by the Fostiva audio engine, without conversion.</string>
+    <string name="settings_library_formats_music">Music</string>
+    <string name="settings_library_formats_playlists">Playlists — import and export</string>
+    <string name="settings_library_format_fostiva_pack" translatable="false">Fostiva ZIP pack</string>
+    <string name="settings_library_offline_note" formatted="false">Works 100% offline: no connection is needed to play your music.</string>
+
+    <!-- ── DJ IA ───────────────────────────────────────────────────────── -->
+    <!-- ── À propos du DJ (encadré repliable de la page DJ) ─────────────── -->
+    <string name="settings_dj_about_title">How does the DJ work?</string>
+    <string name="settings_dj_about_local_title">Everything stays on your phone</string>
+    <string name="settings_dj_about_local">The DJ listens to your tracks and chooses what plays next right on your phone. Nothing is sent over the Internet.</string>
+    <string name="settings_dj_about_models_title">Open AI models from universities</string>
+    <string name="settings_dj_about_models">To describe each track (mood, rhythm, style, instruments), the DJ relies on small open AI models (neural networks) built by university researchers, not by companies: the Music Technology Group of Universitat Pompeu Fabra in Barcelona. They were trained once, then are simply reused as they are on your phone. They are much lighter than large generative AIs, so their ecological footprint is modest.</string>
+    <string name="settings_dj_about_decisions_title">A decision system made by Fostiva</string>
+    <string name="settings_dj_about_decisions">The choices themselves come from a mathematical recommendation system that Fostiva designed specifically for Fostiva: it compares tracks, follows the mood of your session, avoids repeats and learns gently from what you listen to or skip. It generates no music and no text.</string>
+    <string name="settings_dj_section_analysis">Library analysis</string>
+    <string name="settings_dj_status_ready">Ready — available from the Shuffle button</string>
+    <string name="settings_dj_status_analyzing">Analysis in progress…</string>
+    <string name="settings_dj_status_waiting_library">Waiting for the library</string>
+    <string name="settings_dj_status_paused">Paused (will resume in the background)</string>
+    <string name="settings_dj_progress">%1$d / %2$d tracks analyzed</string>
+    <string name="settings_dj_progress_indexed"> — %1$d indexed</string>
+    <string name="settings_dj_threshold">The DJ turns on as soon as %1$d tracks are analyzed (70%% of the library or 4,000 tracks): below that, its choices would be of too low quality.</string>
+    <string name="settings_dj_section_tasks">Background tasks</string>
+    <string name="settings_dj_task_ai_analysis">AI analysis</string>
+    <string name="settings_dj_task_tempo_key">Tempo and key</string>
+    <string name="settings_dj_force_analysis">Force the analysis now</string>
+    <string name="settings_dj_status_suspended">Suspended after a technical problem — tap “Force the analysis now” to try again</string>
+    <string name="settings_dj_progress_skipped"> — %1$d skipped</string>
+    <string name="settings_dj_section_charging">Analysis while charging</string>
+    <string name="settings_dj_charging_title">Analyse while charging</string>
+    <string name="settings_dj_charging_desc">Keep analysing your library while the phone is charging, even when Fostiva is closed (for example overnight). Nothing is shown on screen and it uses no battery when unplugged.</string>
+    <string name="settings_dj_section_diagnostics">Diagnostics</string>
+    <string name="settings_dj_logs_path">Detailed logs: %1$s</string>
+    <string name="settings_dj_worker_unknown">Unknown (not observed yet)</string>
+    <string name="settings_dj_worker_never_scheduled">Never scheduled — no task registered with the system</string>
+    <string name="settings_dj_worker_enqueued">Waiting for the system to run it</string>
+    <string name="settings_dj_worker_running">Running</string>
+    <string name="settings_dj_worker_succeeded">Last run finished successfully</string>
+    <string name="settings_dj_worker_failed">Last run FAILED — see the detailed logs</string>
+    <string name="settings_dj_worker_blocked">Blocked, waiting for another task</string>
+    <string name="settings_dj_worker_cancelled">Cancelled</string>
+
+    <!-- ── Personnalisation et statistiques ────────────────────────────── -->
+    <string name="settings_personalization_title">DJ personalization</string>
+    <string name="settings_personalization_desc">The DJ adapts to your listening over time. You can start from scratch if you need to.</string>
+    <string name="settings_personalization_reset">Reset the personalization</string>
+    <string name="settings_personalization_stats_title">Statistics</string>
+    <string name="settings_personalization_stats_desc">The settings for your listening statistics will appear here.</string>
+    <string name="settings_personalization_reset_confirm_title">Reset the personalization?</string>
+    <string name="settings_personalization_reset_confirm_text">The DJ will forget what it has learned about your taste. This cannot be undone.</string>
+    <string name="settings_personalization_reset_done">Personalization has been reset.</string>
+
+    <!-- ── Transitions entre les morceaux ──────────────────────────────── -->
+    <string name="settings_transitions_mode">Transition mode</string>
+    <string name="settings_transitions_off_desc">Each track plays to the end, with no fade.</string>
+    <string name="settings_transitions_classic_desc">The track fades out, then the next one starts and fades in. Simple, light and reliable.</string>
+    <string name="settings_transitions_fmix_desc">DJ-style mixing in DJ mode: matched tempos, bass swap, filter or echo exits. Everywhere else, a classic fade. Has no effect when casting to a network speaker.</string>
+    <string name="settings_transitions_fmix_unavailable">F-Mix is unavailable: %1$s</string>
+    <string name="settings_transitions_fmix_retry">Tap “F-Mix” to try again.</string>
+    <string name="settings_transitions_intensity">F-Mix intensity</string>
+    <string name="settings_transitions_gentle_desc">Short, careful mixes: little tempo stretching, short fades whenever there is any doubt.</string>
+    <string name="settings_transitions_normal_desc">Mixes of 4 to 16 beats: bass swap, filter or echo exit, cut on the phrase.</string>
+    <string name="settings_transitions_bold_desc">Long mixes (up to 32 beats) with extended overlap and a “bass keep” when the keys match.</string>
+
+    <!-- ── Apparence ───────────────────────────────────────────────────── -->
+    <string name="settings_appearance_theme">Theme</string>
+    <string name="settings_appearance_theme_desc">Choose how Fostiva looks: light, dark, or the same as your device.</string>
+
+    <!-- Couleurs : palette Fostiva (défaut) ou couleurs du téléphone (Material You) -->
+    <string name="settings_appearance_colors">Colors</string>
+    <string name="settings_appearance_colors_desc">Fostiva uses its own colors everywhere. You can let your phone’s wallpaper colors take over instead.</string>
+    <string name="settings_appearance_system_colors">Use system colors</string>
+    <string name="settings_appearance_system_colors_desc">Colors adapt to your phone’s wallpaper (Material You). Off: Fostiva’s own colors.</string>
+    <string name="settings_appearance_system_colors_unsupported">Available on Android 12 and later. Fostiva’s own colors are used on this device.</string>
+    <string name="settings_appearance_wallpaper">Custom wallpaper</string>
+    <string name="settings_appearance_wallpaper_desc">A picture from your phone behind the Audio, Playlists and Preferences pages. Without a picture, Fostiva keeps its usual background.</string>
+    <string name="settings_appearance_wallpaper_choose">Choose a picture</string>
+    <string name="settings_appearance_wallpaper_change">Change picture</string>
+    <string name="settings_appearance_wallpaper_remove">Remove</string>
+    <string name="settings_appearance_veil">Readability veil: %1$d%%</string>
+    <string name="settings_appearance_veil_desc">The stronger the veil, the easier the text is to read. It is light in the light theme and dark in the dark theme.</string>
+    <string name="settings_appearance_player_background">Player and widget background</string>
+    <string name="settings_appearance_player_background_desc">Choose what is shown behind the current song. Your custom wallpaper stays visible on the other pages, whatever you choose here.</string>
+    <string name="settings_appearance_no_wallpaper_note">No custom wallpaper is chosen: the basic background is shown instead.</string>
+    <string name="settings_appearance_preview">Preview with the veil</string>
+    <string name="settings_appearance_no_image">No picture — basic background</string>
+
+    <!-- ── Autorisations ───────────────────────────────────────────────── -->
+    <string name="settings_permissions_required">Required permissions</string>
+    <string name="settings_permissions_audio_title">Access to audio files</string>
+    <string name="settings_permissions_audio_desc">Needed to read your local music library.</string>
+    <string name="settings_permissions_audio_label">audio files</string>
+    <string name="settings_permissions_optional">Optional permissions</string>
+    <string name="settings_permissions_notifications_title">Notifications</string>
+    <string name="settings_permissions_notifications_desc">Show the playback controls in the status bar.</string>
+    <string name="settings_permissions_nearby_title">Nearby devices</string>
+    <string name="settings_permissions_nearby_title_legacy">Location</string>
+    <string name="settings_permissions_nearby_desc">Discover Sonos and DLNA speakers on your local network.</string>
+    <string name="settings_permissions_nearby_label">nearby devices / network</string>
+    <string name="settings_permissions_battery_title">Ignore battery optimization</string>
+    <string name="settings_permissions_battery_desc">Recommended: stops the system from interrupting the music or the background analysis.</string>
+    <string name="settings_permissions_battery_label">battery optimization exemption</string>
+    <string name="settings_permissions_system_section">System settings</string>
+    <string name="settings_permissions_system_desc">If Android no longer shows the permission window (after repeated refusals), grant it from the app settings.</string>
+    <string name="settings_permissions_system_label">opening the system settings of the app</string>
+    <string name="settings_permissions_open_settings">Open the app settings</string>
+    <string name="settings_permissions_granted">Granted</string>
+
+    <!-- ── Tutoriels ───────────────────────────────────────────────────── -->
+    <string name="settings_tutorials_library_title">Tutorial library</string>
+    <string name="settings_tutorials_library_desc">Replay a tutorial at any time. New tutorials will be added here as the app evolves.</string>
+    <string name="settings_tutorials_replay">Replay</string>
+
+    <!-- ── FAQ & Confidentialité ───────────────────────────────────────── -->
+    <string name="settings_faq_coming_soon">Answers to frequently asked questions will appear here.</string>
+    <string name="settings_faq_title">Frequently asked questions</string>
+    <string name="settings_faq_fold">Fold</string>
+    <string name="settings_faq_unfold">Unfold</string>
+    <string name="settings_privacy_coming_soon">Fostiva’s privacy statement will appear here.</string>
+
+    <!-- ── Messages brefs (toasts) des Préférences ─────────────────────── -->
+    <string name="settings_toast_permission_needed_for_analysis">Allow access to audio files (Preferences › Permissions) to analyze the library.</string>
+    <string name="settings_toast_folder_unidentified">This folder could not be identified.</string>
+    <string name="settings_toast_analysis_failed">Analysis failed: %1$s</string>
+
+    <!-- Ajouts : flou du fond, glissé vers la file, mise à jour depuis Téléchargements -->
+    <string name="settings_appearance_blur">Background blur: %1$d%%</string>
+    <string name="settings_appearance_blur_desc">Blurs your picture behind the pages. At its minimum, it stays sharp.</string>
+    <string name="settings_appearance_blur_unsupported">Blur needs Android 12 or later, so it is turned off on this phone. Your picture stays sharp.</string>
+    <string name="settings_appearance_spotlights">Spotlights</string>
+    <string name="settings_appearance_spotlights_desc">Light beams that sweep across the background when a song has no cover art. Off by default, as the movement can be uncomfortable for some people.</string>
+</resources>

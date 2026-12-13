@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bannière de rappel de mise à jour (hors ligne, sans croix, trois boutons) -->
+    <string name="update_banner_title">هل حان وقت البحث عن تحديثات؟</string>
+    <string name="update_banner_body">آخر تحديث أو تحقق لـ Fostiva %1$s كان بتاريخ %2$s. قد تتوفر نسخة أحدث.</string>
+    <string name="update_action_see_latest">عرض أحدث نسخة</string>
+    <string name="update_action_up_to_date">أنا على آخر نسخة</string>
+    <string name="update_action_later">لاحقًا</string>
+    <string name="update_browser_hint">سيفتح هذا متصفحك. لا يتصل Fostiva نفسه بالإنترنت أبدًا.</string>
+    <string name="update_browser_error">لم يتم العثور على متصفح ويب على هذا الهاتف.</string>
+    <!-- Vérification d'un fichier de mise à jour choisi par l'utilisateur (sans autorisation spéciale) -->
+    <string name="update_found_title">إصدار جديد جاهز</string>
+    <string name="update_found_body">يحتوي الملف «%1$s» على Fostiva %2$s (لديك %3$s). وقّعه المطوّر نفسه، لذلك سيقبله Android كتحديث. تبقى موسيقاك وقوائم التشغيل وإعداداتك كما هي.</string>
+    <string name="update_found_hint">افتح ملفاتك، ثم المس هذا الملف، وأكّد التثبيت في Android.</string>
+    <string name="update_found_action_open_files">فتح ملفاتي</string>
+    <string name="update_result_title_problem">لا يمكن استخدام هذا الملف</string>
+    <string name="update_result_not_fostiva">الملف «%1$s» ليس Fostiva: إنه تابع لتطبيق آخر.</string>
+    <string name="update_result_not_newer">يحتوي الملف «%1$s» على Fostiva %2$s، وهو ليس أحدث من إصدارك (%3$s).</string>
+    <string name="update_result_wrong_signature">لم يوقّع الملف «%1$s» المطوّر نفسه الذي وقّع تطبيق Fostiva لديك، لذلك سيرفض Android تثبيته فوق إصدارك الحالي. نزّله مجددًا من الموقع الرسمي.</string>
+    <string name="update_result_unreadable">تعذّرت قراءة الملف «%1$s». قد يكون غير مكتمل أو ليس ملف تطبيق: نزّله مجددًا.</string>
+    <string name="update_picker_error">لم يتم العثور على أداة اختيار الملفات على هذا الهاتف.</string>
+    <string name="update_open_files_error">تعذّر فتح ملفاتك.</string>
+    <!-- Préférences › Application › Mises à jour -->
+    <string name="settings_update_title">التحديثات</string>
+    <string name="settings_update_summary">الإصدار %1$s · اختر ملف تحديث نزّلته للتحقق منه</string>
+</resources>

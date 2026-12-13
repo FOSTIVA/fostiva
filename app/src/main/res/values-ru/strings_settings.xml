@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Préférences (russe). Voir les règles en tête de strings_common.xml.
+    Pages : principale · Bibliothèque · DJ IA · Personnalisation · Transitions · Apparence · Autorisations ·
+    Tutoriels · FAQ · Confidentialité · Égaliseur. (La page Langue est dans strings_common.xml.)
+-->
+<resources>
+
+    <!-- ── Page principale ─────────────────────────────────────────────── -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_section_playback">Воспроизведение</string>
+    <string name="settings_section_music_ai">Музыка &amp; интеллект</string>
+    <string name="settings_section_app">Приложение</string>
+    <string name="settings_section_help">Помощь</string>
+    <string name="settings_section_about">О приложении</string>
+
+    <!-- Titres des sous-pages (aussi utilisés comme titre de la ligne dans la page principale) -->
+    <string name="settings_page_library">Библиотека</string>
+    <string name="settings_page_dj_ai">Диджей</string>
+    <string name="settings_page_personalization">Персонализация &amp; статистика</string>
+    <string name="settings_page_transitions">Переходы между треками</string>
+    <string name="settings_page_appearance">Оформление</string>
+    <string name="settings_page_language">Язык</string>
+    <string name="settings_page_permissions">Разрешения</string>
+    <string name="settings_page_tutorials">Обучение</string>
+    <string name="settings_page_faq">Частые вопросы</string>
+    <string name="settings_page_privacy">Конфиденциальность</string>
+
+    <!-- Résumés affichés sous chaque ligne de la page principale -->
+    <string name="settings_library_summary_auto_scan">сканирование при запуске</string>
+    <string name="settings_library_summary_manual_scan">ручное сканирование</string>
+    <plurals name="settings_library_summary_excluded">
+        <item quantity="one">Исключена %1$d папка</item>
+        <item quantity="few">Исключено %1$d папки</item>
+        <item quantity="many">Исключено %1$d папок</item>
+        <item quantity="other">Исключено %1$d папки</item>
+    </plurals>
+    <string name="settings_dj_ai_summary">Как это работает, анализ библиотеки и диагностика</string>
+    <string name="settings_personalization_summary">Сбросить персонализацию диджея</string>
+    <string name="settings_appearance_summary">Тема: %1$s · %2$s</string>
+    <string name="settings_appearance_summary_wallpaper">Тема: %1$s · Свои обои · %2$s</string>
+    <string name="settings_permissions_all_granted">Все разрешения выданы</string>
+    <plurals name="settings_permissions_missing">
+        <item quantity="one">%1$d разрешение нужно выдать</item>
+        <item quantity="few">%1$d разрешения нужно выдать</item>
+        <item quantity="many">%1$d разрешений нужно выдать</item>
+        <item quantity="other">%1$d разрешения нужно выдать</item>
+    </plurals>
+    <string name="settings_tutorials_summary">Пересмотреть вступления и руководства</string>
+    <string name="settings_faq_summary">Частые вопросы</string>
+    <string name="settings_privacy_summary">Заявление о конфиденциальности</string>
+
+    <!-- À propos -->
+    <string name="settings_about_version">Версия</string>
+    <string name="settings_about_audio_engine">Аудиодвижок</string>
+    <string name="settings_about_developer">Разработчик</string>
+    <string name="settings_about_contact">Контакты</string>
+    <string name="settings_about_no_email">Почтовое приложение не найдено.</string>
+
+    <!-- ── Égaliseur ───────────────────────────────────────────────────── -->
+    <string name="settings_eq_title">Эквалайзер</string>
+    <string name="settings_eq_desc">Тонко настрой низкие, средние и высокие частоты. Действует на всё воспроизведение, включая диджея.</string>
+    <string name="settings_eq_preset">Пресет</string>
+    <string name="settings_eq_band">Полоса %1$d</string>
+
+    <!-- ── Bibliothèque ────────────────────────────────────────────────── -->
+    <string name="settings_library_section_scan">Сканирование</string>
+    <string name="settings_library_tracks_in_library">Треков в библиотеке</string>
+    <string name="settings_library_tracks_missing">Отсутствующие треки</string>
+    <string name="settings_library_last_scan">Последнее сканирование</string>
+    <string name="settings_library_scan_on_start">Сканировать при запуске</string>
+    <string name="settings_library_scan_on_start_desc">Ищет новые треки при каждом запуске Fostiva. Если выключить, сканировать можно вручную.</string>
+    <string name="settings_library_changes_pending">Твои изменения (исключённые папки, минимальная длительность) применятся при следующем сканировании.</string>
+    <string name="settings_library_scan_now">Сканировать сейчас</string>
+    <string name="settings_library_scanning">Сканирование…</string>
+    <string name="settings_library_min_duration">Минимальная длительность</string>
+    <string name="settings_library_min_duration_none">Без минимальной длительности</string>
+    <string name="settings_library_min_duration_value">Игнорировать треки короче %1$s сек.</string>
+    <string name="settings_library_min_duration_desc">Пропускает рингтоны, звуки уведомлений и очень короткие фрагменты. Применяется при следующем сканировании.</string>
+    <string name="settings_library_excluded_folders">Исключённые папки</string>
+    <string name="settings_library_excluded_folders_desc">Fostiva просматривает всё хранилище твоего устройства. Исключи здесь папки, треки из которых ты не хочешь видеть в библиотеке (подкасты, записи, звуки игр…).</string>
+    <string name="settings_library_no_excluded_folder">Нет исключённых папок</string>
+    <string name="settings_library_exclude_folder">Исключить папку</string>
+    <string name="settings_library_restore_folder">Вернуть эту папку в библиотеку</string>
+    <string name="settings_library_section_deletion">Удаление файлов</string>
+    <string name="settings_library_confirm_delete">Подтверждать перед удалением</string>
+    <string name="settings_library_confirm_delete_desc">Показывает страницу подтверждения Fostiva перед удалением треков с твоего телефона.</string>
+    <string name="settings_library_confirm_delete_note">Android всегда запрашивает собственное разрешение на удаление файла, даже если это подтверждение выключено.</string>
+    <string name="settings_library_section_formats">Поддерживаемые форматы</string>
+    <string name="settings_library_formats_desc">Воспроизводятся напрямую аудиодвижком Fostiva, без конвертации.</string>
+    <string name="settings_library_formats_music">Музыка</string>
+    <string name="settings_library_formats_playlists">Плейлисты — импорт и экспорт</string>
+    <string name="settings_library_format_fostiva_pack" translatable="false">Fostiva ZIP pack</string>
+    <string name="settings_library_offline_note" formatted="false">Работает на 100 % офлайн: для воспроизведения музыки подключение не нужно.</string>
+
+    <!-- ── DJ IA ───────────────────────────────────────────────────────── -->
+    <!-- ── À propos du DJ (encadré repliable de la page DJ) ─────────────── -->
+    <string name="settings_dj_about_title">Как работает диджей?</string>
+    <string name="settings_dj_about_local_title">Всё остаётся на твоём телефоне</string>
+    <string name="settings_dj_about_local">Диджей слушает твои треки и выбирает следующий прямо на телефоне. Ничего не отправляется в интернет.</string>
+    <string name="settings_dj_about_models_title">Открытые ИИ-модели из университетов</string>
+    <string name="settings_dj_about_models">Чтобы описать каждый трек (настроение, ритм, стиль, инструменты), диджей использует небольшие открытые ИИ-модели (нейронные сети), созданные университетскими исследователями, а не компаниями: Music Technology Group при Университете Помпеу Фабра в Барселоне. Они были обучены один раз, а на твоём телефоне просто используются как есть. Они намного легче больших генеративных ИИ, поэтому их экологический след невелик.</string>
+    <string name="settings_dj_about_decisions_title">Система решений от Fostiva</string>
+    <string name="settings_dj_about_decisions">Сам выбор делает математическая система рекомендаций, которую Fostiva разработала специально для Fostiva: она сравнивает треки, следует настроению твоего сеанса, избегает повторов и понемногу учится на том, что ты слушаешь или пропускаешь. Она не создаёт ни музыки, ни текста.</string>
+    <string name="settings_dj_section_analysis">Анализ библиотеки</string>
+    <string name="settings_dj_status_ready">Готово — доступно через кнопку «Вперемешку»</string>
+    <string name="settings_dj_status_analyzing">Идёт анализ…</string>
+    <string name="settings_dj_status_waiting_library">Ожидание библиотеки</string>
+    <string name="settings_dj_status_paused">Приостановлено (продолжится в фоне)</string>
+    <string name="settings_dj_progress">Проанализировано треков: %1$d / %2$d</string>
+    <string name="settings_dj_progress_indexed"> — проиндексировано: %1$d</string>
+    <string name="settings_dj_threshold">Диджей включится, как только будет проанализировано %1$d треков (70 %% библиотеки или 4000 треков): при меньшем количестве его выбор был бы слишком низкого качества.</string>
+    <string name="settings_dj_section_tasks">Фоновые задачи</string>
+    <string name="settings_dj_task_ai_analysis">ИИ-анализ</string>
+    <string name="settings_dj_task_tempo_key">Темп и тональность</string>
+    <string name="settings_dj_force_analysis">Запустить анализ принудительно</string>
+    <string name="settings_dj_status_suspended">Приостановлено из-за технической проблемы — нажми «Запустить анализ принудительно», чтобы повторить</string>
+    <string name="settings_dj_progress_skipped"> — пропущено: %1$d</string>
+    <string name="settings_dj_section_charging">Анализ во время зарядки</string>
+    <string name="settings_dj_charging_title">Анализ во время зарядки</string>
+    <string name="settings_dj_charging_desc">Продолжать анализировать вашу библиотеку, пока телефон заряжается, даже если Fostiva закрыта (например, ночью). На экране ничего не показывается, а от батареи при отключённом зарядном устройстве заряд не расходуется.</string>
+    <string name="settings_dj_section_diagnostics">Диагностика</string>
+    <string name="settings_dj_logs_path">Подробные журналы: %1$s</string>
+    <string name="settings_dj_worker_unknown">Неизвестно (пока не наблюдалось)</string>
+    <string name="settings_dj_worker_never_scheduled">Никогда не планировалась — в системе не зарегистрировано ни одной задачи</string>
+    <string name="settings_dj_worker_enqueued">Ожидает запуска системой</string>
+    <string name="settings_dj_worker_running">Выполняется</string>
+    <string name="settings_dj_worker_succeeded">Последний запуск завершился успешно</string>
+    <string name="settings_dj_worker_failed">Последний запуск ЗАВЕРШИЛСЯ ОШИБКОЙ — см. подробные журналы</string>
+    <string name="settings_dj_worker_blocked">Заблокирована, ожидает другую задачу</string>
+    <string name="settings_dj_worker_cancelled">Отменена</string>
+
+    <!-- ── Personnalisation et statistiques ────────────────────────────── -->
+    <string name="settings_personalization_title">Персонализация диджея</string>
+    <string name="settings_personalization_desc">Диджей со временем подстраивается под то, что ты слушаешь. При необходимости можно начать с нуля.</string>
+    <string name="settings_personalization_reset">Сбросить персонализацию</string>
+    <string name="settings_personalization_stats_title">Статистика</string>
+    <string name="settings_personalization_stats_desc">Здесь появятся настройки статистики прослушивания.</string>
+    <string name="settings_personalization_reset_confirm_title">Сбросить персонализацию?</string>
+    <string name="settings_personalization_reset_confirm_text">Диджей забудет всё, что узнал о твоих вкусах. Это действие нельзя отменить.</string>
+    <string name="settings_personalization_reset_done">Персонализация сброшена.</string>
+
+    <!-- ── Transitions entre les morceaux ──────────────────────────────── -->
+    <string name="settings_transitions_mode">Режим перехода</string>
+    <string name="settings_transitions_off_desc">Каждый трек играет до конца, без затухания.</string>
+    <string name="settings_transitions_classic_desc">Трек затихает, затем начинается следующий с плавным нарастанием. Просто, легко и надёжно.</string>
+    <string name="settings_transitions_fmix_desc">Микширование в стиле диджея в режиме диджея: согласованные темпы, обмен басами, выход через фильтр или эхо. Во всех остальных случаях — классическое затухание. Не действует при трансляции на сетевую колонку.</string>
+    <string name="settings_transitions_fmix_unavailable">F-Mix недоступен: %1$s</string>
+    <string name="settings_transitions_fmix_retry">Нажми «F-Mix», чтобы повторить попытку.</string>
+    <string name="settings_transitions_intensity">Интенсивность F-Mix</string>
+    <string name="settings_transitions_gentle_desc">Короткие осторожные миксы: почти без растяжения темпа, короткое затухание при малейшем сомнении.</string>
+    <string name="settings_transitions_normal_desc">Миксы от 4 до 16 тактов: обмен басами, выход через фильтр или эхо, переход по фразе.</string>
+    <string name="settings_transitions_bold_desc">Длинные миксы (до 32 тактов) с увеличенным перекрытием и «удержанием баса», когда тональности совпадают.</string>
+
+    <!-- ── Apparence ───────────────────────────────────────────────────── -->
+    <string name="settings_appearance_theme">Тема</string>
+    <string name="settings_appearance_theme_desc">Выбери внешний вид Fostiva: светлый, тёмный или как на твоём устройстве.</string>
+
+    <!-- Couleurs : palette Fostiva (défaut) ou couleurs du téléphone (Material You) -->
+    <string name="settings_appearance_colors">Цвета</string>
+    <string name="settings_appearance_colors_desc">Fostiva везде использует собственные цвета. Вместо этого можно позволить цветам обоев телефона взять управление на себя.</string>
+    <string name="settings_appearance_system_colors">Использовать цвета системы</string>
+    <string name="settings_appearance_system_colors_desc">Цвета подстраиваются под обои телефона (Material You). Выключено: собственные цвета Fostiva.</string>
+    <string name="settings_appearance_system_colors_unsupported">Доступно начиная с Android 12. На этом устройстве используются собственные цвета Fostiva.</string>
+    <string name="settings_appearance_wallpaper">Свои обои</string>
+    <string name="settings_appearance_wallpaper_desc">Картинка с твоего телефона за страницами «Аудио», «Плейлисты» и «Настройки». Без картинки Fostiva сохраняет привычный фон.</string>
+    <string name="settings_appearance_wallpaper_choose">Выбрать картинку</string>
+    <string name="settings_appearance_wallpaper_change">Сменить картинку</string>
+    <string name="settings_appearance_wallpaper_remove">Убрать</string>
+    <string name="settings_appearance_veil">Затемнение для читаемости: %1$d %%</string>
+    <string name="settings_appearance_veil_desc">Чем сильнее затемнение, тем легче читать текст. В светлой теме оно светлое, в тёмной — тёмное.</string>
+    <string name="settings_appearance_player_background">Фон плеера и виджета</string>
+    <string name="settings_appearance_player_background_desc">Выбери, что показывать за текущей песней. Твои обои остаются видны на других страницах, что бы ты здесь ни выбрал.</string>
+    <string name="settings_appearance_no_wallpaper_note">Свои обои не выбраны: вместо них показывается обычный фон.</string>
+    <string name="settings_appearance_preview">Предпросмотр с затемнением</string>
+    <string name="settings_appearance_no_image">Нет картинки — обычный фон</string>
+
+    <!-- ── Autorisations ───────────────────────────────────────────────── -->
+    <string name="settings_permissions_required">Обязательные разрешения</string>
+    <string name="settings_permissions_audio_title">Доступ к аудиофайлам</string>
+    <string name="settings_permissions_audio_desc">Нужен, чтобы читать твою локальную музыкальную библиотеку.</string>
+    <string name="settings_permissions_audio_label">аудиофайлы</string>
+    <string name="settings_permissions_optional">Необязательные разрешения</string>
+    <string name="settings_permissions_notifications_title">Уведомления</string>
+    <string name="settings_permissions_notifications_desc">Показывать элементы управления воспроизведением в строке состояния.</string>
+    <string name="settings_permissions_nearby_title">Устройства поблизости</string>
+    <string name="settings_permissions_nearby_title_legacy">Местоположение</string>
+    <string name="settings_permissions_nearby_desc">Находит колонки Sonos и DLNA в твоей локальной сети.</string>
+    <string name="settings_permissions_nearby_label">устройства поблизости / сеть</string>
+    <string name="settings_permissions_battery_title">Игнорировать оптимизацию батареи</string>
+    <string name="settings_permissions_battery_desc">Рекомендуется: не даёт системе прерывать музыку или фоновый анализ.</string>
+    <string name="settings_permissions_battery_label">исключение из оптимизации батареи</string>
+    <string name="settings_permissions_system_section">Системные настройки</string>
+    <string name="settings_permissions_system_desc">Если Android больше не показывает окно разрешения (после повторных отказов), выдай его в настройках приложения.</string>
+    <string name="settings_permissions_system_label">открытие системных настроек приложения</string>
+    <string name="settings_permissions_open_settings">Открыть настройки приложения</string>
+    <string name="settings_permissions_granted">Выдано</string>
+
+    <!-- ── Tutoriels ───────────────────────────────────────────────────── -->
+    <string name="settings_tutorials_library_title">Библиотека обучающих материалов</string>
+    <string name="settings_tutorials_library_desc">Повторяй любой урок в любое время. По мере развития приложения здесь будут появляться новые уроки.</string>
+    <string name="settings_tutorials_replay">Повторить</string>
+
+    <!-- ── FAQ & Confidentialité ───────────────────────────────────────── -->
+    <string name="settings_faq_coming_soon">Здесь появятся ответы на частые вопросы.</string>
+    <string name="settings_faq_title">Частые вопросы</string>
+    <string name="settings_faq_fold">Свернуть</string>
+    <string name="settings_faq_unfold">Развернуть</string>
+    <string name="settings_privacy_coming_soon">Здесь появится заявление о конфиденциальности Fostiva.</string>
+
+    <!-- ── Messages brefs (toasts) des Préférences ─────────────────────── -->
+    <string name="settings_toast_permission_needed_for_analysis">Разреши доступ к аудиофайлам (Настройки › Разрешения), чтобы проанализировать библиотеку.</string>
+    <string name="settings_toast_folder_unidentified">Не удалось определить эту папку.</string>
+    <string name="settings_toast_analysis_failed">Ошибка анализа: %1$s</string>
+
+    <!-- Ajouts : flou du fond, glissé vers la file, mise à jour depuis Téléchargements -->
+    <string name="settings_appearance_blur">Размытие фона: %1$d %%</string>
+    <string name="settings_appearance_blur_desc">Размывает твою картинку за страницами. На минимуме она остаётся чёткой.</string>
+    <string name="settings_appearance_blur_unsupported">Для размытия нужен Android 12 или новее, поэтому на этом телефоне оно отключено. Твоя картинка остаётся чёткой.</string>
+    <string name="settings_appearance_spotlights">Прожекторы</string>
+    <string name="settings_appearance_spotlights_desc">Лучи света, скользящие по фону, когда у песни нет обложки. По умолчанию отключены: такое движение может быть неприятно некоторым людям.</string>
+</resources>

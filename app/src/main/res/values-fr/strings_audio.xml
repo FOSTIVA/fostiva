@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Bibliothèque audio (français) : onglets, recherche, tri, menus, sélection, détails album/artiste/genre,
+    historique, informations, éditeur de métadonnées, suppression de fichiers. Règles : voir strings_common.xml.
+-->
+<resources>
+
+    <!-- ── Écran Audio ─────────────────────────────────────────────────── -->
+    <string name="audio_tab_tracks">Pistes</string>
+    <string name="audio_tab_artists">Artistes</string>
+    <string name="audio_tab_albums">Albums</string>
+    <string name="audio_tab_genres">Genres</string>
+    <string name="audio_search_tracks">Rechercher une piste…</string>
+    <string name="audio_search_artists">Rechercher un artiste…</string>
+    <string name="audio_search_albums">Rechercher un album…</string>
+    <string name="audio_search_genres">Rechercher un genre…</string>
+    <string name="audio_search_default">Rechercher…</string>
+    <string name="audio_search_cd">Rechercher</string>
+    <string name="audio_search_clear_cd">Effacer la recherche</string>
+    <string name="audio_sort_button_cd">Trier</string>
+    <string name="audio_history_button_cd">Historique</string>
+    <string name="audio_discovering_library">Découverte de ta bibliothèque…</string>
+    <string name="audio_play_whole_list">Lire toute la liste</string>
+
+    <!-- ── Détails album / artiste / genre ─────────────────────────────── -->
+    <string name="audio_album_play">Lire l’album</string>
+    <string name="audio_artist_play">Lire les pistes de l’artiste</string>
+    <string name="audio_play_all">Tout lire</string>
+    <string name="audio_shuffle_all">Aléatoire</string>
+    <string name="audio_shuffle_short">Aléatoire</string>
+    <string name="audio_album_title_cd">Album</string>
+    <string name="audio_artist_title_cd">Artiste</string>
+    <string name="audio_play_item_cd">Lire %1$s</string>
+    <string name="audio_play_genre_cd">Lire le genre %1$s</string>
+    <string name="audio_more_options_for_cd">Plus d’options pour %1$s</string>
+    <string name="audio_more_options_for_genre_cd">Plus d’options pour le genre %1$s</string>
+    <string name="audio_artist_summary">%1$s · %2$s</string>
+    <string name="audio_genre_see_all_more">Tout voir · %1$d de plus</string>
+    <string name="audio_genre_expand_cd">Développer</string>
+    <string name="audio_genre_collapse_cd">Réduire</string>
+    <string name="audio_total_duration">%1$s · %2$s</string>
+
+    <!-- ── Tri ─────────────────────────────────────────────────────────── -->
+    <string name="sort_title">Trier</string>
+    <string name="sort_title_for_tab">Trier · %1$s</string>
+    <string name="sort_playlist_order">Ordre de la playlist</string>
+    <string name="sort_key_filename">Alphabétique · nom du fichier</string>
+    <string name="sort_key_artist">Alphabétique · artiste</string>
+    <string name="sort_key_album">Alphabétique · album</string>
+    <string name="sort_key_genre">Alphabétique · genre</string>
+    <string name="sort_key_recent">Récence · date de modification</string>
+    <string name="sort_key_duration">Durée</string>
+    <string name="sort_key_total_duration">Durée totale</string>
+    <string name="sort_key_playlist_order_desc">Décroissant · du dernier au premier</string>
+    <string name="sort_key_playlist_order_asc">Croissant · ordre d’origine</string>
+    <string name="sort_dir_alpha_desc">Décroissant · Z → A</string>
+    <string name="sort_dir_alpha_asc">Croissant · A → Z</string>
+    <string name="sort_dir_recent_desc">Décroissant · du plus récent au plus ancien</string>
+    <string name="sort_dir_recent_asc">Croissant · du plus ancien au plus récent</string>
+    <string name="sort_dir_duration_desc">Décroissant · du plus long au plus court</string>
+    <string name="sort_dir_duration_asc">Croissant · du plus court au plus long</string>
+    <string name="sort_key_title">Alphabétique · titre</string>
+    <string name="sort_key_added">Date d’ajout</string>
+    <string name="sort_key_year">Année</string>
+    <string name="sort_key_size">Taille du fichier</string>
+    <string name="sort_key_quality">Qualité audio (débit)</string>
+    <string name="sort_key_count">Nombre de pistes</string>
+    <string name="sort_dir_year_desc">Décroissant · année la plus récente d’abord</string>
+    <string name="sort_dir_year_asc">Croissant · année la plus ancienne d’abord</string>
+    <string name="sort_dir_size_desc">Décroissant · plus lourd d’abord</string>
+    <string name="sort_dir_size_asc">Croissant · plus léger d’abord</string>
+    <string name="sort_dir_quality_desc">Décroissant · meilleure qualité d’abord</string>
+    <string name="sort_dir_quality_asc">Croissant · qualité la plus faible d’abord</string>
+    <string name="sort_dir_count_desc">Décroissant · le plus de pistes d’abord</string>
+    <string name="sort_dir_count_asc">Croissant · le moins de pistes d’abord</string>
+    <string name="sort_summary">%1$s — %2$s</string>
+
+    <!-- ── Sélection multiple ──────────────────────────────────────────── -->
+    <string name="selection_cancel_cd">Annuler la sélection</string>
+    <string name="selection_actions_cd">Actions sur la sélection</string>
+    <string name="selection_selected_cd">Sélectionné</string>
+
+    <!-- ── Menu d'une piste (⋮) ────────────────────────────────────────── -->
+    <string name="song_menu_title">Menu · %1$s</string>
+    <string name="song_menu_add_to_queue">Ajouter à la file d’attente</string>
+    <string name="song_menu_add_to_playlist">Ajouter à une playlist</string>
+    <string name="song_menu_remove_from_playlist">Retirer de la playlist</string>
+    <string name="song_menu_add_favorite">Ajouter aux favoris</string>
+    <string name="song_menu_remove_favorite">Retirer des favoris</string>
+    <string name="song_menu_view_artist">Voir l’artiste</string>
+    <string name="song_menu_view_album">Voir l’album</string>
+    <string name="song_menu_full_info">Informations complètes</string>
+    <string name="song_menu_edit_metadata">Modifier les métadonnées</string>
+    <string name="song_menu_share">Partager</string>
+    <string name="song_menu_share_fostiva">Partager avec Fostiva</string>
+    <string name="song_menu_delete">Supprimer de mon téléphone</string>
+    <string name="song_menu_delete_count">Supprimer de mon téléphone (%1$d)</string>
+
+    <!-- ── Menu d'actions de groupe (sélection, album, artiste…) ───────── -->
+    <string name="group_menu_title_count">%1$d piste(s)</string>
+    <string name="group_menu_no_genre">Sans genre</string>
+    <string name="group_menu_stat_tracks">Pistes</string>
+    <string name="group_menu_stat_duration">Durée totale</string>
+    <string name="group_menu_stat_size">Taille totale</string>
+    <string name="group_menu_stat_artists">Artistes</string>
+    <string name="group_menu_stat_albums">Albums</string>
+    <string name="group_menu_stat_genres">Genres</string>
+    <string name="group_menu_stat_years">Années</string>
+    <string name="group_menu_stat_formats">Formats</string>
+    <string name="group_menu_stat_favorites">Favoris</string>
+    <string name="group_menu_stat_different">%1$d différent(s)</string>
+    <string name="group_menu_years_range">%1$d – %2$d</string>
+    <string name="group_menu_favorites_ratio">%1$d / %2$d</string>
+    <string name="group_menu_tracks_and_duration">%1$s · %2$s</string>
+
+    <!-- ── Historique ──────────────────────────────────────────────────── -->
+    <string name="history_title">Écoutées récemment</string>
+    <string name="history_empty">Aucune piste écoutée récemment.</string>
+
+    <!-- ── Informations d'une piste ────────────────────────────────────── -->
+    <string name="song_info_title">Titre</string>
+    <string name="song_info_artist">Artiste</string>
+    <string name="song_info_album_artist">Artiste de l’album</string>
+    <string name="song_info_album">Album</string>
+    <string name="song_info_genre">Genre</string>
+    <string name="song_info_year">Année</string>
+    <string name="song_info_duration">Durée</string>
+    <string name="song_info_format">Format</string>
+    <string name="song_info_bitrate">Débit</string>
+    <string name="song_info_bitrate_value">%1$d kbit/s</string>
+    <string name="song_info_sample_rate">Fréquence d’échantillonnage</string>
+    <string name="song_info_sample_rate_value">%1$d Hz</string>
+    <string name="song_info_size">Taille</string>
+    <string name="song_info_path">Chemin</string>
+    <string name="song_info_favorite">Favori</string>
+
+    <!-- ── Éditeur de métadonnées ──────────────────────────────────────── -->
+    <string name="meta_editor_title">Modifier les métadonnées</string>
+    <string name="meta_editor_selected_count">%1$d pistes sélectionnées</string>
+    <string name="meta_editor_save">Enregistrer</string>
+    <string name="meta_editor_close_cd">Fermer</string>
+    <string name="meta_editor_err_title_empty">Le titre ne peut pas être vide</string>
+    <string name="meta_editor_err_year">Année invalide (1000–2999)</string>
+    <string name="meta_editor_err_number">Nombre invalide</string>
+    <string name="meta_editor_err_filename">Nom de fichier invalide</string>
+    <string name="meta_editor_unreadable_image">Image illisible</string>
+    <string name="meta_editor_section_cover">Pochette</string>
+    <string name="meta_editor_cover_kept_one">Pochette actuelle conservée</string>
+    <string name="meta_editor_cover_kept_many">Pochettes actuelles conservées</string>
+    <string name="meta_editor_cover_new">Nouvelle pochette (enregistrée avec le fichier)</string>
+    <string name="meta_editor_cover_removed">La pochette sera supprimée</string>
+    <string name="meta_editor_cover_gallery">Galerie</string>
+    <string name="meta_editor_cover_remove">Retirer</string>
+    <string name="meta_editor_cover_undo">Annuler la modification</string>
+    <string name="meta_editor_section_info">Informations</string>
+    <string name="meta_editor_unavailable_multi">Indisponible pour une sélection</string>
+    <string name="meta_editor_field_title">Titre</string>
+    <string name="meta_editor_field_artist">Artiste</string>
+    <string name="meta_editor_field_album_artist">Artiste de l’album</string>
+    <string name="meta_editor_field_album">Album</string>
+    <string name="meta_editor_field_genre">Genre</string>
+    <string name="meta_editor_field_year">Année</string>
+    <string name="meta_editor_field_disc">N° de disque</string>
+    <string name="meta_editor_field_track">N° de piste</string>
+    <string name="meta_editor_field_composer">Compositeur</string>
+    <string name="meta_editor_field_comment">Commentaire</string>
+    <string name="meta_editor_reading_file">Lecture du fichier…</string>
+    <string name="meta_editor_multiple_values">Valeurs multiples</string>
+    <string name="meta_editor_section_file">Fichier</string>
+    <string name="meta_editor_field_filename">Nom du fichier</string>
+    <string name="meta_editor_filename_follows_title">Suit le titre (identique au début)</string>
+    <string name="meta_editor_filename_free">Nom libre</string>
+    <string name="meta_editor_section_folder">Dossier</string>
+    <string name="meta_editor_current_folder">Actuel : %1$s</string>
+    <string name="meta_editor_folder_keep">Ne pas déplacer</string>
+    <string name="meta_editor_folder_choose">Choisir</string>
+    <string name="meta_editor_folder_artist_album">Artiste / Album</string>
+    <string name="meta_editor_subfolders">Sous-dossiers (facultatif)</string>
+    <string name="meta_editor_destination">Destination : %1$s</string>
+    <string name="meta_editor_artist_album_hint">Chaque piste ira dans Music/&lt;artiste&gt;/&lt;album&gt;/ (selon ses valeurs après modification).</string>
+    <string name="meta_editor_move_restriction">Android n’autorise le déplacement que vers : %1$s</string>
+    <string name="meta_editor_discard_title">Abandonner les modifications ?</string>
+    <string name="meta_editor_discard_text">Les modifications non enregistrées seront perdues.</string>
+    <string name="meta_editor_discard_confirm">Abandonner</string>
+    <string name="meta_editor_discard_keep">Continuer la modification</string>
+
+    <!-- Déroulement de l'enregistrement -->
+    <string name="meta_edit_failed_title">Modification impossible</string>
+    <string name="meta_edit_progress_title">Modification en cours…</string>
+    <string name="meta_edit_progress_count">%1$d / %2$d</string>
+    <string name="meta_edit_saving">Enregistrement…</string>
+    <string name="meta_edit_done_title">Modification enregistrée</string>
+    <string name="meta_edit_done_with_problems_title">Modification terminée avec des problèmes</string>
+    <string name="meta_edit_done_count">%1$d piste(s) modifiée(s).</string>
+    <string name="meta_edit_deferred">En cours de lecture (ou sur le point de l’être) : la modification sera appliquée automatiquement dès que la piste aura fini de jouer :</string>
+    <string name="meta_edit_problems">Problèmes :</string>
+
+    <!-- ── Suppression de fichiers ─────────────────────────────────────── -->
+    <string name="delete_confirm_title">Confirmation de suppression</string>
+    <string name="delete_confirm_one">Supprimer cette piste ?</string>
+    <string name="delete_confirm_many">Supprimer %1$d pistes ?</string>
+    <string name="delete_confirm_text_one">Le fichier audio sera supprimé définitivement de ton téléphone. Cette action est irréversible.</string>
+    <string name="delete_confirm_text_many">Les fichiers audio seront supprimés définitivement de ton téléphone. Cette action est irréversible.</string>
+    <string name="delete_confirm_and_others">et %1$d autre(s)…</string>
+    <string name="delete_confirm_android_asks">Android te demandera une dernière autorisation.</string>
+    <string name="delete_failed_title">Suppression impossible</string>
+    <string name="delete_progress_title">Suppression…</string>
+    <string name="delete_done_with_problems_title">Suppression terminée avec des problèmes</string>
+    <string name="delete_done_count">%1$d piste(s) supprimée(s).</string>
+    <string name="delete_problems">Problèmes :</string>
+
+    <string name="song_menu_remove_from_queue">Retirer de la file d’attente</string>
+    <string name="song_menu_remove_from_search_history">Retirer de l’historique de recherche</string>
+</resources>

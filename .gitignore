@@ -1,0 +1,31 @@
+# Fichiers priv?s
+Mine/
+keystore.properties
+local.properties
+*.jks
+*.p12
+*.pfx
+*.keystore
+*.pem
+google-services.json
+.env
+
+# Build et IDE
+build/
+/captures
+.gradle/
+.kotlin/
+.idea/
+*.iml
+.cxx/
+.externalNativeBuild
+.DS_Store
+*.hprof
+*.log
+
+# Binaires (publi?s dans GitHub Releases, pas dans le d?p?t)
+*.apk
+*.aab
+
+# Fichiers de travail
+deps.txt

@@ -1,0 +1,413 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Textes complémentaires (allemand) : clés ajoutées pendant la migration du code.
+    À traduire comme les autres fichiers (voir les règles en tête de strings_common.xml). Ce fichier grossit
+    au fil des lots ; toute nouvelle clé y est ajoutée, jamais dans les 9 fichiers déjà envoyés en traduction.
+-->
+<resources>
+
+    <string name="sleep_timer_wheel_songs_label">Titel übrig</string>
+    <plurals name="sleep_timer_running_songs_label">
+        <item quantity="one">Titel übrig</item>
+        <item quantity="other">Titel übrig</item>
+    </plurals>
+    <string name="sort_tab_playlist">Playlist</string>
+    <string name="sort_order_descending">absteigend</string>
+    <string name="sort_order_ascending">aufsteigend</string>
+    <string name="time_yesterday">gestern</string>
+    <string name="cast_volume_cd">Lautstärke</string>
+    <string name="cast_editor_speakers">Lautsprecher</string>
+    <string name="share_error_invalid_connection">Ungültige Verbindung.</string>
+    <string name="share_error_connection_refused">Verbindung abgelehnt.</string>
+    <string name="share_error_token_invalid">Ungültiger Freigabecode.</string>
+    <string name="share_error_peer_cancelled">Das andere Handy hat das Teilen abgebrochen.</string>
+    <string name="share_error_secure_exchange_invalid">Ungültiger sicherer Austausch (falscher Code oder manipulierte Verbindung).</string>
+    <string name="share_error_not_a_token">Dieser Link ist kein Fostiva-Freigabecode.</string>
+    <string name="share_error_token_incomplete">Unvollständiger Freigabecode.</string>
+    <string name="share_error_token_other_version">Dieser Code stammt von einer anderen Version von Fostiva. Bitte aktualisiere die App.</string>
+    <string name="share_error_wifi_direct_unavailable">Wi-Fi Direct ist nicht verfügbar.</string>
+    <string name="share_error_wifi_direct_connect_failed">Verbindung über Wi-Fi Direct nicht möglich.</string>
+    <string name="share_error_wifi_direct_connect_refused">Die Wi-Fi-Direct-Verbindung wurde abgelehnt.</string>
+    <string name="share_error_wifi_direct_not_on_phone">Wi-Fi Direct ist auf diesem Handy nicht verfügbar.</string>
+    <string name="share_error_wifi_direct_cannot_start">Wi-Fi Direct konnte nicht gestartet werden.</string>
+    <string name="share_error_wifi_direct_group_failed">Die Wi-Fi-Direct-Gruppe konnte nicht erstellt werden.</string>
+    <string name="share_error_wifi_direct_group_named">Dieses Handy konnte die Wi-Fi-Direct-Gruppe nicht erstellen (%1$s).</string>
+    <string name="share_error_hotspot_named">Dieses Handy konnte den WLAN-Hotspot nicht erstellen (%1$s).</string>
+    <string name="share_error_hotspot_failed">Der WLAN-Hotspot konnte nicht erstellt werden.</string>
+    <string name="share_error_hotspot_no_credentials">Der WLAN-Hotspot hat seine Zugangsdaten nicht bereitgestellt.</string>
+    <string name="share_error_wifi_connect_failed">Die WLAN-Verbindung konnte nicht gestartet werden.</string>
+    <string name="share_error_link_timeout">Die %1$s-Verbindung braucht zu lange zum Starten.</string>
+    <string name="share_error_no_link">Es konnte keine WLAN-Verbindung erstellt werden.</string>
+    <string name="share_error_cannot_create_file">Die empfangene Datei konnte nicht erstellt werden.</string>
+    <string name="share_error_cannot_write_file">Die empfangene Datei konnte nicht geschrieben werden.</string>
+    <string name="share_error_no_track_to_share">Kein Titel zum Teilen (Dateien nicht gefunden).</string>
+    <string name="share_error_code_expired">Der Code ist abgelaufen. Starte das Teilen neu, um einen neuen zu erzeugen.</string>
+    <string name="share_error_peer_declined">%1$s hat das Teilen abgelehnt.</string>
+    <string name="share_error_you_declined">Du hast das Teilen abgelehnt.</string>
+    <string name="share_error_connection_impossible">Verbindung nicht möglich.</string>
+    <string name="share_error_unreachable">Das andere Handy war nicht erreichbar.</string>
+    <string name="share_error_not_enough_space">Nicht genug Speicherplatz, um diese Titel zu empfangen.</string>
+    <string name="share_error_exchange_interrupted">Austausch unterbrochen.</string>
+    <string name="share_cancelled_default">Teilen abgebrochen.</string>
+    <string name="share_cancelled_declined">Teilen abgelehnt.</string>
+    <string name="share_step_transfer">Übertragung</string>
+    <string name="share_step_acceptance">Annahme</string>
+    <string name="share_summary_verb_sent">gesendet</string>
+    <string name="share_summary_verb_received">empfangen</string>
+    <string name="share_summary_main">%1$d Titel %2$s — %3$s MB in %4$d s</string>
+    <string name="share_summary_skipped">%1$d bereits vorhanden</string>
+    <string name="share_summary_failed">%1$d fehlgeschlagen</string>
+    <string name="share_summary_features">%1$d Analysen importiert</string>
+    <string name="share_summary_playlist">Playlist „%1$s“ erstellt</string>
+    <string name="share_offer_added_to_library_dir">Die Titel werden zu deiner Mediathek hinzugefügt (Ordner %1$s). Deine Favoriten und Playlists bleiben unverändert.</string>
+    <string name="share_offer_decline">Ablehnen</string>
+    <string name="share_transport_auto">Auto</string>
+    <string name="share_prereq_allow">Erlauben</string>
+    <string name="share_prereq_turn_on">Einschalten</string>
+    <string name="share_manual_sender_steps">Auf dem anderen Handy: WLAN-Einstellungen → dieses Netzwerk, dann Fostiva durch Scannen des Codes öffnen.</string>
+    <string name="share_emitter_pair_title_done">Teilen</string>
+    <string name="share_emitter_scan_subtitle">mit der Kamera des anderen Handys</string>
+    <string name="share_picker_search">Suchen</string>
+    <string name="share_picker_letter_symbols"># (Ziffern und Symbole)</string>
+    <string name="share_hub_notice_empty">Kein Titel in dieser Auswahl.</string>
+    <string name="playlist_import_text_dir">„%1$s“ wird gleich von Fostiva gelesen. Handelt es sich um ein Paket, werden seine Titel nach %2$s kopiert.</string>
+    <string name="playlist_import_confirm">Importieren</string>
+    <string name="share_chooser_tracks">%1$d Titel teilen</string>
+    <string name="stat_period_today">heute</string>
+    <string name="stat_period_week">in den letzten 7 Tagen</string>
+    <string name="stat_period_month">in den letzten 30 Tagen</string>
+    <string name="stat_period_year">in den letzten 12 Monaten</string>
+    <string name="stat_period_lifetime">seit du Fostiva nutzt</string>
+    <string name="stat_coverage_title_since">Seit du Fostiva nutzt</string>
+    <string name="stat_coverage_title_year">Dein Musikjahr</string>
+    <string name="stat_coverage_first_day">Dein erster Tag mit Musik</string>
+    <string name="stat_coverage_body">%1$s. Verlässlichkeit: %2$s.</string>
+    <string name="stat_confidence_emerging">Im Entstehen</string>
+    <string name="stat_confidence_preliminary">Vorläufig</string>
+    <string name="stat_confidence_reliable">Verlässlich</string>
+    <string name="stat_confidence_solid">Solide</string>
+    <string name="stat_confidence_annual">Jährlich</string>
+    <string name="stat_top_artist_first">Dein meistgespielter Interpret</string>
+    <string name="stat_top_artist_ranked">Dein Interpret Nr. %1$d</string>
+    <string name="stat_top_artist_share">Interpret Nr. %1$d %2$s: %3$s</string>
+    <string name="stat_top_song_first">Dein am häufigsten wiederholter Titel</string>
+    <string name="stat_top_song_ranked">Dein Titel Nr. %1$d</string>
+    <string name="stat_top_song_share">Titel Nr. %1$d %2$s: %3$s</string>
+    <string name="stat_top_song_minutes_body">Der Titel, mit dem du die meiste Zeit verbracht hast %1$s — %2$s.</string>
+    <string name="stat_title_dash_value">%1$s — %2$s</string>
+    <string name="stat_top_genre_first">Dein meistgespieltes Genre</string>
+    <string name="stat_top_genre_ranked">Dein Genre Nr. %1$d</string>
+    <string name="stat_top_genre_share">Genre Nr. %1$d %2$s: %3$s</string>
+    <string name="stat_habits_title">%1$d %% der Titel zu Ende gehört</string>
+    <string name="stat_habits_body_completer">Du hörst tendenziell bis zum Schluss.</string>
+    <string name="stat_habits_body_explorer">Du entdeckst viel: %1$d %% deiner Titel werden übersprungen.</string>
+    <string name="stat_habits_share">%1$d %% der Titel bis zum Ende gespielt %2$s</string>
+    <string name="stat_hour_title">Deine Lieblingsstunde: %1$s</string>
+    <string name="stat_hour_label">%1$d:00 Uhr</string>
+    <string name="stat_hour_body">Zu dieser Tageszeit hörst du am meisten Musik %1$s.</string>
+    <string name="stat_hour_share">Immer gegen %1$s am Hören</string>
+    <string name="stat_most_replayed_share">Dein Obsession-Titel: %1$s</string>
+    <string name="stat_longest_session_body">Keine Pause länger als 20 Minuten — nicht unbedingt 100 %% der Musik am Stück gehört.</string>
+    <string name="stat_longest_session_share">Meine längste Session: %1$s</string>
+    <string name="stat_discovery_share">Entdeckung des Moments: %1$s</string>
+    <string name="stat_comeback_share">Zurück zu %1$s</string>
+    <string name="stat_dormant_title">%1$d %% deiner Mediathek</string>
+    <string name="stat_dormant_share">%1$d %% meiner Mediathek wurden noch nie gespielt</string>
+    <string name="stat_contrast_body">In deiner Mediathek: %1$s (%2$d %%). In deinem Hörverhalten: %3$s (%4$d %%).</string>
+    <string name="stat_contrast_artist_label">Präsentester Interpret vs. meistgespielter</string>
+    <string name="stat_contrast_genre_label">Dominantes Genre vs. meistgespieltes Genre</string>
+    <string name="stat_favorites_title">%1$d/%2$d Favoriten</string>
+    <string name="stat_favorites_body">%1$s gespielt.</string>
+    <string name="stat_favorites_share">%1$d meiner Favoriten %2$s gespielt</string>
+    <string name="stat_chart_ring_completed">bis zum Ende gehört</string>
+    <string name="stat_chart_ring_favorites">Favoriten gespielt</string>
+    <string name="stat_chart_ring_never">nie gespielt</string>
+    <string name="stat_chart_dual_library">In deiner Mediathek</string>
+    <string name="stat_chart_dual_listened">In deinem Hörverhalten</string>
+    <string name="stats_tab_story">Story</string>
+    <string name="stats_tab_dashboard">Übersicht</string>
+    <string name="stats_share_chooser">Deine Statistik teilen</string>
+    <plurals name="stat_coverage_active_days">
+        <item quantity="one">%1$d aktiver Hörtag</item>
+        <item quantity="other">%1$d aktive Hörtage</item>
+    </plurals>
+    <plurals name="stat_total_body">
+        <item quantity="one">Musik %2$s, bei %1$d Wiedergabe.</item>
+        <item quantity="other">Musik %2$s, bei %1$d Wiedergaben.</item>
+    </plurals>
+    <plurals name="stat_top_artist_body">
+        <item quantity="one">%2$s %3$s — %1$d Wiedergabe.</item>
+        <item quantity="other">%2$s %3$s — %1$d Wiedergaben.</item>
+    </plurals>
+    <plurals name="stat_top_song_body">
+        <item quantity="one">%2$s %3$s — %1$d Wiedergabe.</item>
+        <item quantity="other">%2$s %3$s — %1$d Wiedergaben.</item>
+    </plurals>
+    <plurals name="stat_top_genre_body">
+        <item quantity="one">%2$s %3$s — %1$d Wiedergabe.</item>
+        <item quantity="other">%2$s %3$s — %1$d Wiedergaben.</item>
+    </plurals>
+    <plurals name="stat_diversity_title">
+        <item quantity="one">%1$d verschiedener Interpret</item>
+        <item quantity="other">%1$d verschiedene Interpreten</item>
+    </plurals>
+    <plurals name="stat_diversity_body">
+        <item quantity="one">%1$d verschiedener Titel gehört %2$s.</item>
+        <item quantity="other">%1$d verschiedene Titel gehört %2$s.</item>
+    </plurals>
+    <plurals name="stat_diversity_share">
+        <item quantity="one">%1$d Interpret entdeckt %2$s</item>
+        <item quantity="other">%1$d Interpreten entdeckt %2$s</item>
+    </plurals>
+    <plurals name="stat_most_replayed_body">
+        <item quantity="one">Der Titel, den du seit Anfang am häufigsten wiederholt hast — %1$d sofortige Wiederholung.</item>
+        <item quantity="other">Der Titel, den du seit Anfang am häufigsten wiederholt hast — %1$d sofortige Wiederholungen.</item>
+    </plurals>
+    <plurals name="stat_discovery_body">
+        <item quantity="one">Du hattest diesen Titel seit %1$d Tag… und hörst ihn erst jetzt zum ersten Mal.</item>
+        <item quantity="other">Du hattest diesen Titel seit %1$d Tagen… und hörst ihn erst jetzt zum ersten Mal.</item>
+    </plurals>
+    <plurals name="stat_comeback_body">
+        <item quantity="one">Du hattest ihn seit %1$d Tag nicht gehört… und bist zurückgekehrt.</item>
+        <item quantity="other">Du hattest ihn seit %1$d Tagen nicht gehört… und bist zurückgekehrt.</item>
+    </plurals>
+    <plurals name="stat_dormant_body">
+        <item quantity="one">%1$d Titel wurde seit du Fostiva nutzt noch nie gespielt.</item>
+        <item quantity="other">%1$d Titel wurden seit du Fostiva nutzt noch nie gespielt.</item>
+    </plurals>
+    <string name="widget_no_playback">Keine Wiedergabe</string>
+    <string name="auto_root_recent_subtitle">Zuletzt gespielte 30 Titel</string>
+    <string name="auto_root_playlists_subtitle">Deine Playlists</string>
+    <string name="auto_root_artists_subtitle">Nach Interpret durchsuchen</string>
+    <string name="auto_root_albums_subtitle">Nach Album durchsuchen</string>
+    <string name="dj_progress_preparing">DJ wird vorbereitet</string>
+    <string name="dj_progress_finalizing">Analyse abgeschlossen, wird fertiggestellt</string>
+    <string name="dj_progress_running">DJ: Analyse läuft (%1$d/%2$d Titel)</string>
+    <string name="notification_channel_playback_name">Fostiva-Wiedergabe</string>
+    <string name="notification_channel_playback_desc">Fostiva-Steuerung der Audiowiedergabe</string>
+    <string name="notification_channel_shuffle_name">Smart-Zufallswiedergabe</string>
+    <string name="notification_channel_shuffle_desc">Benachrichtigungen der Fostiva-Smart-Zufallswiedergabe</string>
+    <string name="eq_preset_flat">Neutral</string>
+    <string name="eq_preset_bass_boost">Bassverstärkung</string>
+    <string name="eq_preset_treble">Höhen</string>
+    <string name="eq_preset_vocal">Gesang</string>
+    <string name="eq_preset_classical">Klassik</string>
+    <string name="eq_preset_custom">Benutzerdefiniert</string>
+    <string name="cast_err_no_ip">„%1$s“ hat keine IP-Adresse.
+Aktualisiere die Liste.</string>
+    <string name="cast_err_coordinator_no_ip">Der Koordinator „%1$s“ hat keine IP-Adresse.</string>
+    <string name="cast_err_no_target">Kein gültiges Ziel</string>
+    <string name="cast_err_no_phone_ip">Die WLAN-IP-Adresse des Handys wurde nicht gefunden</string>
+    <string name="cast_err_speaker_failed">„%1$s“: %2$s</string>
+    <string name="cast_err_speaker_unreachable">„%1$s“ antwortet nicht mehr.
+Die Wiedergabe läuft auf dem Handy weiter.</string>
+    <string name="cast_err_speaker_taken">„%1$s“ wird von jemand anderem verwendet (%2$s).
+Die Wiedergabe läuft auf dem Handy weiter.</string>
+    <string name="cast_err_speaker_stopped">„%1$s“ wurde von jemand anderem gestoppt.
+Die Wiedergabe läuft auf dem Handy weiter.</string>
+    <string name="cast_err_not_started">„%1$s“ hat die Wiedergabe nicht gestartet.
+Prüfe, ob sich der Lautsprecher nicht im TV-/Line-in-Modus befindet.</string>
+    <string name="cast_err_not_playing">„%1$s“ spielt den Stream nicht ab (Status %2$s).
+%3$s</string>
+    <string name="cast_err_never_contacted">Der Lautsprecher hat das Handy NIE kontaktiert (keine Anfrage erhalten): Firewall, WLAN-Isolierung oder Gastnetzwerk oder falsch gemeldete IP (%1$s).</string>
+    <string name="cast_err_contacted_not_playing">Der Lautsprecher hat das Handy kontaktiert (%1$d Anfrage(n)), spielt den Stream aber nicht ab (Status %2$s): Format oder Header abgelehnt?</string>
+    <string name="cast_err_linein_switch">„%1$s“ konnte nicht auf den Line-in von „%2$s“ umschalten.
+Prüfe, ob der Port online ist und sein Line-in in der Sonos-App verfügbar ist.</string>
+    <string name="cast_err_linein_not_started">„%1$s“ hat den Line-in nicht gestartet.</string>
+    <string name="cast_err_linein_silent">Der Line-in von „%1$s“ spielt nicht (Status %2$s).
+Prüfe das Kabel und die am Port angeschlossene Quelle.</string>
+    <string name="cast_err_linein_failed">Line-in: %1$s</string>
+    <string name="cast_err_linein_no_reply">„%1$s“ antwortet nicht mehr.</string>
+    <string name="cast_err_linein_taken">„%1$s“ wird von jemand anderem verwendet (%2$s).
+Der Line-in wird nicht mehr abgespielt.</string>
+    <string name="cast_foreign_none">keine Quelle mehr</string>
+    <string name="cast_foreign_other_group">mit einer anderen Gruppe verbunden</string>
+    <string name="cast_foreign_queue">Sonos-Warteschlange</string>
+    <string name="cast_foreign_line_in">Line-in</string>
+    <string name="cast_foreign_tv">TV</string>
+    <string name="cast_foreign_spotify">Spotify</string>
+    <string name="cast_foreign_streaming">Streamingdienst / Radio</string>
+    <string name="cast_foreign_other">eine andere Quelle</string>
+    <string name="cast_upnp_error">UPnP-Fehler %1$d (HTTP %2$d): %3$s</string>
+    <string name="cast_upnp_401">unbekannte Aktion</string>
+    <string name="cast_upnp_402">ungültige Argumente</string>
+    <string name="cast_upnp_501">die Aktion ist auf dem Lautsprecher fehlgeschlagen</string>
+    <string name="cast_upnp_701">Übergang im aktuellen Zustand nicht möglich (z. B. Lautsprecher ist Gruppenmitglied oder Quelle gesperrt)</string>
+    <string name="cast_upnp_702">kein Inhalt</string>
+    <string name="cast_upnp_703">Wiedergabefehler</string>
+    <string name="cast_upnp_704">Format nicht unterstützt</string>
+    <string name="cast_upnp_705">Transport gesperrt</string>
+    <string name="cast_upnp_710">Suchmodus nicht unterstützt</string>
+    <string name="cast_upnp_711">ungültiges Suchziel</string>
+    <string name="cast_upnp_712">Wiedergabemodus nicht unterstützt</string>
+    <string name="cast_upnp_714">MIME-Typ vom Lautsprecher abgelehnt</string>
+    <string name="cast_upnp_715">Inhalt belegt</string>
+    <string name="cast_upnp_716">Ressource nicht gefunden (der Lautsprecher konnte die URL nicht abrufen)</string>
+    <string name="cast_upnp_718">ungültige InstanceID</string>
+    <string name="cast_upnp_0">UPnP-Code fehlt in der Antwort</string>
+    <string name="cast_upnp_other">UPnP-Code hier nicht aufgeführt</string>
+    <string name="cast_net_timeout">Zeitüberschreitung (der Lautsprecher antwortet nicht)</string>
+    <string name="cast_net_refused">Verbindung abgelehnt (Lautsprecher aus, IP geändert oder anderes Netzwerk)</string>
+    <string name="cast_net_unknown_host">Adresse des Lautsprechers nicht gefunden</string>
+    <string name="cast_vm_volume_error">Lautstärke: %1$s</string>
+    <string name="cast_vm_group_volume_error">Gruppenlautstärke: „%1$s“ antwortet nicht.</string>
+    <string name="cast_vm_unknown_error">Unbekannter Fehler</string>
+    <string name="cast_vm_failure">%1$s: Fehler bei %2$s. Prüfe, ob er eingeschaltet ist.</string>
+    <string name="cast_vm_one_speaker">einen Lautsprecher</string>
+    <string name="cast_vm_group_pending">Die Gruppe wurde angefordert, erscheint aber noch nicht: Tippe auf Aktualisieren.</string>
+    <string name="cast_vm_not_a_port">„%1$s“ ist kein Port.</string>
+    <string name="cast_vm_busy_creating">Gruppe wird erstellt…</string>
+    <string name="cast_vm_busy_updating">Gruppe wird aktualisiert…</string>
+    <string name="cast_vm_busy_dissolving">Gruppe wird aufgelöst…</string>
+    <string name="cast_vm_busy_line_in">Line-in wird vorbereitet…</string>
+    <string name="cast_vm_what_create">Gruppe erstellen</string>
+    <string name="cast_vm_what_update">Gruppe aktualisieren</string>
+    <string name="cast_vm_what_dissolve">Gruppe auflösen</string>
+    <string name="cast_vm_what_line_in">Line-in</string>
+    <string name="cast_group_select_two">Wähle mindestens 2 Lautsprecher aus.</string>
+    <string name="cast_group_port_no_reply">Der Port „%1$s“ antwortet nicht: Der Line-in kann nicht vorbereitet werden.</string>
+    <string name="cast_wifi_connect_hint">Verbinde dich mit dem WLAN deiner Sonos-Lautsprecher</string>
+    <string name="delete_blocker_android11">Zum Löschen von Audiodateien ist Android 11 oder neuer nötig. Du kannst diese Dateien über den Dateimanager deines Handys löschen.</string>
+    <string name="delete_event_cancelled">Löschen abgebrochen</string>
+    <string name="delete_event_one">Titel gelöscht</string>
+    <string name="delete_failure_still_exists">„%1$s“: Die Datei existiert noch</string>
+    <string name="delete_failure_refused">„%1$s“: Löschen vom System abgelehnt</string>
+    <string name="delete_failure_unexpected">Unerwarteter Fehler: %1$s</string>
+    <string name="meta_fail_no_valid_track">Kein gültiger Titel.</string>
+    <string name="meta_fail_permission_denied">Berechtigung verweigert: Es wurde keine Datei geändert.</string>
+    <string name="meta_fail_format">Das Format „%1$s“ kann nicht bearbeitet werden</string>
+    <string name="meta_fail_artwork_missing">Coverbild nicht gefunden</string>
+    <string name="meta_fail_space">nicht genug freier Speicher für die Arbeitskopie</string>
+    <string name="meta_fail_verify">Überprüfung nach dem Schreiben fehlgeschlagen: Einige Felder wurden nicht gespeichert</string>
+    <string name="meta_fail_interrupted_restored">Schreibvorgang unterbrochen — die Originaldatei wurde wiederhergestellt</string>
+    <string name="meta_fail_interrupted_not_restored">Schreibvorgang unterbrochen UND Wiederherstellung nicht möglich</string>
+    <string name="meta_fail_tags_but">Tags gespeichert, aber %1$s</string>
+    <string name="meta_fail_move_refused">Android hat die Änderung abgelehnt</string>
+    <string name="meta_fail_path_unreadable">neuer Pfad nach der Änderung nicht lesbar</string>
+    <string name="meta_fail_folder_refused">Ordner von Android abgelehnt — erlaubte Ordner: %1$s</string>
+    <string name="meta_fail_access_denied">Zugriff verweigert</string>
+    <string name="meta_fail_moved_db">Datei verschoben, aber die Mediathek wurde nicht aktualisiert</string>
+    <string name="meta_fail_not_in_library">in der Mediathek nicht gefunden</string>
+    <string name="meta_failure_item">„%1$s“: %2$s</string>
+    <string name="meta_event_saved">Metadaten gespeichert</string>
+    <string name="meta_event_applied">Änderung angewendet: „%1$s“</string>
+    <string name="meta_event_deferred_failed">Verzögerte Änderung für „%1$s“ fehlgeschlagen: %2$s</string>
+    <string name="meta_blocker_android11">Dein Handy unterstützt diese Funktion nicht: Zum Bearbeiten von Metadaten ist Android 11 oder neuer nötig (aktuelle Version: Android %1$s).</string>
+    <string name="meta_blocker_missing">Diese Datei wurde auf dem Handy nicht gefunden.</string>
+    <string name="meta_blocker_formats">Die Metadaten von %1$s-Dateien können nicht bearbeitet werden. Bearbeitbare Formate: %2$s.</string>
+    <string name="meta_note_format_ignored">%1$d Datei(en) ignoriert — Format nicht bearbeitbar (%2$s)</string>
+    <string name="meta_note_missing_ignored">%1$d Datei(en) nicht gefunden, ignoriert</string>
+    <plurals name="delete_event_many">
+        <item quantity="one">%1$d Titel gelöscht</item>
+        <item quantity="other">%1$d Titel gelöscht</item>
+    </plurals>
+    <plurals name="meta_event_many">
+        <item quantity="one">%1$d Titel bearbeitet</item>
+        <item quantity="other">%1$d Titel bearbeitet</item>
+    </plurals>
+    <string name="port_err_not_a_pack">Dieses Archiv ist kein Fostiva-Playlist-Paket.</string>
+    <string name="port_err_pack_newer">Dieses Paket wurde mit einer neueren Version von Fostiva erstellt. Bitte aktualisiere die App.</string>
+    <string name="port_err_no_space">Nicht genug Platz: etwa %1$s MB nötig, %2$s MB übrig.</string>
+    <string name="port_err_nothing_readable">Kein Titel dieser Playlist konnte gelesen werden.</string>
+    <string name="port_err_nothing_exportable">Diese Playlist enthält keinen exportierbaren Titel.</string>
+    <string name="port_err_no_recognized">Diese Datei enthält keinen erkannten Titel.</string>
+    <string name="port_err_no_audio_in_folder">Keine Audiodatei in diesem Ordner.</string>
+    <string name="port_err_cannot_open">Die ausgewählte Datei konnte nicht geöffnet werden.</string>
+    <string name="port_err_too_big">Diese Datei ist zu groß, um eine Playlist zu sein.</string>
+    <string name="port_err_manifest_unreadable">Das Manifest dieses Pakets ist nicht lesbar.</string>
+    <string name="port_err_manifest_empty">Das Manifest dieses Pakets enthält keinen Titel.</string>
+    <string name="port_err_too_many">Dieses Paket enthält zu viele Titel.</string>
+    <string name="port_err_cannot_write_target">Am gewählten Speicherort konnte nicht geschrieben werden.</string>
+    <string name="port_err_cache_space">Nicht genug Platz, um das Paket vorzubereiten (%1$s MB). Nutze stattdessen „Speichern“.</string>
+    <string name="port_progress_reading_playlist">Playlist wird gelesen</string>
+    <string name="port_progress_searching_device">Titel werden auf diesem Gerät gesucht</string>
+    <string name="port_progress_reading_pack">Paket wird gelesen</string>
+    <string name="port_progress_checking_present">Bereits vorhandene Titel werden gesucht</string>
+    <string name="port_progress_copying">Titel werden kopiert</string>
+    <string name="port_progress_exploring">Ordner wird durchsucht</string>
+    <string name="port_progress_recognizing">Dateien werden erkannt</string>
+    <string name="port_progress_exploring_count">Ordner wird durchsucht (%1$d Audiodatei(en))</string>
+    <string name="port_progress_hashing">Prüfsummen werden berechnet</string>
+    <string name="port_progress_adding">Titel werden hinzugefügt</string>
+    <string name="port_progress_finalizing">Wird fertiggestellt</string>
+    <string name="port_progress_preparing">Wird vorbereitet…</string>
+    <string name="port_existing_ask_title">Diese Playlist gibt es schon</string>
+    <string name="port_existing_ask_message">Du hast bereits eine Playlist namens „%1$s“. Titel — deine: %2$d · importiert: %3$d · neu: %4$d. Was möchtest du tun?</string>
+    <string name="port_existing_ask_add">Neue Titel hinzufügen</string>
+    <string name="port_existing_ask_replace">Inhalt ersetzen</string>
+    <string name="port_import_update_add_done">„%1$s“ aktualisiert — hinzugefügt: %2$d · schon vorhanden: %3$d · in der Datei: %4$d.</string>
+    <string name="port_import_update_replace_done">„%1$s“ ersetzt — jetzt: %2$d · hinzugefügt: %3$d · entfernt: %4$d.</string>
+    <string name="port_favorites_ask_title">Zu deinen Favoriten hinzufügen?</string>
+    <string name="port_favorites_ask_message">Die Playlist „%1$s“ sieht aus wie deine Favoriten. Ihre Titel zu deinen Favoriten hinzufügen, statt eine neue Playlist zu erstellen?</string>
+    <string name="port_favorites_ask_add">Zu Favoriten hinzufügen</string>
+    <string name="port_favorites_ask_create">Neue Playlist erstellen</string>
+    <string name="port_import_favorites_done">Favoriten aktualisiert — neu: %1$d · schon vorhanden: %2$d · in der Datei: %3$d.</string>
+    <string name="port_fail_item">%1$s — %2$s</string>
+    <string name="port_fail_copy_android10">Kopieren ist vor Android 10 nicht möglich</string>
+    <string name="port_fail_not_in_library">kopiert, aber in der Mediathek nicht gefunden (starte einen Scan)</string>
+    <string name="port_fail_not_in_archive">fehlt im Archiv</string>
+    <string name="port_fail_cannot_create">Datei kann nicht erstellt werden</string>
+    <string name="port_fail_corrupt">beschädigte Datei (andere Prüfsumme)</string>
+    <string name="port_missing_not_in_library">%1$s — nicht in der Fostiva-Mediathek</string>
+    <string name="port_title_export">„%1$s“ exportieren</string>
+    <string name="port_title_preparing">„%1$s“ wird vorbereitet</string>
+    <string name="port_title_import">Playlist importieren</string>
+    <string name="port_title_folder">Playlist aus einem Ordner</string>
+    <string name="port_export_done_title">Export abgeschlossen</string>
+    <string name="port_what_pack">Paket</string>
+    <string name="port_what_list">%1$s-Liste</string>
+    <string name="port_verb_saved">gespeichert</string>
+    <string name="port_verb_ready">bereit</string>
+    <string name="port_share_impossible_title">Teilen nicht möglich</string>
+    <string name="port_share_impossible">Keine App kann diese Datei empfangen: %1$s</string>
+    <string name="port_failed_generic">Fehlgeschlagen: %1$s</string>
+    <string name="port_hint_list">Keiner dieser Titel befindet sich auf diesem Gerät. Bitte die Person, die dir die Playlist geschickt hat, um ein Komplettpaket (.zip).</string>
+    <string name="port_hint_folder">Keine Datei dieses Ordners ist in der Fostiva-Mediathek. Prüfe, ob der Ordner in den Einstellungen nicht ausgeschlossen ist, und starte dann erneut einen Scan.</string>
+    <string name="port_hint_pack">Kein Titel dieses Pakets konnte hinzugefügt werden.</string>
+    <string name="port_import_none">Keine Playlist erstellt. %1$s</string>
+    <string name="port_import_main_pack">„%1$s“: %2$d von %3$d Titel(n) in der Playlist (%4$d kopiert, %5$d bereits auf dem Gerät).</string>
+    <string name="port_import_main_other">„%1$s“: %2$d von %3$d Titel(n) in der Playlist.</string>
+    <string name="port_import_missing_list">
+
+%1$d Titel befinden sich nicht auf diesem Gerät und konnten nicht hinzugefügt werden. Um sie zu erhalten, bitte die Person, die dir die Playlist geschickt hat, um ein Komplettpaket (.zip).</string>
+    <string name="port_import_missing_other">
+
+%1$d Datei(en) sind nicht in der Fostiva-Mediathek und wurden nicht hinzugefügt.</string>
+    <string name="dj_ready_almost">DJ fast bereit: genug Titel analysiert, der Index wird fertiggestellt (%1$d/%2$d) — in der Zwischenzeit Zufallswiedergabe</string>
+    <string name="dj_unavailable">DJ vorerst nicht verfügbar: %1$d/%2$d Titel analysiert (%3$d %%). Er schaltet sich ein, sobald %4$d Titel analysiert sind (70 %% der Mediathek oder 4.000 Titel) — in der Zwischenzeit Zufallswiedergabe</string>
+    <plurals name="port_export_message_pack">
+        <item quantity="one">%2$s %3$s: %1$d Titel — %4$s MB.</item>
+        <item quantity="other">%2$s %3$s: %1$d Titel — %4$s MB.</item>
+    </plurals>
+    <plurals name="port_export_message_list">
+        <item quantity="one">%2$s %3$s: %1$d Titel.</item>
+        <item quantity="other">%2$s %3$s: %1$d Titel.</item>
+    </plurals>
+    <plurals name="port_export_unreadable">
+        <item quantity="one">%1$d nicht lesbarer Titel wurde nicht aufgenommen.</item>
+        <item quantity="other">%1$d nicht lesbare Titel wurden nicht aufgenommen.</item>
+    </plurals>
+    <plurals name="port_more_lines">
+        <item quantity="one">… und %1$d weitere</item>
+        <item quantity="other">… und %1$d weitere</item>
+    </plurals>
+    <string name="stat_total_share">%1$s Musik %2$s</string>
+    <string name="cast_volume_group_label">Gruppe</string>
+
+    <string name="auto_root_library">Bibliothek</string>
+    <string name="auto_root_library_subtitle">Genres, zuletzt gehört und alle Titel</string>
+    <string name="auto_library_genres">Genres</string>
+    <string name="auto_library_genres_subtitle">Nach Genre durchsuchen</string>
+    <string name="auto_library_tracks">Alle Titel</string>
+    <string name="auto_library_tracks_subtitle">Alles auf deinem Telefon</string>
+    <string name="auto_play_all">Alle abspielen</string>
+    <string name="auto_unknown_album">Unbekanntes Album</string>
+    <string name="auto_action_mode_linear">Modus: der Reihe nach</string>
+    <string name="auto_action_mode_dj">Modus: KI-DJ</string>
+    <string name="auto_action_mode_shuffle">Modus: Zufall</string>
+    <string name="auto_action_repeat_off">Wiederholen: aus</string>
+    <string name="auto_action_repeat_all">Wiederholen: alle</string>
+    <string name="auto_action_repeat_one">Wiederholen: einmal</string>
+    <string name="auto_action_favorite_add">Zu Favoriten hinzufügen</string>
+    <string name="auto_action_favorite_remove">Aus Favoriten entfernen</string>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Notifications, widget, Android Auto, messages brefs du DJ IA (chinois simplifié). Règles : voir strings_common.xml. -->
+<resources>
+
+    <!-- ── Canaux de notification ──────────────────────────────────────── -->
+    <string name="notification_channel_analysis_name">音乐库分析</string>
+    <string name="notification_channel_analysis_desc">发现和分析你的歌曲的进度。</string>
+    <string name="notification_channel_dj_ai_name">DJ</string>
+    <string name="notification_channel_dj_ai_desc">DJ 的可用状态。</string>
+
+    <!-- ── Notification de lecture et annonces DJ IA ───────────────────── -->
+    <string name="notification_playback_idle_title" translatable="false">Fostiva</string>
+    <string name="notification_playback_idle_text">准备播放</string>
+    <string name="notification_dj_title">Fostiva - DJ</string>
+    <string name="notification_dj_ready_title">DJ 已就绪</string>
+    <string name="notification_dj_ready_text">点按“随机播放”即可开启：它会自动接管。</string>
+    <string name="notification_shuffle_ready_title">智能随机播放已可用 ✨</string>
+    <string name="notification_shuffle_ready_text">DJ 分析已就绪。请在播放器中开启智能随机播放。</string>
+
+    <!-- ── Messages brefs du DJ IA ─────────────────────────────────────── -->
+    <string name="toast_dj_ready">DJ 已就绪 — 正在过渡</string>
+    <string name="toast_dj_activated">DJ 已开启</string>
+
+    <!-- ── Widget écran d'accueil ──────────────────────────────────────── -->
+    <string name="widget_label">Fostiva — 播放器</string>
+    <string name="widget_no_track">点按以打开 Fostiva</string>
+    <string name="widget_preview_title">歌曲标题</string>
+    <string name="widget_preview_subtitle">艺术家 • 专辑</string>
+
+    <!-- ── Descriptions d'accessibilité du widget ──────────────────────── -->
+    <string name="cd_artwork">专辑封面</string>
+    <string name="cd_play">播放</string>
+    <string name="cd_pause">暂停</string>
+    <string name="cd_skip_next">下一首</string>
+    <string name="cd_skip_previous">上一首</string>
+
+    <!-- ── Android Auto ────────────────────────────────────────────────── -->
+    <string name="auto_root_recent">最近</string>
+    <string name="auto_root_playlists">播放列表</string>
+    <string name="auto_root_artists">艺术家</string>
+    <string name="auto_root_albums">专辑</string>
+
+    <string name="notification_channel_fmix_name">F-Mix 信息</string>
+    <string name="notification_fmix_paused_title">F-Mix 已暂停</string>
+</resources>

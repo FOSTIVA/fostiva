@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Reprise de la lecture (Préférences) et réglages de la page Audio. Langue : values-el.
+    Règles des traducteurs : voir strings_common.xml (marqueurs %1$s conservés, apostrophe = ’ ou \', « & » = &amp;).
+-->
+<resources>
+
+    <string name="settings_page_playback_memory">Συνέχιση αναπαραγωγής</string>
+    <string name="settings_memory_summary">Λειτουργία: %1$s · Τελευταίο κομμάτι: %2$s</string>
+    <string name="settings_memory_on">Ενεργό</string>
+    <string name="settings_memory_off">Ανενεργό</string>
+    <string name="settings_memory_section_mode">Λειτουργία ακρόασης</string>
+    <string name="settings_memory_mode_title">Να θυμάμαι τη λειτουργία ακρόασης</string>
+    <string name="settings_memory_mode_desc">Η λειτουργία Σειριακή, Τυχαία ή DJ επανέρχεται όταν ανοίξεις ξανά το Fostiva. Η επανάληψη δεν αποθηκεύεται ποτέ.</string>
+    <string name="settings_memory_section_song">Τελευταίο κομμάτι</string>
+    <string name="settings_memory_song_title">Να θυμάμαι το τελευταίο κομμάτι</string>
+    <string name="settings_memory_song_desc">Πάτησε ▶ στο widget ή στη σελίδα αναπαραγωγής για να συνεχίσεις το τελευταίο κομμάτι ακριβώς από εκεί που σταμάτησες.</string>
+    <string name="settings_memory_play_rule">Αν δεν υπάρχει τίποτα αποθηκευμένο (ή η επιλογή είναι ανενεργή), το ▶ παίζει ένα τυχαίο αγαπημένο ή, αλλιώς, ένα τυχαίο κομμάτι της βιβλιοθήκης σου. Το αποθηκευμένο κομμάτι επηρεάζει το DJ μόνο όταν πατήσεις ▶, ώστε να μπορείς πάντα να αλλάξεις διάθεση.</string>
+    <string name="settings_appearance_audio_page">Σελίδα Ήχος</string>
+    <string name="settings_appearance_genres_collapse">Αυτόματο μάζεμα ειδών</string>
+    <string name="settings_appearance_genres_collapse_desc">Μένει ανοιχτό μόνο ένα είδος τη φορά και όλα κλείνουν όταν φύγεις από την καρτέλα Είδη.</string>
+    <string name="settings_appearance_remember_sorts">Να θυμάμαι την ταξινόμηση</string>
+    <string name="settings_appearance_remember_sorts_desc">Κρατά την ταξινόμηση κάθε καρτέλας Ήχου την επόμενη φορά που θα ανοίξεις το Fostiva. Όταν είναι ανενεργό, κάθε καρτέλα ξεκινά από Α → Ω.</string>
+    <string name="settings_transitions_fmix_fallback">Η επιλογή σου F-Mix διατηρείται. Μέχρι να λειτουργήσει ξανά, χρησιμοποιείται το κλασικό σβήσιμο.</string>
+
+</resources>

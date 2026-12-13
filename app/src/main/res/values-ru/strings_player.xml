@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Lecteur (russe) : page Lecture, mini-lecteur, file, minuteur d'arrêt, Notube. Règles : voir strings_common.xml. -->
+<resources>
+
+    <!-- ── Commandes de lecture ────────────────────────────────────────── -->
+    <string name="player_queue">Очередь</string>
+    <string name="player_previous">Предыдущий</string>
+    <string name="player_next">Следующий</string>
+    <string name="player_play">Играть</string>
+    <string name="player_pause">Пауза</string>
+    <string name="player_rewind_10">Назад на 10 секунд</string>
+    <string name="player_forward_10">Вперёд на 10 секунд</string>
+    <string name="player_song_actions">Действия с текущим треком</string>
+    <string name="player_favorite_add">Добавить в избранное</string>
+    <string name="player_favorite_remove">Убрать из избранного</string>
+    <string name="player_shuffle_off">Перемешивание выключено</string>
+    <string name="player_shuffle_on">Перемешивание включено</string>
+    <string name="player_ai_dj_on">Диджей включён</string>
+    <string name="player_ai_dj_analyzing">Диджей анализирует…</string>
+    <string name="player_repeat_off">Повтор выключен</string>
+    <string name="player_repeat_all">Повторять всё</string>
+    <string name="player_repeat_one">Повторить один раз</string>
+    <string name="player_live_badge">LIVE</string>
+    <string name="player_external_input">Внешний вход</string>
+
+    <!-- ── Barre du haut ───────────────────────────────────────────────── -->
+    <string name="player_topbar_download">Скачать песни (откроется внешний сайт)</string>
+    <string name="player_topbar_share">Поделиться музыкой с другим телефоном</string>
+    <string name="player_topbar_stats">Статистика</string>
+    <string name="player_topbar_speakers">Колонки</string>
+    <string name="player_topbar_browser_error">Не удалось открыть браузер.</string>
+
+    <!-- ── Avertissement avant le téléchargement (site tiers) ──────────── -->
+    <string name="notube_title">Скачать песни</string>
+    <string name="notube_text_leaving">Ты покидаешь Fostiva: скачивание идёт через сторонний сайт (Notube), не связанный с приложением.</string>
+    <string name="notube_text_ads">Этот сайт иногда открывает рекламные страницы. Игнорируй их: просто вернись «назад».</string>
+
+    <!-- ── File de lecture ─────────────────────────────────────────────── -->
+    <string name="queue_title">Очередь</string>
+    <string name="queue_close_cd">Закрыть</string>
+    <string name="queue_suggested_by_ai_dj">Предложено диджеем</string>
+    <string name="queue_dj_badge">Диджей</string>
+    <string name="queue_remove_cd">Убрать из очереди</string>
+    <string name="queue_drag_cd">Удерживай, чтобы переместить</string>
+
+    <!-- ── Minuteur d'arrêt ────────────────────────────────────────────── -->
+    <string name="sleep_timer_title">Таймер сна</string>
+    <string name="sleep_timer_close_cd">Закрыть</string>
+    <string name="sleep_timer_start">Запустить таймер</string>
+    <string name="sleep_timer_stop">Остановить таймер</string>
+    <string name="sleep_timer_chip_10_min">10 мин</string>
+    <string name="sleep_timer_chip_30_min">30 мин</string>
+    <string name="sleep_timer_chip_1_hour">1 час</string>
+    <string name="sleep_timer_remaining_about">Около</string>
+    <string name="sleep_timer_remaining">Осталось</string>
+    <string name="sleep_timer_or_songs">или %1$s</string>
+    <plurals name="sleep_timer_songs_to_go">
+        <item quantity="one">Остался %1$d трек</item>
+        <item quantity="few">Осталось %1$d трека</item>
+        <item quantity="many">Осталось %1$d треков</item>
+        <item quantity="other">Осталось %1$d трека</item>
+    </plurals>
+    <string name="sleep_timer_end_current">в конце текущего трека</string>
+    <string name="sleep_timer_end_next">в конце следующего трека</string>
+    <plurals name="sleep_timer_end_after">
+        <item quantity="one">после %1$d трека</item>
+        <item quantity="few">после %1$d треков</item>
+        <item quantity="many">после %1$d треков</item>
+        <item quantity="other">после %1$d трека</item>
+    </plurals>
+    <string name="sleep_timer_summary_songs">Музыка плавно затихнет %1$s.</string>
+    <string name="sleep_timer_summary_time">Музыка плавно затихнет через %1$s.</string>
+    <string name="sleep_timer_summary_both">Музыка плавно затихнет, как только наступит одно из двух событий: через %1$s или %2$s.</string>
+    <string name="sleep_timer_summary_first_of_two">Музыка плавно затихнет, как только будет достигнут первый из двух критериев.</string>
+    <string name="sleep_timer_summary_end">Музыка плавно затихнет в конце.</string>
+    <string name="sleep_timer_cd_both">Таймер запущен, осталось около %1$s или %2$s — смотря что наступит раньше. Открыть таймер</string>
+    <string name="sleep_timer_cd_time">Таймер запущен, осталось около %1$s. Открыть таймер</string>
+    <string name="sleep_timer_cd_songs">Таймер запущен, %1$s. Открыть таймер</string>
+    <string name="sleep_timer_cd_idle">Таймер сна</string>
+    <string name="sleep_timer_songs_short">%1$d ♪</string>
+
+    <!-- Bouton de téléchargement grisé (outils externes désactivés) et note qui explique comment les activer -->
+    <string name="player_topbar_download_disabled">Скачать песни (сначала включите внешние инструменты в настройках)</string>
+    <string name="player_external_tools_required_title">Внешние инструменты отключены</string>
+    <string name="player_external_tools_required_message">Эта кнопка открывает независимый сайт. Чтобы пользоваться ею, сначала включите внешние инструменты в настройках. По умолчанию они отключены.</string>
+    <string name="player_external_tools_required_open">Открыть настройки</string>
+</resources>

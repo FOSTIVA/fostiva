@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Widget : bouton pause (copie de ic_pause.xml).
+    Copie SANS attribut de thème (pas de android:tint="?attr/colorOnSurface") de l'icône équivalente
+    de l'app : un widget est inflé par le launcher via RemoteViews, qui ne sait pas résoudre les
+    attributs de thème de l'app (cause de « Impossible de charger le widget »). Blanc ; la teinte
+    éventuelle est appliquée par Glance (ColorFilter.tint).
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M6,19h4V5H6v14zm8,-14v14h4V5h-4z"/>
+</vector>

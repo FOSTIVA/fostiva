@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Déclaration Android Auto
+    ─────────────────────────────────────────────────────────────────────
+    Ce fichier déclare Fostiva comme application "media" pour Android Auto.
+    Il est référencé dans AndroidManifest.xml via :
+        <meta-data android:name="com.google.android.gms.car.application"
+                   android:resource="@xml/automotive_app_desc" />
+
+    L'arbre de navigation (Playlists, Artistes, Albums, Bibliothèque) est
+    construit dans auto/AutoLibrary.kt et servi par FostivaLibraryCallback
+    (session Media3 de FostivaMediaService, un MediaLibraryService).
+    ─────────────────────────────────────────────────────────────────────
+-->
+<automotiveApp xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+        Déclare Fostiva comme application multimédia.
+        Type "media" : autorise la navigation dans la bibliothèque et la
+        lecture via l'interface Android Auto native.
+        Type "notification" n'est PAS déclaré — Fostiva n'envoie pas de
+        notifications de messagerie dans le contexte Auto.
+    -->
+    <uses name="media" />
+
+</automotiveApp>

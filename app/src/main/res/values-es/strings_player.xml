@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Lecteur (espagnol) : page Lecture, mini-lecteur, file, minuteur d'arrêt, Notube. Règles : voir strings_common.xml. -->
+<resources>
+
+    <!-- ── Commandes de lecture ────────────────────────────────────────── -->
+    <string name="player_queue">Cola</string>
+    <string name="player_previous">Anterior</string>
+    <string name="player_next">Siguiente</string>
+    <string name="player_play">Reproducir</string>
+    <string name="player_pause">Pausa</string>
+    <string name="player_rewind_10">Retroceder 10 segundos</string>
+    <string name="player_forward_10">Avanzar 10 segundos</string>
+    <string name="player_song_actions">Acciones sobre la pista actual</string>
+    <string name="player_favorite_add">Añadir a favoritos</string>
+    <string name="player_favorite_remove">Quitar de favoritos</string>
+    <string name="player_shuffle_off">Aleatorio desactivado</string>
+    <string name="player_shuffle_on">Aleatorio activado</string>
+    <string name="player_ai_dj_on">DJ activado</string>
+    <string name="player_ai_dj_analyzing">DJ analizando…</string>
+    <string name="player_repeat_off">Repetición desactivada</string>
+    <string name="player_repeat_all">Repetir todo</string>
+    <string name="player_repeat_one">Repetir una vez</string>
+    <string name="player_live_badge">EN DIRECTO</string>
+    <string name="player_external_input">Entrada externa</string>
+
+    <!-- ── Barre du haut ───────────────────────────────────────────────── -->
+    <string name="player_topbar_download">Descargar canciones (abre un sitio externo)</string>
+    <string name="player_topbar_share">Compartir música con otro teléfono</string>
+    <string name="player_topbar_stats">Estadísticas</string>
+    <string name="player_topbar_speakers">Altavoces</string>
+    <string name="player_topbar_browser_error">No se pudo abrir el navegador.</string>
+
+    <!-- ── Avertissement avant le téléchargement (site tiers) ──────────── -->
+    <string name="notube_title">Descargar canciones</string>
+    <string name="notube_text_leaving">Vas a salir de Fostiva: la descarga pasa por un sitio de terceros (Notube), independiente de la aplicación.</string>
+    <string name="notube_text_ads">Este sitio a veces abre páginas de publicidad. Ignóralas: simplemente vuelve “atrás”.</string>
+
+    <!-- ── File de lecture ─────────────────────────────────────────────── -->
+    <string name="queue_title">Cola</string>
+    <string name="queue_close_cd">Cerrar</string>
+    <string name="queue_suggested_by_ai_dj">Sugerido por el DJ</string>
+    <string name="queue_dj_badge">DJ</string>
+    <string name="queue_remove_cd">Quitar de la cola</string>
+    <string name="queue_drag_cd">Mantén pulsado para mover</string>
+
+    <!-- ── Minuteur d'arrêt ────────────────────────────────────────────── -->
+    <string name="sleep_timer_title">Temporizador de apagado</string>
+    <string name="sleep_timer_close_cd">Cerrar</string>
+    <string name="sleep_timer_start">Iniciar el temporizador</string>
+    <string name="sleep_timer_stop">Detener el temporizador</string>
+    <string name="sleep_timer_chip_10_min">10 min</string>
+    <string name="sleep_timer_chip_30_min">30 min</string>
+    <string name="sleep_timer_chip_1_hour">1 hora</string>
+    <string name="sleep_timer_remaining_about">Aprox.</string>
+    <string name="sleep_timer_remaining">Restante</string>
+    <string name="sleep_timer_or_songs">o %1$s</string>
+    <plurals name="sleep_timer_songs_to_go">
+        <item quantity="one">Queda %1$d pista</item>
+        <item quantity="other">Quedan %1$d pistas</item>
+    </plurals>
+    <string name="sleep_timer_end_current">al final de la pista actual</string>
+    <string name="sleep_timer_end_next">al final de la siguiente pista</string>
+    <plurals name="sleep_timer_end_after">
+        <item quantity="one">después de %1$d pista</item>
+        <item quantity="other">después de %1$d pistas</item>
+    </plurals>
+    <string name="sleep_timer_summary_songs">La música se desvanecerá suavemente %1$s.</string>
+    <string name="sleep_timer_summary_time">La música se desvanecerá suavemente en %1$s.</string>
+    <string name="sleep_timer_summary_both">La música se desvanecerá suavemente en cuanto se cumpla lo primero: en %1$s o %2$s.</string>
+    <string name="sleep_timer_summary_first_of_two">La música se desvanecerá suavemente en cuanto se alcance el primero de los dos criterios.</string>
+    <string name="sleep_timer_summary_end">La música se desvanecerá suavemente al final.</string>
+    <string name="sleep_timer_cd_both">Temporizador en marcha, quedan unos %1$s o %2$s, lo que ocurra primero. Abrir el temporizador</string>
+    <string name="sleep_timer_cd_time">Temporizador en marcha, quedan unos %1$s. Abrir el temporizador</string>
+    <string name="sleep_timer_cd_songs">Temporizador en marcha, falta(n) %1$s. Abrir el temporizador</string>
+    <string name="sleep_timer_cd_idle">Temporizador de apagado</string>
+    <string name="sleep_timer_songs_short">%1$d ♪</string>
+
+    <!-- Bouton de téléchargement grisé (outils externes désactivés) et note qui explique comment les activer -->
+    <string name="player_topbar_download_disabled">Descargar canciones (activa primero las herramientas externas en Ajustes)</string>
+    <string name="player_external_tools_required_title">Las herramientas externas están desactivadas</string>
+    <string name="player_external_tools_required_message">Este botón abre un sitio web independiente. Para usarlo, activa primero las herramientas externas en Ajustes. Están desactivadas de forma predeterminada.</string>
+    <string name="player_external_tools_required_open">Abrir ajustes</string>
+</resources>

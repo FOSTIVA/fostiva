@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Préférences › Aide et diagnostic (e-mail au support avec les journaux des 3 derniers jours) -->
+    <string name="settings_page_diagnostic">Help and diagnostics</string>
+    <string name="settings_diagnostic_summary">Write to support with your logs attached</string>
+    <string name="diag_intro">Something isn’t working? Fostiva prepares an email to %1$s with your logs from the last 3 days attached, and a space for you to explain the problem. Nothing is sent automatically: you read the message and send it yourself.</string>
+    <string name="diag_attach_title">What will be attached</string>
+    <string name="diag_attach_body">The log files of the last 3 days (a text journal of what the app did). They can mention song titles and file names. The message also contains the Fostiva and Android versions, your phone model and the app language. No account, no contacts, no music files.</string>
+    <string name="diag_action_send">Write to support</string>
+    <string name="diag_preparing">Preparing…</string>
+    <string name="diag_logs_title">Your logs</string>
+    <string name="diag_logs_row_label">Log files (last 3 days)</string>
+    <string name="diag_logs_row_value">%1$d · %2$s</string>
+    <string name="diag_clear_row">Delete saved logs</string>
+    <string name="diag_clear_action">Delete</string>
+    <string name="diag_clear_hint">Logs older than 7 days are deleted automatically. The log of the current session is kept.</string>
+    <string name="diag_clear_confirm_title">Delete the saved logs?</string>
+    <string name="diag_clear_confirm_body">The logs of previous sessions will be erased. They will no longer be available to attach to a message to support.</string>
+    <string name="diag_clear_done">Logs deleted.</string>
+    <string name="diag_no_mail_app">No email app found. You can write to %1$s from any email service.</string>
+    <string name="diag_prepare_error">Couldn’t prepare the report. You can still write to %1$s.</string>
+    <string name="diag_mail_subject">Fostiva %1$s — help request</string>
+    <string name="diag_mail_intro">Hello,\n\nI need help with Fostiva.\n\nWhat happened? (Please write below: what you did, what you expected, what you saw.)\n\n</string>
+    <string name="diag_mail_tech">Technical information (added automatically, please keep it):\nFostiva %1$s · Android %2$s (API %3$d) · %4$s · language %5$s</string>
+    <string name="diag_mail_chooser">Send with…</string>
+</resources>

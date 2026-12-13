@@ -1,0 +1,20 @@
+{
+  "w_mfcc": 0.24,
+  "w_rhythm": 0.20,
+  "w_chroma": 0.14,
+  "w_mood": 0.12,
+  "w_spectrum": 0.08,
+  "w_energy": 0.08,
+  "w_key": 0.06,
+  "w_bpm": 0.04,
+  "w_vocals": 0.04,
+
+  "w_ai_effnet": 0.55,
+  "w_ai_musicnn": 0.30,
+  "w_ai_bpm_key": 0.15,
+  "effnet_hard_veto": 0.35,
+  "ai_trust": 0.70,
+
+  "candidates_n": 20,
+  "non_repeat_window_percent": 50
+}

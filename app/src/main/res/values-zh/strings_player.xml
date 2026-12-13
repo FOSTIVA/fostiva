@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fostiva — Lecteur (chinois simplifié) : page Lecture, mini-lecteur, file, minuteur d'arrêt, Notube. Règles : voir strings_common.xml. -->
+<resources>
+
+    <!-- ── Commandes de lecture ────────────────────────────────────────── -->
+    <string name="player_queue">播放队列</string>
+    <string name="player_previous">上一首</string>
+    <string name="player_next">下一首</string>
+    <string name="player_play">播放</string>
+    <string name="player_pause">暂停</string>
+    <string name="player_rewind_10">后退 10 秒</string>
+    <string name="player_forward_10">快进 10 秒</string>
+    <string name="player_song_actions">对当前歌曲的操作</string>
+    <string name="player_favorite_add">添加到收藏</string>
+    <string name="player_favorite_remove">从收藏中移除</string>
+    <string name="player_shuffle_off">随机播放已关闭</string>
+    <string name="player_shuffle_on">随机播放已开启</string>
+    <string name="player_ai_dj_on">DJ 已开启</string>
+    <string name="player_ai_dj_analyzing">DJ 正在分析…</string>
+    <string name="player_repeat_off">重复播放已关闭</string>
+    <string name="player_repeat_all">全部重复</string>
+    <string name="player_repeat_one">重复一次</string>
+    <string name="player_live_badge">直播</string>
+    <string name="player_external_input">外部输入</string>
+
+    <!-- ── Barre du haut ───────────────────────────────────────────────── -->
+    <string name="player_topbar_download">下载歌曲（将打开外部网站）</string>
+    <string name="player_topbar_share">与其他手机分享音乐</string>
+    <string name="player_topbar_stats">统计</string>
+    <string name="player_topbar_speakers">扬声器</string>
+    <string name="player_topbar_browser_error">无法打开浏览器。</string>
+
+    <!-- ── Avertissement avant le téléchargement (site tiers) ──────────── -->
+    <string name="notube_title">下载歌曲</string>
+    <string name="notube_text_leaving">你即将离开 Fostiva：下载通过第三方网站（Notube）进行，与本应用无关。</string>
+    <string name="notube_text_ads">该网站有时会打开广告页面。请忽略它们，直接“返回”即可。</string>
+
+    <!-- ── File de lecture ─────────────────────────────────────────────── -->
+    <string name="queue_title">播放队列</string>
+    <string name="queue_close_cd">关闭</string>
+    <string name="queue_suggested_by_ai_dj">DJ 推荐</string>
+    <string name="queue_dj_badge">DJ</string>
+    <string name="queue_remove_cd">从播放队列中移除</string>
+    <string name="queue_drag_cd">长按以移动</string>
+
+    <!-- ── Minuteur d'arrêt ────────────────────────────────────────────── -->
+    <string name="sleep_timer_title">睡眠定时器</string>
+    <string name="sleep_timer_close_cd">关闭</string>
+    <string name="sleep_timer_start">启动定时器</string>
+    <string name="sleep_timer_stop">停止定时器</string>
+    <string name="sleep_timer_chip_10_min">10 分钟</string>
+    <string name="sleep_timer_chip_30_min">30 分钟</string>
+    <string name="sleep_timer_chip_1_hour">1 小时</string>
+    <string name="sleep_timer_remaining_about">约</string>
+    <string name="sleep_timer_remaining">剩余</string>
+    <string name="sleep_timer_or_songs">或 %1$s</string>
+    <plurals name="sleep_timer_songs_to_go">
+        <item quantity="other">还剩 %1$d 首歌曲</item>
+    </plurals>
+    <string name="sleep_timer_end_current">当前歌曲结束时</string>
+    <string name="sleep_timer_end_next">下一首歌曲结束时</string>
+    <plurals name="sleep_timer_end_after">
+        <item quantity="other">%1$d 首歌曲之后</item>
+    </plurals>
+    <string name="sleep_timer_summary_songs">音乐将在%1$s轻柔淡出。</string>
+    <string name="sleep_timer_summary_time">音乐将在 %1$s 后轻柔淡出。</string>
+    <string name="sleep_timer_summary_both">音乐将在以下任一条件先满足时轻柔淡出：%1$s 后或%2$s。</string>
+    <string name="sleep_timer_summary_first_of_two">音乐将在两个条件中第一个达成时轻柔淡出。</string>
+    <string name="sleep_timer_summary_end">音乐将在结束时轻柔淡出。</string>
+    <string name="sleep_timer_cd_both">定时器运行中，约剩余 %1$s 或%2$s，以先到者为准。打开定时器</string>
+    <string name="sleep_timer_cd_time">定时器运行中，约剩余 %1$s。打开定时器</string>
+    <string name="sleep_timer_cd_songs">定时器运行中，%1$s。打开定时器</string>
+    <string name="sleep_timer_cd_idle">睡眠定时器</string>
+    <string name="sleep_timer_songs_short">%1$d ♪</string>
+
+    <!-- Bouton de téléchargement grisé (outils externes désactivés) et note qui explique comment les activer -->
+    <string name="player_topbar_download_disabled">下载歌曲（请先在设置中开启外部工具）</string>
+    <string name="player_external_tools_required_title">外部工具已关闭</string>
+    <string name="player_external_tools_required_message">此按钮会打开一个独立网站。请先在设置中开启外部工具后再使用。默认情况下该功能为关闭状态。</string>
+    <string name="player_external_tools_required_open">打开设置</string>
+</resources>

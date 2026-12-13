@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fostiva — Couleurs côté XML (miroir de ui/theme/Color.kt)
+    ─────────────────────────────────────────────────────────────────────
+    Les couleurs de l'interface Compose vivent dans DEUX fichiers Kotlin : ui/theme/Color.kt (rôles) et
+    ui/theme/ColorPalettes.kt (palettes multicolores). CE fichier ne sert qu'à ce que Compose ne peut pas
+    atteindre : thème XML (barres système, dialogues natifs), écran de démarrage, icône, notification,
+    Android Auto, widget. Les valeurs sont IDENTIQUES à celles de Color.kt.
+
+    ➜ Changer la couleur de toute l'application : modifier `brand_primary` (et ses variantes) ici ET
+      `BrandPrimary` (et variantes) dans Color.kt. Rien d'autre.
+
+    Harmonie (teinte de la marque ≈ 357°) :
+      marque = rouge · secondaire = framboise (analogue −30°) · tertiaire = abricot (analogue +30°)
+      calme = turquoise (complémentaire) · succès = vert · info = bleu (split-complémentaires)
+      erreur = ambre doré (volontairement ≠ rouge de marque) · neutres = gris teintés de rouge.
+-->
+<resources>
+
+    <!-- ── Marque ────────────────────────────────────────────────────── -->
+    <color name="brand_primary">#FF1420</color>
+    <color name="brand_primary_dim">#D4101B</color>
+    <color name="brand_primary_dark">#A50D16</color>
+    <color name="brand_container_dark">#3D0A0E</color>
+    <color name="on_brand_container_dark">#FCCFD1</color>
+    <color name="brand_container_light">#FCCFD1</color>
+    <color name="on_brand_container_light">#79060C</color>
+
+    <!-- ── Neutres (teintés de rouge) ────────────────────────────────── -->
+    <color name="neutral_dark_950">#0D0808</color>
+    <color name="neutral_dark_900">#130D0D</color>
+    <color name="neutral_dark_800">#181111</color>
+    <color name="neutral_dark_700">#231A1B</color>
+    <color name="neutral_dark_600">#382E2E</color>
+    <color name="neutral_light_100">#FAF4F5</color>
+    <color name="neutral_light_50">#FDFCFC</color>
+    <color name="neutral_light_200">#F2E9E9</color>
+    <color name="neutral_light_300">#D4C4C5</color>
+    <color name="text_on_dark">#F4F0F1</color>
+    <color name="text_on_dark_secondary">#B4A7A8</color>
+    <color name="text_on_light">#170C0D</color>
+    <color name="text_on_light_secondary">#6D5556</color>
+    <color name="neutral_white">#FFFFFF</color>
+
+    <!-- ── Accents ───────────────────────────────────────────────────── -->
+    <color name="accent_secondary_dark">#E949A1</color>
+    <color name="accent_secondary_light">#AB216D</color>
+    <color name="accent_tertiary_dark">#E99149</color>
+    <color name="accent_tertiary_light">#AB5F21</color>
+    <color name="accent_calm_dark">#49E9E0</color>
+    <color name="accent_calm_light">#0F7F79</color>
+
+    <!-- ── Statuts ───────────────────────────────────────────────────── -->
+    <color name="status_error_dark">#FFC233</color>
+    <color name="status_error_light">#9A5B00</color>
+
+    <!-- ── Schéma Material 3 du thème XML (barres système, dialogues natifs) ───────────────────────
+         Dérivé de Color.kt : même répartition des rôles que FostivaTheme.kt. -->
+    <color name="md_theme_seed">#FF1420</color>
+
+    <!-- Light -->
+    <color name="md_theme_light_primary">#A50D16</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#FCCFD1</color>
+    <color name="md_theme_light_onPrimaryContainer">#79060C</color>
+    <color name="md_theme_light_secondary">#AB216D</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_secondaryContainer">#FCCFD1</color>
+    <color name="md_theme_light_onSecondaryContainer">#79060C</color>
+    <color name="md_theme_light_tertiary">#AB5F21</color>
+    <color name="md_theme_light_onTertiary">#FFFFFF</color>
+    <color name="md_theme_light_tertiaryContainer">#FAE4D1</color>
+    <color name="md_theme_light_onTertiaryContainer">#6B3508</color>
+    <color name="md_theme_light_error">#9A5B00</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+    <color name="md_theme_light_errorContainer">#FFEFC2</color>
+    <color name="md_theme_light_onErrorContainer">#5C3600</color>
+    <color name="md_theme_light_background">#FAF4F5</color>
+    <color name="md_theme_light_onBackground">#170C0D</color>
+    <color name="md_theme_light_surface">#FDFCFC</color>
+    <color name="md_theme_light_onSurface">#170C0D</color>
+    <color name="md_theme_light_surfaceVariant">#F2E9E9</color>
+    <color name="md_theme_light_onSurfaceVariant">#6D5556</color>
+    <color name="md_theme_light_outline">#D4C4C5</color>
+    <color name="md_theme_light_outlineVariant">#F2E9E9</color>
+    <color name="md_theme_light_inverseSurface">#181111</color>
+    <color name="md_theme_light_inverseOnSurface">#F4F0F1</color>
+    <color name="md_theme_light_inversePrimary">#FF1420</color>
+    <color name="md_theme_light_surfaceTint">#A50D16</color>
+
+    <!-- Dark -->
+    <color name="md_theme_dark_primary">#FF1420</color>
+    <color name="md_theme_dark_onPrimary">#0D0808</color>
+    <color name="md_theme_dark_primaryContainer">#3D0A0E</color>
+    <color name="md_theme_dark_onPrimaryContainer">#FCCFD1</color>
+    <color name="md_theme_dark_secondary">#E949A1</color>
+    <color name="md_theme_dark_onSecondary">#0D0808</color>
+    <color name="md_theme_dark_secondaryContainer">#3D0A0E</color>
+    <color name="md_theme_dark_onSecondaryContainer">#FCCFD1</color>
+    <color name="md_theme_dark_tertiary">#E99149</color>
+    <color name="md_theme_dark_onTertiary">#0D0808</color>
+    <color name="md_theme_dark_tertiaryContainer">#341D09</color>
+    <color name="md_theme_dark_onTertiaryContainer">#F8D9BE</color>
+    <color name="md_theme_dark_error">#FFC233</color>
+    <color name="md_theme_dark_onError">#2B1D00</color>
+    <color name="md_theme_dark_errorContainer">#352803</color>
+    <color name="md_theme_dark_onErrorContainer">#FFE29A</color>
+    <color name="md_theme_dark_background">#0D0808</color>
+    <color name="md_theme_dark_onBackground">#F4F0F1</color>
+    <color name="md_theme_dark_surface">#181111</color>
+    <color name="md_theme_dark_onSurface">#F4F0F1</color>
+    <color name="md_theme_dark_surfaceVariant">#231A1B</color>
+    <color name="md_theme_dark_onSurfaceVariant">#B4A7A8</color>
+    <color name="md_theme_dark_outline">#382E2E</color>
+    <color name="md_theme_dark_outlineVariant">#231A1B</color>
+    <color name="md_theme_dark_inverseSurface">#FAF4F5</color>
+    <color name="md_theme_dark_inverseOnSurface">#170C0D</color>
+    <color name="md_theme_dark_inversePrimary">#A50D16</color>
+    <color name="md_theme_dark_surfaceTint">#FF1420</color>
+
+    <!-- ── Couleurs utilitaires ───────────────────────────────────────── -->
+    <!-- Fond overlay artwork (player screen) -->
+    <color name="player_overlay">#8C0D0808</color>
+    <!-- Fond de l'écran de démarrage -->
+    <color name="splash_background">#0D0808</color>
+    <!-- Notification de lecture -->
+    <color name="notification_color">#FF1420</color>
+
+    <!-- ── Widget écran d'accueil (ex-widget_resources.xml, qui est supprimé) ────────────────────────
+         Lues par les layouts XML ET par Glance (FostivaWidgetContent : Context.getColor(R.color.widget_red)).
+         widget_red     : rouge ADOUCI de la marque (même teinte ≈ 357°, saturation / luminosité réduites) : le widget
+                          reste visible en permanence et ne doit pas fatiguer l'œil. Fond du logo ET cœur « favori ».
+         widget_surface : fond neutre du grand widget sans pochette (= neutral_dark_800).
+         widget_scrim   : voile du fond du widget (80 % d'opacité) — drawable/widget_background.xml. -->
+    <color name="widget_red">#C8414A</color>
+    <color name="widget_surface">#181111</color>
+    <color name="widget_scrim">#CC130D0D</color>
+
+</resources>

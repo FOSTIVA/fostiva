@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Préférences › Aide et diagnostic (e-mail au support avec les journaux des 3 derniers jours) -->
+    <string name="settings_page_diagnostic">Βοήθεια και διάγνωση</string>
+    <string name="settings_diagnostic_summary">Γράψε στην υποστήριξη με συνημμένα τα αρχεία καταγραφής</string>
+    <string name="diag_intro">Κάτι δεν λειτουργεί; Το Fostiva ετοιμάζει ένα email προς %1$s με τα αρχεία καταγραφής των τελευταίων 3 ημερών συνημμένα και χώρο για να εξηγήσεις το πρόβλημα. Τίποτα δεν στέλνεται αυτόματα: διαβάζεις το μήνυμα και το στέλνεις εσύ.</string>
+    <string name="diag_attach_title">Τι θα επισυναφθεί</string>
+    <string name="diag_attach_body">Τα αρχεία καταγραφής των τελευταίων 3 ημερών (ένα αρχείο κειμένου με ό,τι έκανε η εφαρμογή). Μπορεί να αναφέρουν τίτλους τραγουδιών και ονόματα αρχείων. Το μήνυμα περιέχει επίσης τις εκδόσεις του Fostiva και του Android, το μοντέλο του τηλεφώνου σου και τη γλώσσα της εφαρμογής. Χωρίς λογαριασμό, επαφές ή αρχεία μουσικής.</string>
+    <string name="diag_action_send">Γράψε στην υποστήριξη</string>
+    <string name="diag_preparing">Προετοιμασία…</string>
+    <string name="diag_logs_title">Τα αρχεία καταγραφής σου</string>
+    <string name="diag_logs_row_label">Αρχεία καταγραφής (τελευταίες 3 ημέρες)</string>
+    <string name="diag_logs_row_value">%1$d · %2$s</string>
+    <string name="diag_clear_row">Διαγραφή αποθηκευμένων αρχείων καταγραφής</string>
+    <string name="diag_clear_action">Διαγραφή</string>
+    <string name="diag_clear_hint">Τα αρχεία καταγραφής παλαιότερα των 7 ημερών διαγράφονται αυτόματα. Το αρχείο της τρέχουσας συνεδρίας διατηρείται.</string>
+    <string name="diag_clear_confirm_title">Διαγραφή των αποθηκευμένων αρχείων καταγραφής;</string>
+    <string name="diag_clear_confirm_body">Τα αρχεία καταγραφής των προηγούμενων συνεδριών θα διαγραφούν. Δεν θα μπορούν πλέον να επισυναφθούν σε μήνυμα προς την υποστήριξη.</string>
+    <string name="diag_clear_done">Τα αρχεία καταγραφής διαγράφηκαν.</string>
+    <string name="diag_no_mail_app">Δεν βρέθηκε εφαρμογή email. Μπορείς να γράψεις στο %1$s από οποιαδήποτε υπηρεσία email.</string>
+    <string name="diag_prepare_error">Δεν ήταν δυνατή η προετοιμασία της αναφοράς. Μπορείς πάντως να γράψεις στο %1$s.</string>
+    <string name="diag_mail_subject">Fostiva %1$s — αίτημα βοήθειας</string>
+    <string name="diag_mail_intro">Γεια σας,\n\nΧρειάζομαι βοήθεια με το Fostiva.\n\nΤι συνέβη; (Γράψε παρακάτω: τι έκανες, τι περίμενες, τι είδες.)\n\n</string>
+    <string name="diag_mail_tech">Τεχνικές πληροφορίες (προστέθηκαν αυτόματα, παρακαλούμε κράτησέ τες):\nFostiva %1$s · Android %2$s (API %3$d) · %4$s · γλώσσα %5$s</string>
+    <string name="diag_mail_chooser">Αποστολή με…</string>
+</resources>
